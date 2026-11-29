@@ -5261,7 +5261,10 @@
     "3ab2209f1d487519d2babb88ad10990bb96c1adade825461a9521dcd79c1c796": "我在设计中构建人类主导的进程的故事.在 UX 集体上继续读取",
     "0f848a08740f9f0bb69b126a36a58a390df3e5b9d5f067328a3e3cd819610899": "社区智慧:为低级角色而受聘,",
     "1c24727e18a75c99de408082531af82365f12da1f64a5b9ec99635e54d31a724": "社区智慧307",
-    "90fe2f09921f04977401e26f1a00fbf1ceacc5d284a1ca39cee94233c79f17ed": "@pdevine在19953 Full Changelog:v0.40.19...v0.40.20-rc0中更改了什么?"
+    "90fe2f09921f04977401e26f1a00fbf1ceacc5d284a1ca39cee94233c79f17ed": "@pdevine在19953 Full Changelog:v0.40.19...v0.40.20-rc0中更改了什么?",
+    "785f5161656265ae88cb9cc428527b46e673329afbdfff5c0a502a8a25e3a951": "帕拉皮利语Name",
+    "7f093d870d1eaf1e90a294789e5c5c9e8f19e1e807d065c2f1cdaa675f8d918b": "机器人之声是表演,不是预设:为什么哈什斯特设定是罕见的正确",
+    "5fff7b8b5606f7bdc1f68f86e3db3a96d5171713ea3022739b372dd7e17c99f1": "默认是列表中最响亮的机器人 打开一个机器人语音生成器,最小阻力的路径几乎在任何地方都一样.选择对报价最严厉的效果,将强度滑到最大,听两秒钟,下载.声音立即可以辨认出来,而且由于同样的原因,立即可以忘记。它出现在科幻小说中,流出警报和游戏占位符中,在每个地方听起来都是同一个占位符:一个宣布自己机器的机器,而不是一个说出一行的人物.这种习惯部分是这些工具如何出售的产物.亚"
   },
   "articles": {
     "https://blog.cloudflare.com/clef-decision-models/": {
@@ -27617,6 +27620,97 @@
       "image": null,
       "kind": null,
       "imageSourceUrl": "https://www.ithome.com/1/034/041.htm"
+    },
+    "https://w2solo.com/topics/8788": {
+      "checkedAt": "2026-11-29T16:54:17.064814+00:00",
+      "description": "",
+      "image": "https://indiehackers-1251406926.cos.ap-chengdu.myqcloud.com/hackers/7cl3u.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://w2solo.com/topics/8788"
+    },
+    "https://www.eeo.com.cn/2026/1129/1107733.shtml": {
+      "checkedAt": "2026-11-29T16:54:17.064814+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/0582CE31C16BA9E722241BD110967E93.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1129/1107733.shtml"
+    },
+    "https://www.qbitai.com/2026/11/513767.html": {
+      "checkedAt": "2026-11-29T16:54:17.064814+00:00",
+      "description": "辍学并加入AI实验室",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/11/article-image-1-43.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/11/513767.html"
+    },
+    "https://w2solo.com/topics/8787": {
+      "checkedAt": "2026-11-29T16:54:17.064814+00:00",
+      "description": "",
+      "image": "https://indiehackers-1251406926.cos.ap-chengdu.myqcloud.com/hackers/7cl3u.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://w2solo.com/topics/8787"
+    },
+    "https://www.eeo.com.cn/2026/1129/1107728.shtml": {
+      "checkedAt": "2026-11-29T16:54:17.064814+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/0582CE31C16BA9E722241BD110967E93.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1129/1107728.shtml"
+    },
+    "https://www.qbitai.com/2026/11/513753.html": {
+      "checkedAt": "2026-11-29T16:54:17.064814+00:00",
+      "description": "",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/11/article-image-1-42.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/11/513753.html"
+    },
+    "https://decohack.com/producthunt-daily-2026-11-29/": {
+      "checkedAt": "2026-11-29T16:54:17.064814+00:00",
+      "description": "overads.io：随时随地为你工作的营销和市场推广策略；RetainIQ：了解哪些客户需要关注，原因是什么，以及接下来该怎么做。；Tano：一款会跳过你已掌握单词的韩语词汇应用程序。；GrayPass：在代理执行敏感操作之前，先确认谁在掌控局面。；Dex Telemetry：开源的Datadog用于数据分析",
+      "image": "https://decohack.com/producthunt-daily-2026-11-29/opengraph-image?f8ffb0d666431a57",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://decohack.com/producthunt-daily-2026-11-29/"
+    },
+    "https://www.ithome.com/1/034/218.htm": {
+      "checkedAt": "2026-11-29T16:54:17.064814+00:00",
+      "description": "SK 在 K-AI 联盟首尔见面会上宣布，明年将携手会员企业推进降低 AI 使用成本、创造 AI 服务、构建共享增长生态三大课题，并以 SK 海力士半导体为基础扩大数据中心业务，形成 AI 飞轮良性循环。#K-AI 联盟# #SK#",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/034/218.htm"
+    },
+    "https://www.ithome.com/1/034/215.htm": {
+      "checkedAt": "2026-11-29T16:54:17.064814+00:00",
+      "description": "他表示，大多数开发者都在一定程度上使用了 AI，部分人甚至“每周发布多款游戏”，这使得作品评审与参赛资格认定变得愈发困难。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/034/215.htm"
+    },
+    "https://www.ithome.com/1/034/152.htm": {
+      "checkedAt": "2026-11-29T16:54:17.064814+00:00",
+      "description": "修正案的核心内容是对开发和运营高性能 AI 的企业，强制要求采取安全保障措施并报告重大事故，对不遵守者新设处罚规则，此举旨在应对 AI 出现偏离预期的失控等威胁。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/034/152.htm"
+    },
+    "https://www.ithome.com/1/034/150.htm": {
+      "checkedAt": "2026-11-29T16:54:17.064814+00:00",
+      "description": "上海交大李政道研究所于建所十周年大会上正式启动 AI 驱动的自主物理实验室，将依托暗物质、中微子等大科学平台，以 AI 赋能基础物理研究，探索未知物理世界。#AI赋能基础物理研究#",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/034/150.htm"
+    },
+    "https://www.qbitai.com/2026/11/513721.html": {
+      "checkedAt": "2026-11-29T16:54:17.064814+00:00",
+      "description": "",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/11/aaca5d98b3970b082c2faa33427cf3ab.webp",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/11/513721.html"
+    },
+    "https://www.qbitai.com/2026/11/513695.html": {
+      "checkedAt": "2026-11-29T16:54:17.064814+00:00",
+      "description": "",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/11/d1fd08846b86fd1f319cbfed19a22d8f.webp",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/11/513695.html"
     }
   }
 }
