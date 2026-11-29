@@ -5258,7 +5258,10 @@
     "04af0773e91060355da23bd9eb9e75af9b4ad9b8dcf2db84c97553d22defff75": "AI已经构建了接口,没有设计师推动一个像素.很快,用户甚至不会看到我们设计的接口:他们的代理人会看到.设计可以像流星一样燃烧,或者回到它一直想的:解决问题.设计正在改变。设计Ops正在改变.我们作为人类的作用正在改变。我们的大脑正在被重新连接。我们的工作方式每天都在重新发明。就像现代的Penelopes,我们白天编织, 晚上科技的速度 揭开我们的工作。我们重新开始。我们坚持我们所知道的,坚持我们熟悉的思维和行为方式.我们",
     "eaf8418e0616fa5e6c5f6bb25256ad39fb93eb6ddd314172b4181dc923523dfd": "和人工智能合作是对我们做的",
     "6fe0acb186a397f22c1a6c934ac06b15bee3656a5bf50623715409072d30d075": "AI风暴中段设计师的论文.大多数关于设计中的AI的对话都是关于如何进行.其他团队如何用它建立原型,AI如何让他们更有成效,它对用户研究做了些什么,以及人们所质疑的“设计过程 ” ( design process ) 。 人类走向了另一条道路,看看做这项工作的人内部正在发生什么变化。这是一个实验性系列, 由设计师撰写,他们像其他人一样生活在这个过程中, 挣扎,学习, 和不学习。从某种意义上说,这也是我们以前在这里出版的UX国的演变",
-    "3ab2209f1d487519d2babb88ad10990bb96c1adade825461a9521dcd79c1c796": "我在设计中构建人类主导的进程的故事.在 UX 集体上继续读取"
+    "3ab2209f1d487519d2babb88ad10990bb96c1adade825461a9521dcd79c1c796": "我在设计中构建人类主导的进程的故事.在 UX 集体上继续读取",
+    "0f848a08740f9f0bb69b126a36a58a390df3e5b9d5f067328a3e3cd819610899": "社区智慧:为低级角色而受聘,",
+    "1c24727e18a75c99de408082531af82365f12da1f64a5b9ec99635e54d31a724": "社区智慧307",
+    "90fe2f09921f04977401e26f1a00fbf1ceacc5d284a1ca39cee94233c79f17ed": "@pdevine在19953 Full Changelog:v0.40.19...v0.40.20-rc0中更改了什么?"
   },
   "articles": {
     "https://blog.cloudflare.com/clef-decision-models/": {
@@ -27565,6 +27568,55 @@
       "image": null,
       "kind": null,
       "imageSourceUrl": "https://www.ithome.com/1/033/977.htm"
+    },
+    "https://www.eeo.com.cn/2026/1129/1107006.shtml": {
+      "checkedAt": "2026-11-29T07:11:31.300263+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/4A956FAE225B59618F0D5407182C73F8.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1129/1107006.shtml"
+    },
+    "https://www.qbitai.com/2026/11/513654.html": {
+      "checkedAt": "2026-11-29T07:11:31.300263+00:00",
+      "description": "",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/11/befa358b063c25864488de6e1c0179b6.webp",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/11/513654.html"
+    },
+    "https://www.qbitai.com/2026/11/513642.html": {
+      "checkedAt": "2026-11-29T07:11:31.300263+00:00",
+      "description": "让安全训练持续获得新的挑战与反馈",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/11/article-image-1-41.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/11/513642.html"
+    },
+    "https://www.ithome.com/1/034/083.htm": {
+      "checkedAt": "2026-11-29T07:11:31.300263+00:00",
+      "description": "他坦言，2022 年大模型取得新技术突破之后，所有企业都在进入，庆幸当时没有进场。事实证明，这一方向的投入规模太大，必须靠新的创新把算法成本降下来。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/034/083.htm"
+    },
+    "https://www.qbitai.com/2026/11/513627.html": {
+      "checkedAt": "2026-11-29T07:11:31.300263+00:00",
+      "description": "怕是要被Claude给搅黄了",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/11/article-image-1-40.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/11/513627.html"
+    },
+    "https://www.qbitai.com/2026/11/513611.html": {
+      "checkedAt": "2026-11-29T07:11:31.300263+00:00",
+      "description": "马斯克：亟需反内鬼机制",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/11/article-image-1-39.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/11/513611.html"
+    },
+    "https://www.ithome.com/1/034/041.htm": {
+      "checkedAt": "2026-11-29T07:11:31.300263+00:00",
+      "description": "本月早些时候，美国陆军部宣布，公开招募有意租用陆军土地建设数据中心和发电设施的公共机构、非营利组织及私营机构，通过竞争方式遴选项目方案。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/034/041.htm"
     }
   }
 }
