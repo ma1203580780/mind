@@ -5264,7 +5264,9 @@
     "90fe2f09921f04977401e26f1a00fbf1ceacc5d284a1ca39cee94233c79f17ed": "@pdevine在19953 Full Changelog:v0.40.19...v0.40.20-rc0中更改了什么?",
     "785f5161656265ae88cb9cc428527b46e673329afbdfff5c0a502a8a25e3a951": "帕拉皮利语Name",
     "7f093d870d1eaf1e90a294789e5c5c9e8f19e1e807d065c2f1cdaa675f8d918b": "机器人之声是表演,不是预设:为什么哈什斯特设定是罕见的正确",
-    "5fff7b8b5606f7bdc1f68f86e3db3a96d5171713ea3022739b372dd7e17c99f1": "默认是列表中最响亮的机器人 打开一个机器人语音生成器,最小阻力的路径几乎在任何地方都一样.选择对报价最严厉的效果,将强度滑到最大,听两秒钟,下载.声音立即可以辨认出来,而且由于同样的原因,立即可以忘记。它出现在科幻小说中,流出警报和游戏占位符中,在每个地方听起来都是同一个占位符:一个宣布自己机器的机器,而不是一个说出一行的人物.这种习惯部分是这些工具如何出售的产物.亚"
+    "5fff7b8b5606f7bdc1f68f86e3db3a96d5171713ea3022739b372dd7e17c99f1": "默认是列表中最响亮的机器人 打开一个机器人语音生成器,最小阻力的路径几乎在任何地方都一样.选择对报价最严厉的效果,将强度滑到最大,听两秒钟,下载.声音立即可以辨认出来,而且由于同样的原因,立即可以忘记。它出现在科幻小说中,流出警报和游戏占位符中,在每个地方听起来都是同一个占位符:一个宣布自己机器的机器,而不是一个说出一行的人物.这种习惯部分是这些工具如何出售的产物.亚",
+    "fa43c7b834c5af28f430db19f6f064d72931d59a47174bc1b8a0634a75b9be7b": "相遇的时刻",
+    "46454b70b1d92f3ea07cbaf443625e705188fbfa3929e5be4e40558a4e696fd2": "周五,我遇见了一位聪明的年轻人,他两年前以计算机科学学位毕业."
   },
   "articles": {
     "https://blog.cloudflare.com/clef-decision-models/": {
@@ -27711,6 +27713,38 @@
       "image": "https://i.qbitai.com/wp-content/uploads/2026/11/d1fd08846b86fd1f319cbfed19a22d8f.webp",
       "kind": "原文配图",
       "imageSourceUrl": "https://www.qbitai.com/2026/11/513695.html"
+    },
+    "https://www.eeo.com.cn/2026/1130/1107747.shtml": {
+      "checkedAt": "2026-11-30T00:01:38.740356+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/0582CE31C16BA9E722241BD110967E93.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1130/1107747.shtml"
+    },
+    "https://www.eeo.com.cn/2026/1130/1107745.shtml": {
+      "checkedAt": "2026-11-30T00:01:38.740356+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/0582CE31C16BA9E722241BD110967E93.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1130/1107745.shtml"
+    },
+    "https://www.eeo.com.cn/2026/1130/1107744.shtml": {
+      "checkedAt": "2026-11-30T00:01:38.740356+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/0582CE31C16BA9E722241BD110967E93.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1130/1107744.shtml"
+    },
+    "https://www.eeo.com.cn/2026/1130/1107743.shtml": {
+      "checkedAt": "2026-11-30T00:01:38.740356+00:00",
+      "error": "<urlopen error [Errno 104] Connection reset by peer>"
+    },
+    "https://www.ithome.com/1/034/264.htm": {
+      "checkedAt": "2026-11-30T00:01:38.740356+00:00",
+      "description": "亚马逊创始人杰夫 · 贝索斯对这项业务寄予厚望，认为它很可能成为亚马逊的第四大支柱，与 Prime 会员服务、在线商城和 AWS 并列。这几项业务都拥有足够强大的实力，能够各自形成独立的业务中心。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/034/264.htm"
     }
   }
 }
