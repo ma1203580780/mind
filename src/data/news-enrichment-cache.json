@@ -5421,7 +5421,20 @@
     "7ee5b60d6a56e627f9085dd09e323cce26ce77203c8673a0c646458e65ee2896": "人民必须掌握未来",
     "39520e1a8a7e2f8cee0922814bf5e074cab2375acab0014c28c5344ab024f09c": "OpenAI提出共享AI安全标准的起点,以帮助确保人们在AI能力增强时保持控制.",
     "1f12a8bd833ba1a09b2b174aff6e526acca4043d9b65547c366dbe219afd34c3": "Smart Biz iT为有点的小企业建立一个网络导师",
-    "5ce11fcbb27819109ee20e0c725fa11907de8d3698e5b8c0b7eb8ae89d989519": "协助他的小团队为客户服务,"
+    "5ce11fcbb27819109ee20e0c725fa11907de8d3698e5b8c0b7eb8ae89d989519": "协助他的小团队为客户服务,",
+    "bf6d88ff7836de9f2c2dc50469060c5dcfd1b3bdec39b6bc10baba7619ee6168": "我们如何用自己的N8N剂加速产品研究",
+    "54227107f21da68a014112e6267fd40446c69ea0a84f5011545876832341407b": "N8n的Rob Squires解释他如何建造“Darwin”, 将我们分散的客户见解变成共享的研究大脑。",
+    "8d79562ed40749579a3f02dedd1ab88f4691b7d63578696eb8923da49220650f": "缓冲对.Agorapulse (2027):他们如何比较?",
+    "3fcfe839e1adca6ff8fc9f94208028490fd2fcb853252c3d5fd25f42ce17db1d": "缓冲和Agorapulse都负责排程、收件箱和汇报。不同的是,你们每人得到多少, 以及到达那里的代价。下面是怎样确定哪个工具适合你的工作。",
+    "079f801e1e09806c1546f230a7df5f762d0c3da2bb3c37de111e35c9e33e11f3": "v1.0.0 (韩语).",
+    "692e2ad6df06660a054d7051f6e07e30f69a725adc188ba3631d76c41168cc3e": "弹出 v1.0",
+    "3d87bd2d4f89857cab12bd9817c5e524deb554ccf92de4fb2054b948df294608": "第861集 AI可以写你的副本.它能关闭销售?(与乔安娜·维贝.",
+    "66b0a0ab98c8c0fc361c3694fd66995d770198e59914891653e657a37623244c": "如果问题不在于你的副本而是你的报价呢?在本集中,罗布·沃林(Rob Waling)与\"抄袭系统\"的作者乔安娜·维贝(Joanna Wiebe)坐下来讨论创始人如何能停止猜测他们的抄袭.他们挖掘AI帮助的地方和它制作的\"很好但不好\"的页面,为什么报价比头条更重要,一个问题调查乔安娜认为每个SaaS创始人本周应该建立.Episode赞助商:你即将结束大规模交易,然后你的客户的法律团队会问如果你被黑客入侵会怎样.这就是梦魇\"Y安全\"的解决方案.他们四岁了",
+    "c3b4b05098744a9b6c1e7a396b9a97e706dc166ef990c708f17a7cafc2e787ed": "我们设计了消除分歧",
+    "61cd086b82271c1843f98971c1fedfb5cd104c1491c25fd5b51c98881dfb6c1a": "当算法和人工智能助理停止挑战我们的想法时会发生什么?在 UX 集体上继续读取",
+    "dbd4da2b2a16e44806e2ebfd6d5b8552b6b545682b286f335d98ecb136763801": "皮耶罗·西波隆:采访银行家",
+    "88970bf2fccf6da925bba698287a3e073faac66cb4ccddc88bce72cd8b99e4da": "2026年秋,\"拥抱相貌\"开源状态.",
+    "4ab72b9a20b7ee15b1de6735c410d874d4dbf70a75cd577a0f4b2dfcb78c953a": "校对:Soup"
   },
   "articles": {
     "https://blog.cloudflare.com/clef-decision-models/": {
@@ -28506,6 +28519,97 @@
       "image": "https://images.ctfassets.net/kftzwdyauwt9/3wpZ4EhQxXBbBI7CUXgvAD/b7e797bbef2740be65994083bbd7b984/smart-biz-it-dots-social.png?w=1600&h=900&fit=fill",
       "kind": "原文封面",
       "imageSourceUrl": "https://openai.com/business/customer-stories/smart-biz-it-dots"
+    },
+    "https://github.com/sgl-project/sglang/releases/tag/v1.0.0": {
+      "checkedAt": "2026-12-01T10:45:52.132697+00:00",
+      "description": "SGLang is a high-performance serving framework for large language models and multimodal models. - Release v1.0.0 · sgl-project/sglang",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0"
+    },
+    "https://www.startupsfortherestofus.com/episodes/episode-861-ai-can-write-your-copy-can-it-close-the-sale-with-joanna-wiebe": {
+      "checkedAt": "2026-12-01T10:45:52.132697+00:00",
+      "description": "What if the problem isn't your copy, but your offer? In this episode, Rob Walling sits down with Joanna Wiebe, author of The Copyselling System, to talk about how founders can stop guessing at their copy. They dig into where AI helps and where it produces pages that are \"fine but not good,\" why",
+      "image": "https://www.startupsfortherestofus.com/wp-content/uploads/strou-twitter-2022.jpg",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://www.startupsfortherestofus.com/episodes/episode-861-ai-can-write-your-copy-can-it-close-the-sale-with-joanna-wiebe"
+    },
+    "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html": {
+      "checkedAt": "2026-12-01T10:45:52.132697+00:00",
+      "description": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+      "image": "https://www.ecb.europa.eu/paym/financial-stability/html/index/fsr_1000x750.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html"
+    },
+    "https://www.ithome.com/1/035/210.htm": {
+      "checkedAt": "2026-12-01T10:45:52.132697+00:00",
+      "description": "英伟达推出 Model Risk Bench 工具集，联合思科、Goodfire 等伙伴，覆盖 AI 模型风险识别、缓解全流程，支持 NIM 微服务部署。#英伟达#",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/035/210.htm"
+    },
+    "https://www.qbitai.com/2026/12/514193.html": {
+      "checkedAt": "2026-12-01T10:45:52.132697+00:00",
+      "description": "用更少的Token，兑现更强的智能。",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-1.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/514193.html"
+    },
+    "https://www.qbitai.com/2026/12/514133.html": {
+      "checkedAt": "2026-12-01T10:45:52.132697+00:00",
+      "description": "梗图、论文、CAD工程图全能重绘，还能拆开改",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/232fef93d7949f0596b4d31c0c19c856.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/514133.html"
+    },
+    "https://www.ithome.com/1/035/171.htm": {
+      "checkedAt": "2026-12-01T10:45:52.132697+00:00",
+      "description": "佰维存储在投资者关系活动中披露，将加强技术创新与市场拓展，提升高附加值产品占比，力争 2027 年 AI 新兴端侧存储业务营收不低于 100 亿元，并通过长协稳定晶圆供应，降低成本波动影响。#佰维存储#",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/035/171.htm"
+    },
+    "https://www.qbitai.com/2026/12/514127.html": {
+      "checkedAt": "2026-12-01T10:45:52.132697+00:00",
+      "description": "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/6a49bffa4f386d603dfd76fbc6bb237c.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/514127.html"
+    },
+    "https://www.qbitai.com/2026/12/514115.html": {
+      "checkedAt": "2026-12-01T10:45:52.132697+00:00",
+      "description": "直接瞄准“后量子密码”，并非传闻中的RSA/ECC问题",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/514115.html"
+    },
+    "https://www.qbitai.com/2026/12/514071.html": {
+      "checkedAt": "2026-12-01T10:45:52.132697+00:00",
+      "description": "当大模型开始理解材料、结构与工艺，制造业下一幕正在开场",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/0156c24e7845f8cc28a3187fe001cd3c.webp",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/514071.html"
+    },
+    "https://www.qbitai.com/2026/12/514038.html": {
+      "checkedAt": "2026-12-01T10:45:52.132697+00:00",
+      "description": "不必从头训模型",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/d60db10bc325e6e6a7a3b1c8eb6c23fb.gif",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/514038.html"
+    },
+    "https://www.qbitai.com/2026/12/514008.html": {
+      "checkedAt": "2026-12-01T10:45:52.132697+00:00",
+      "description": "全球AI前沿研究，又盯上了游戏",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/6f8e057f685a1a5f05b49ebdcb6a250e.jpeg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/514008.html"
+    },
+    "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026": {
+      "checkedAt": "2026-12-01T10:45:52.132697+00:00",
+      "description": "A Blog post by Hugging Face on Hugging Face",
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/62543749b777cd32720675c2/SnilgYSOf23n9dCGV1AqM.png",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
     }
   }
 }
