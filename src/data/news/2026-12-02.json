@@ -679,7 +679,7 @@
       "category": "经济观察",
       "kind": "论文预印本",
       "title": "Understanding Pandora's Rule Why It Works and When It Works",
-      "summary": "We study when ordered-search problems admit one-dimensional indices and what they imply for demand. A pairwise-regret method compares two possible first inspections through the value of leaving the other optional. It explains Pandora's reservation-price ordering and yields a symmetric-kernel test for index rules. For bundle search, gross substitutes is necessary but not sufficient for uniform indexability under unrestricted uncertainty. We identify conditions under which it is sufficient, including pure bundle search with arbitrary within-option dependence between selection values and direct i",
+      "summary": "We study when simple indices can solve complicated ordered search problems. We introduce a pairwise regret comparison method that explains Pandora's rule through the value of keeping later inspections optional. For bundle search, gross substitutes is necessary for a uniformly optimal index rule. Our rule ranks options by the gap between their reservation price and the value needed to improve the available bundle. Uniform optimality of this rule requires selection payoffs to equal the sum of selected values less a fixed bundle cost. Under this payoff, gross substitutes also guarantees optimalit",
       "why": "本条由公开订阅源自动收录，未作事实背书或人工解读。",
       "action": "打开发布者原文，核对完整背景与适用条件。",
       "sourceName": "arXiv · econ.TH",
@@ -696,7 +696,7 @@
       "author": "Michael Choi",
       "contentLanguage": "en",
       "titleZh": "理解潘多拉的统治,它为什么起作用,何时起作用",
-      "summaryZh": "我们研究的是订单搜索问题 承认单维指数 以及它们意味着需求。双智-regret方法通过离开另一个可选的值来比较两次可能的首次检查.它解释了潘多拉的预定价格订购,并产生了指数规则的对称内核测试.对于捆绑搜索,总的替代物是必要的,但不足以在不受限制的不确定性下统一索引。我们找出足够条件,包括在选择值和直接i之间任意进行捆绑式搜索。",
+      "summaryZh": "我们研究何时简单的指数可以解决复杂的有序搜索问题.我们采用了一种双向后悔比较方法,通过保留以后的视察可选性来解释潘多拉的规则。对于捆绑搜索,总的替代物对于统一的最佳指数规则是必要的.我们的规则根据其预订价格与改进现有捆绑所需的价值之间的差距来排列选择。这一规则的统一最佳性要求选择报酬等于选定价值的总和减去固定捆绑成本。在这种报酬下,总的替代物也保证了最佳的",
       "translationStatus": "ready",
       "translationProvider": "Argos 英中离线模型",
       "translationModel": "argos-en-zh-1.9-ct2-v1"
