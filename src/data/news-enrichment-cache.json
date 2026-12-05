@@ -5845,7 +5845,12 @@
     "4113b6395cb9c7fd1375cb92c770aee441d076c3f1cbcb9ac9f8c04bbcb545cd": "Sierra使用Codex来构建和扩展一个内部AI平台,帮助员工找到答案,为会议做准备,船码,等等.",
     "fcc25771b764ae72bf11d43851e197ec56fc9d2477dfa201be45fdd2eb5234c1": "QQ行为改变:消息默认得到一个ID,每个BaseMessage在创建时现在得到一个lc_ID,而不是id=None(#42073).id的类型不变(str QQ None);只有默认值改变.这在朗格拉夫运行被重播时保持消息ID的稳定,因此RemoveMessage,编辑和叉仍然能找到他们的消息.您可能注意到的 repr 、 str 、 model_ dump( ) 、 dumps( ) 以及转换_ to_ openai_messages( 包括_ id=True)现在包括自动标识 。快照测试和测试 断言msg.id是无。================= =============================================================================================================================================================================================================================================================================================================",
     "2f5265959c62c983f33a94707d3db574cb5db9c63b61218aa076d46430cf95cd": "v0.40.22-rc0 (韩语).",
-    "8dd12fc812e5b294917b94e93c00f0fa9cf03da7fd98b22f9350e75eaad5c728": "llm: 给 EmbeddingGemma 2 图像参考 280-token 预算 (# 20...)"
+    "8dd12fc812e5b294917b94e93c00f0fa9cf03da7fd98b22f9350e75eaad5c728": "llm: 给 EmbeddingGemma 2 图像参考 280-token 预算 (# 20...)",
+    "cb0bca707e2e18c9292aa634994079f4ad7270e7f5dd2d9e30cd7284c0098a13": "QQ社区智慧:错过建设的喜悦,事业成长对阵.金融稳定,为孩子制作AI漫画, 与首相作为金融专家合作,",
+    "8d9ea09eca8a0339cd6da6e2a29a130e8572523a20418407d2048703333cb7d6": "社区智慧308",
+    "80e3689507674ed0a2e63edca09b79acf96b891137d489fab78fa1a80683b098": "OpenAI和Anthropic关于密码学最近进展的联合声明",
+    "0b6cc015bc17748451c11256428d8245861276e1719c143ed4848a9f89b74c33": "OpenAI和Anthropic报告一些在线密码学的弱点,",
+    "9cd258b819fce6d8099bc7665545d987a5b6868dc06a4fd5f646a75a27f05a52": "改变的渲染器:仅由@dhiltgen在20178 墨水中发布@dhiltgen的推理努力水平: 由@dhiltgen在20127mlxrunner加快Inkling 2 Mini on Metal: 由@dhiltgen在#19745 llm中持续闲置的对话缓存:让 EmbeddingGemma 2 映像 由@jaingaurav在#20157 Full Changelog 中提供参考 280-token的预算 : v0.40.21...v0.40.22-rc0"
   },
   "articles": {
     "https://blog.cloudflare.com/clef-decision-models/": {
@@ -30722,6 +30727,41 @@
       "image": "https://i.qbitai.com/wp-content/uploads/2026/12/835a3855d3ed6683ca7464cd3f20bb38.jpeg",
       "kind": "原文配图",
       "imageSourceUrl": "https://www.qbitai.com/2026/12/515097.html"
+    },
+    "https://www.ithome.com/1/037/556.htm": {
+      "checkedAt": "2026-12-05T20:21:23.977792+00:00",
+      "description": "美国新泽西州多个家庭正起诉微软及数据中心背后的两家公司，称该中心持续不断的噪音导致孩子无法入睡、房屋震颤，并影响居民健康。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/037/556.htm"
+    },
+    "https://decohack.com/producthunt-daily-2026-12-05/": {
+      "checkedAt": "2026-12-05T20:21:23.977792+00:00",
+      "description": "SoduWork：适用于各类岗位的人工智能；finerd split：一个可以在你们的群聊中帮忙分摊费用的AI助手；Otari by Mozilla AI：每个代理所需的模型和工具；Pictory：在Pictory、Claude或ChatGPT中制作完整的视频。；Deeta：记住你需要了解的联系人信息。",
+      "image": "https://decohack.com/producthunt-daily-2026-12-05/opengraph-image?f8ffb0d666431a57",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://decohack.com/producthunt-daily-2026-12-05/"
+    },
+    "https://www.eeo.com.cn/2026/1205/1114836.shtml": {
+      "checkedAt": "2026-12-05T20:21:23.977792+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/1F8618801244950542BBFCCF46856BB4.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1205/1114836.shtml"
+    },
+    "https://www.eeo.com.cn/2026/1205/1114824.shtml": {
+      "checkedAt": "2026-12-05T20:21:23.977792+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/1F8618801244950542BBFCCF46856BB4.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1205/1114824.shtml"
+    },
+    "https://openai.com/index/joint-statement-recent-advances-cryptography": {
+      "checkedAt": "2026-12-05T20:21:23.977792+00:00",
+      "description": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://openai.com/index/joint-statement-recent-advances-cryptography"
     }
   }
 }

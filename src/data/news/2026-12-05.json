@@ -179,11 +179,7 @@
       "sourceLanguage": "zh",
       "summaryTruncated": false,
       "author": "",
-      "contentLanguage": "zh",
-      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/1F8618801244950542BBFCCF46856BB4.jpg",
-      "imageAlt": "原文配图：过半私募基金经理看好12月份A股行情 24.91%的私募基金经理计划在12月份加仓",
-      "imageKind": "原文配图",
-      "imageSourceUrl": "https://www.eeo.com.cn/2026/1205/1113843.shtml"
+      "contentLanguage": "zh"
     },
     {
       "id": "feed-bb40a924f05c8cf4855f",
@@ -297,11 +293,7 @@
       "sourceLanguage": "zh",
       "summaryTruncated": false,
       "author": "",
-      "contentLanguage": "zh",
-      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/1F8618801244950542BBFCCF46856BB4.jpg",
-      "imageAlt": "原文配图：空天信息产业起势 多地布局按下“快进键”",
-      "imageKind": "原文配图",
-      "imageSourceUrl": "https://www.eeo.com.cn/2026/1205/1113842.shtml"
+      "contentLanguage": "zh"
     },
     {
       "id": "feed-4d233fcb8e8623e42c81",
@@ -2294,7 +2286,7 @@
       "category": "AI 协作",
       "kind": "版本发布",
       "title": "v0.40.22-rc0",
-      "summary": "llm: give EmbeddingGemma 2 images the reference 280-token budget ( #20 …",
+      "summary": "What's Changed renderers: advertise only Qwen4's reasoning effort levels by @dhiltgen in #20178 inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in #20127 mlxrunner: persist inactive conversation caches by @dhiltgen in #19745 llm: give EmbeddingGemma 2 images the reference 280-token budget by @jaingaurav in #20157 Full Changelog : v0.40.21...v0.40.22-rc0",
       "why": "本条由公开订阅源自动收录，未作事实背书或人工解读。",
       "action": "打开发布者原文，核对完整背景与适用条件。",
       "sourceName": "ollama/ollama",
@@ -2308,10 +2300,10 @@
       "automated": true,
       "sourceLanguage": "en",
       "summaryTruncated": false,
-      "author": "jaingaurav",
+      "author": "github-actions[bot]",
       "contentLanguage": "en",
       "titleZh": "ollama 版本更新 · v0.40.22-rc0",
-      "summaryZh": "llm: 给 EmbeddingGemma 2 图像参考 280-token 预算 (# 20...)",
+      "summaryZh": "改变的渲染器:仅由@dhiltgen在20178 墨水中发布@dhiltgen的推理努力水平: 由@dhiltgen在20127mlxrunner加快Inkling 2 Mini on Metal: 由@dhiltgen在#19745 llm中持续闲置的对话缓存:让 EmbeddingGemma 2 映像 由@jaingaurav在#20157 Full Changelog 中提供参考 280-token的预算 : v0.40.21...v0.40.22-rc0",
       "translationStatus": "ready",
       "translationProvider": "Argos 英中离线模型",
       "translationModel": "argos-en-zh-1.9-ct2-v1"
