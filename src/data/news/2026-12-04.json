@@ -1096,7 +1096,7 @@
       "category": "AI 协作",
       "kind": "版本发布",
       "title": "langchain-core==1.9.0",
-      "summary": "Changes since langchain-core==1.8.5 release(core): 1.9.0 ( #42242 ) feat(core): give every BaseMessage an id by default ( #42073 ) feat(core): prepare message ids for an auto-generated default ( #42069 ) fix(core): standardize more content block shapes in content_blocks ( #42205 ) fix(core): resolve block translators for hyphenated provider names ( #42225 ) feat(core): expose prompt-cache policies in model profiles ( #42204 ) release(core): 1.8.6 ( #42190 ) fix(core,langchain,langchain-classic,anthropic,openrouter): replace retiring Claude 4.5 models ( #42053 ) fix(core): decode JSON Pointer e",
+      "summary": "⚠️ Behavior change: messages get an id by default Every BaseMessage now gets an lc_ id when it's created, instead of id=None ( #42073 ). The type of id is unchanged ( str | None ); only the default value changed. This keeps message ids stable when a LangGraph run is replayed, so RemoveMessage , edits and forks still find their message. What you might notice repr , str , model_dump() , dumps() and convert_to_openai_messages(include_id=True) now include the auto id. Snapshot tests and tests that assert msg.id is None will fail. == ignores auto ids, so HumanMessage(\"x\") == HumanMessage(\"x\") is st",
       "why": "本条由公开订阅源自动收录，未作事实背书或人工解读。",
       "action": "打开发布者原文，核对完整背景与适用条件。",
       "sourceName": "langchain-ai/langchain",
@@ -1113,7 +1113,7 @@
       "author": "github-actions[bot]",
       "contentLanguage": "en",
       "titleZh": "(原始内容存档于2018-09-21). Langchain-core = 1.",
-      "summaryZh": "自 langchain-core == 1.8.5 发布(核心): 1.9.0 (# 42242) feat(核心): 默认给每个 BaseMessage a id (# 422073) feat(核心):为自动生成的默认(# 4269) 固定(核心): 将内容块形状标准化在内容_块(# 42205) 固定(核心):为连字符提供商名称(# 42225) 指定块翻译(核心):在模式配置(# 42204) 发布(核心): 1.8.6 (# 42190) 固定(核心, 连锁, 连锁-经典, 人类, 开路特): 替换退休Claude 4.5型号 (# 42053) 固定(核心): 解码 JSON Pointer e",
+      "summaryZh": "QQ行为改变:消息默认得到一个ID,每个BaseMessage在创建时现在得到一个lc_ID,而不是id=None(#42073).id的类型不变(str QQ None);只有默认值改变.这在朗格拉夫运行被重播时保持消息ID的稳定,因此RemoveMessage,编辑和叉仍然能找到他们的消息.您可能注意到的 repr 、 str 、 model_ dump( ) 、 dumps( ) 以及转换_ to_ openai_messages( 包括_ id=True)现在包括自动标识 。快照测试和测试 断言msg.id是无。================= =============================================================================================================================================================================================================================================================================================================",
       "translationStatus": "ready",
       "translationProvider": "Argos 英中离线模型",
       "translationModel": "argos-en-zh-1.9-ct2-v1"

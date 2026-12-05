@@ -5826,7 +5826,24 @@
     "e14ffbc247af9fc357189fd17d321e62edc1a441173c4a792a100523ff1b5c6d": "Medlean:在MLLMs时代恢复正式医疗核查作为安全世界模式的一个适度步骤",
     "a191a6d7c6eead249f8348589ea0c7988a523aa0b0860b04e6783bd35659a7aa": "正式的医学核查将临床准则编码为数理逻辑,以审计护理计划,然而传统工具在沉重的编码负担,人工取出记录,以及不透明的输出下被停滞.相反地,多式联运和大语言模型(MLLMs和LLMs)在临床文本处理方面表现优异,但仍在缺失测试的情况下释放出禁用疗法,并省去了强制性临床责任。我们调查是否可恢复正式的医疗核查,同时将MLLMs作为其互动安全世界模式。以肿瘤学为重点,我们引入了MedLean,一个两阶段的Lean 4框架",
     "28eeb9dec22100e045c0cee45a26f5b581659b2380785189b56d023f03286494": "USC AIHUb: 高等教育共享基因AI基础设施的设计与经验特征",
-    "e6bb2bea1ed80b09256858ce7a01ac54f6a388f573945869ea4188b5768280ed": "大学在管理GPU能力、服务治理和模型整合方面的制约的同时,面临着对基因AI日益增长的需求.我们向USC AIHub介绍由大学主办的基因AI服务,将Open WebUI,LiteLLM,Ollama,和vLLLM整合在一个配备了四个NVIDIA H100 GPU的服务器上.我们通过四个有代表性的工作量家庭来描述该平台:学术问题回答、代理编程、检索生成(RAG)和多模式图像理解,并辅之以一个并行的推论基准。1500 MMLU上 5个模型,尼莫特"
+    "e6bb2bea1ed80b09256858ce7a01ac54f6a388f573945869ea4188b5768280ed": "大学在管理GPU能力、服务治理和模型整合方面的制约的同时,面临着对基因AI日益增长的需求.我们向USC AIHub介绍由大学主办的基因AI服务,将Open WebUI,LiteLLM,Ollama,和vLLLM整合在一个配备了四个NVIDIA H100 GPU的服务器上.我们通过四个有代表性的工作量家庭来描述该平台:学术问题回答、代理编程、检索生成(RAG)和多模式图像理解,并辅之以一个并行的推论基准。1500 MMLU上 5个模型,尼莫特",
+    "c8e2e4a49c87746b39c201ae8a5aef9b706c116e014ef31ed58b302ab4e8cac4": "自 langchain \\\\ 1.5.2 发布(langchain): 1.5.3.dev1 发布(langine): 1.6.0a1 refactor(lange):从工具搜索中卸载=\"auto\"从工具搜索中卸载/langchain/tool-search-5-per-user-tool变为ccurme/langchain/tool-search-8-native 合并/langchain/tool-search-4-per-search fix(lang):在分数阈值(Merg)下停止扩大嵌入搜索",
+    "064c82cec395ff3cf172dc18b3f2a88454dc1d2cf65741107f375f0393f23429": "朗链-开口语 = 1.8.7",
+    "882d6259238ee4f1682b13f67746ce1e286d82eadda3d9ca6c9cf7c825ebd212": "自 langchain-openai = 1.8.6 发布后的变化(openai): 1.8.7 (# 42275) 固定(openai): 捆绑的溪流打开等待与溪流_chunk_timeout (# 42252) 重构: Python 3.10 移除后清理(# 41860)",
+    "fc2e6be44f82719cb59638357f34c74196e739db4a27fd88e94df0ff6434002d": "(原始内容存档于2017-10-03). Langchain-Hanicic = 1.",
+    "51fa1f6dc5e1bdd6ee06623f1395997151d6650f6701e06a7a4e658613c34965": "langchain-harmic == 1.8.0 发布(人类):1.9.0(#42276) feat(人类):在ChatAnthropic(#42254)中加入stream_chunk_timeout(人类): 尊重习惯 http客户端超时并接受人类. Timeout(#42253) feat(人类): 前进的资质和对人类客户端的认证(#40338)",
+    "c8049f342aed32f1fff34bed6fdede0f89c4588986aefc9022678b7651ebc736": "长链-核心=1.9.1",
+    "a305826840be345e2b2fdc13d7aeb9fa50b5b04377750be4eb79ad9e74b6f990": "自 langchain-core == 1.9. 发布(核心): 1.9.1 (# 42274) 固定(核心): 比较 RemoveMessage target ids (# 42273) 重构: Python 3.10 removement(# 41860) feat(core):从 tracker 发送明确取消/中断运行状态(# 41785)",
+    "ce0bf8d6b061edcbb57fe220dab4aeab640b0bf244cb8136b1b5fe3f1b010447": "要写得更好,就打破规矩",
+    "27b32bbd3d40ddf1ddb1354cb2b4c55efb1d95b20cd5874aab1dc23b15c8774a": "我们之前想写什么,那么遵守规则有什么意义呢?继续阅读 UX 集体",
+    "7af87e3727f4427abc37caf2a2bcd5436774963beaa515ad1568e66cceee82a4": "UX 研究骗局",
+    "b4689d4d814e138af3c5ee7d4c9aac0943a09a7b2e180ab08eb13d6ebb96c624": "使用这个欺骗表为产品开发的每个阶段选择UX研究方法和活动:发现,探索,测试,和聆听.",
+    "922ca33f470dfe9cd7ecf0963591dae0d616dbfa74c3cf722972ca676d20628c": "设计系统 101",
+    "dd090441f33f71df8683b483a514fcd82a3d03a22ce37cb5ace7c5cbffc73900": "一个设计系统是一套标准,用于规模化管理设计,减少冗余,并创建跨频道的共享语言和视觉一致性.",
+    "128860809a452a439114c284674339505787aacab5cb11216c964070108fa414": "联邦储备委员会宣布批准第一银行集团的申请",
+    "779a506100e50b2a4a60a0c9b273bc8a31f8489ef697465b8f5636b2d161a6e5": "Sierra在2天内用 Codex 完成了3个月的工作",
+    "4113b6395cb9c7fd1375cb92c770aee441d076c3f1cbcb9ac9f8c04bbcb545cd": "Sierra使用Codex来构建和扩展一个内部AI平台,帮助员工找到答案,为会议做准备,船码,等等.",
+    "fcc25771b764ae72bf11d43851e197ec56fc9d2477dfa201be45fdd2eb5234c1": "QQ行为改变:消息默认得到一个ID,每个BaseMessage在创建时现在得到一个lc_ID,而不是id=None(#42073).id的类型不变(str QQ None);只有默认值改变.这在朗格拉夫运行被重播时保持消息ID的稳定,因此RemoveMessage,编辑和叉仍然能找到他们的消息.您可能注意到的 repr 、 str 、 model_ dump( ) 、 dumps( ) 以及转换_ to_ openai_messages( 包括_ id=True)现在包括自动标识 。快照测试和测试 断言msg.id是无。================= ============================================================================================================================================================================================================================================================================================================="
   },
   "articles": {
     "https://blog.cloudflare.com/clef-decision-models/": {
@@ -30549,6 +30566,76 @@
       "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-7.png",
       "kind": "原文配图",
       "imageSourceUrl": "https://www.qbitai.com/2026/12/514845.html"
+    },
+    "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3.dev1": {
+      "checkedAt": "2026-12-05T02:24:19.573524+00:00",
+      "description": "The agent engineering platform. Contribute to langchain-ai/langchain development by creating an account on GitHub.",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3.dev1"
+    },
+    "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.7": {
+      "checkedAt": "2026-12-05T02:24:19.573524+00:00",
+      "description": "The agent engineering platform. Contribute to langchain-ai/langchain development by creating an account on GitHub.",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.7"
+    },
+    "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.0": {
+      "checkedAt": "2026-12-05T02:24:19.573524+00:00",
+      "description": "The agent engineering platform. Contribute to langchain-ai/langchain development by creating an account on GitHub.",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.0"
+    },
+    "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.1": {
+      "checkedAt": "2026-12-05T02:24:19.573524+00:00",
+      "description": "The agent engineering platform. Contribute to langchain-ai/langchain development by creating an account on GitHub.",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.1"
+    },
+    "https://www.nngroup.com/articles/ux-research-cheat-sheet/": {
+      "checkedAt": "2026-12-05T02:24:19.573524+00:00",
+      "description": "User research can be done at any point in the design cycle. This list of methods and activities can help you decide which to use when.",
+      "image": "https://media.nngroup.com/media/articles/opengraph_images/UXResearchCheatSheet_Social-Media-Posts_2021-03.png",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://www.nngroup.com/articles/ux-research-cheat-sheet/"
+    },
+    "https://www.nngroup.com/articles/design-systems-101/": {
+      "checkedAt": "2026-12-05T02:24:19.573524+00:00",
+      "description": "A design system is a set of standards for managing design at scale, reducing redundancy and creating a shared language and visual consistency across channels.",
+      "image": "https://media.nngroup.com/media/articles/opengraph_images/Design-Systems-101_Social-Medial-Posts_2021-92.png",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://www.nngroup.com/articles/design-systems-101/"
+    },
+    "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm": {
+      "checkedAt": "2026-12-05T02:24:19.573524+00:00",
+      "description": "The Federal Reserve Board on Friday announced its approval of the application by First Bancorp, of Southern Pines, North Carolina, to merge with First Carolina",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm"
+    },
+    "https://www.ithome.com/1/037/356.htm": {
+      "checkedAt": "2026-12-05T02:24:19.573524+00:00",
+      "description": "科技媒体 Android Headline 昨日（12 月 4 日）发布博文，报道称高通有望在明年 3 月召开的世界移动通信大会（MWC 2027）上，面向手机和平板电脑推出专用 AI 协处理器。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/037/356.htm"
+    },
+    "https://www.ithome.com/1/037/340.htm": {
+      "checkedAt": "2026-12-05T02:24:19.573524+00:00",
+      "description": "YouTube 通过官方博客宣布，完全由 AI 生成的音乐将无法获得 YouTube Premium 订阅收入分成，上传这些歌曲的用户也因此无法从中获利。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/037/340.htm"
+    },
+    "https://openai.com/business/customer-stories/sierra-internal-ai-codex": {
+      "checkedAt": "2026-12-05T02:24:19.573524+00:00",
+      "description": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5mpKOX08Mu3GehDy7Tc9Ts/67d3138e9e55851fb909c1ff4a566710/Sierra-SEO-1920.png?w=1600&h=900&fit=fill",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
     }
   }
 }
