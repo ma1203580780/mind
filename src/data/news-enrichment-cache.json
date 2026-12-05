@@ -5843,7 +5843,9 @@
     "128860809a452a439114c284674339505787aacab5cb11216c964070108fa414": "联邦储备委员会宣布批准第一银行集团的申请",
     "779a506100e50b2a4a60a0c9b273bc8a31f8489ef697465b8f5636b2d161a6e5": "Sierra在2天内用 Codex 完成了3个月的工作",
     "4113b6395cb9c7fd1375cb92c770aee441d076c3f1cbcb9ac9f8c04bbcb545cd": "Sierra使用Codex来构建和扩展一个内部AI平台,帮助员工找到答案,为会议做准备,船码,等等.",
-    "fcc25771b764ae72bf11d43851e197ec56fc9d2477dfa201be45fdd2eb5234c1": "QQ行为改变:消息默认得到一个ID,每个BaseMessage在创建时现在得到一个lc_ID,而不是id=None(#42073).id的类型不变(str QQ None);只有默认值改变.这在朗格拉夫运行被重播时保持消息ID的稳定,因此RemoveMessage,编辑和叉仍然能找到他们的消息.您可能注意到的 repr 、 str 、 model_ dump( ) 、 dumps( ) 以及转换_ to_ openai_messages( 包括_ id=True)现在包括自动标识 。快照测试和测试 断言msg.id是无。================= ============================================================================================================================================================================================================================================================================================================="
+    "fcc25771b764ae72bf11d43851e197ec56fc9d2477dfa201be45fdd2eb5234c1": "QQ行为改变:消息默认得到一个ID,每个BaseMessage在创建时现在得到一个lc_ID,而不是id=None(#42073).id的类型不变(str QQ None);只有默认值改变.这在朗格拉夫运行被重播时保持消息ID的稳定,因此RemoveMessage,编辑和叉仍然能找到他们的消息.您可能注意到的 repr 、 str 、 model_ dump( ) 、 dumps( ) 以及转换_ to_ openai_messages( 包括_ id=True)现在包括自动标识 。快照测试和测试 断言msg.id是无。================= =============================================================================================================================================================================================================================================================================================================",
+    "2f5265959c62c983f33a94707d3db574cb5db9c63b61218aa076d46430cf95cd": "v0.40.22-rc0 (韩语).",
+    "8dd12fc812e5b294917b94e93c00f0fa9cf03da7fd98b22f9350e75eaad5c728": "llm: 给 EmbeddingGemma 2 图像参考 280-token 预算 (# 20...)"
   },
   "articles": {
     "https://blog.cloudflare.com/clef-decision-models/": {
@@ -30636,6 +30638,90 @@
       "image": "https://images.ctfassets.net/kftzwdyauwt9/5mpKOX08Mu3GehDy7Tc9Ts/67d3138e9e55851fb909c1ff4a566710/Sierra-SEO-1920.png?w=1600&h=900&fit=fill",
       "kind": "原文封面",
       "imageSourceUrl": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+    },
+    "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0": {
+      "checkedAt": "2026-12-05T11:08:06.893772+00:00",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. - Release v0.40.22-rc0 · ollama/ollama",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0"
+    },
+    "https://www.qbitai.com/2026/12/515552.html": {
+      "checkedAt": "2026-12-05T11:08:06.893772+00:00",
+      "description": "循环放进编码器，真的更有用吗？",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/24a009a2006e6e969f520a3197f5e1cb.webp",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/515552.html"
+    },
+    "https://www.qbitai.com/2026/12/515539.html": {
+      "checkedAt": "2026-12-05T11:08:06.893772+00:00",
+      "description": "Anthropic公开历代Claude训练底牌",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/69abc1c2f6fe453d921186a4f90ef38d.webp",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/515539.html"
+    },
+    "https://www.qbitai.com/2026/12/515519.html": {
+      "checkedAt": "2026-12-05T11:08:06.893772+00:00",
+      "description": "1999年，Agent就得有记忆了",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/b8b1b20ec3ba29b752967716fd1dd68c.webp",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/515519.html"
+    },
+    "https://www.qbitai.com/2026/12/515507.html": {
+      "checkedAt": "2026-12-05T11:08:06.893772+00:00",
+      "description": "两条技术路线，寻找四维空间的反例",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/b1fc54d8e1722aa1d0d1fe6cea807195.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/515507.html"
+    },
+    "https://www.qbitai.com/2026/12/515458.html": {
+      "checkedAt": "2026-12-05T11:08:06.893772+00:00",
+      "description": "MiniCPM5-15B-A2.5B，了解一下~",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/c5558934bba27e08503091b83d0b7a5f.webp",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/515458.html"
+    },
+    "https://www.ithome.com/1/037/449.htm": {
+      "checkedAt": "2026-12-05T11:08:06.893772+00:00",
+      "description": "当地时间 4 日，英国国王查尔斯三世在白金汉宫举行招待会，与谷歌 DeepMind、英伟达、OpenAI、Anthropic、微软和亚马逊的高管共同发布一套联合制定的原则。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/037/449.htm"
+    },
+    "https://www.qbitai.com/2026/12/515422.html": {
+      "checkedAt": "2026-12-05T11:08:06.893772+00:00",
+      "description": "想睡个好觉，原来咱还得关心下维D补的够不够。",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/af15a596998eda9689c428b942506b5c.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/515422.html"
+    },
+    "https://www.qbitai.com/2026/12/515393.html": {
+      "checkedAt": "2026-12-05T11:08:06.893772+00:00",
+      "description": "CEO顶着面包来开会，员工在Slack上跟他吵架，这就是Anthropic。",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/50a3061aedbec6b7775d489eee44d640.jpeg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/515393.html"
+    },
+    "https://www.qbitai.com/2026/12/515122.html": {
+      "checkedAt": "2026-12-05T11:08:06.893772+00:00",
+      "description": "机器的身体可以被丢进火炉，但本事得留下来。",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/942f913519e08eed52907d7789be847e.gif",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/515122.html"
+    },
+    "https://www.qbitai.com/2026/12/515109.html": {
+      "checkedAt": "2026-12-05T11:08:06.893772+00:00",
+      "description": "AI解题就像直接抄答案",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/853a2e4a7402d962aee557cfe22445aa.webp",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/515109.html"
+    },
+    "https://www.qbitai.com/2026/12/515097.html": {
+      "checkedAt": "2026-12-05T11:08:06.893772+00:00",
+      "description": "同一块英伟达板子，开源手搓反杀官方TensorRT？",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/835a3855d3ed6683ca7464cd3f20bb38.jpeg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/515097.html"
     }
   }
 }
