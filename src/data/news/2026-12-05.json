@@ -92,7 +92,11 @@
       "sourceLanguage": "zh",
       "summaryTruncated": true,
       "author": "alinkgram",
-      "contentLanguage": "zh"
+      "contentLanguage": "zh",
+      "image": "https://indiehackers-1251406926.cos.ap-chengdu.myqcloud.com/hackers/7cl3u.png",
+      "imageAlt": "原文配图：做了个 200 多个工具的浏览器工具站，文件大多在本地处理，想听听哪里不好用",
+      "imageKind": "原文配图",
+      "imageSourceUrl": "https://w2solo.com/topics/8823"
     },
     {
       "id": "feed-08efc43319a8180cdc07",

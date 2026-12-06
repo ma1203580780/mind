@@ -5850,7 +5850,11 @@
     "8d9ea09eca8a0339cd6da6e2a29a130e8572523a20418407d2048703333cb7d6": "社区智慧308",
     "80e3689507674ed0a2e63edca09b79acf96b891137d489fab78fa1a80683b098": "OpenAI和Anthropic关于密码学最近进展的联合声明",
     "0b6cc015bc17748451c11256428d8245861276e1719c143ed4848a9f89b74c33": "OpenAI和Anthropic报告一些在线密码学的弱点,",
-    "9cd258b819fce6d8099bc7665545d987a5b6868dc06a4fd5f646a75a27f05a52": "改变的渲染器:仅由@dhiltgen在20178 墨水中发布@dhiltgen的推理努力水平: 由@dhiltgen在20127mlxrunner加快Inkling 2 Mini on Metal: 由@dhiltgen在#19745 llm中持续闲置的对话缓存:让 EmbeddingGemma 2 映像 由@jaingaurav在#20157 Full Changelog 中提供参考 280-token的预算 : v0.40.21...v0.40.22-rc0"
+    "9cd258b819fce6d8099bc7665545d987a5b6868dc06a4fd5f646a75a27f05a52": "改变的渲染器:仅由@dhiltgen在20178 墨水中发布@dhiltgen的推理努力水平: 由@dhiltgen在20127mlxrunner加快Inkling 2 Mini on Metal: 由@dhiltgen在#19745 llm中持续闲置的对话缓存:让 EmbeddingGemma 2 映像 由@jaingaurav在#20157 Full Changelog 中提供参考 280-token的预算 : v0.40.21...v0.40.22-rc0",
+    "917d1e1f9a502496dbfb416c2ecb1f45215842d46d7376479fc7348b23087447": "挑菊花的叉车",
+    "86ff6388503ffe6fdd55e68e64d07dfcda22ee01327c2f280d598807290551dc": "许多AI功能正在取代实用的小工具.值得建造的软件可以让开,让工作完成.由乔恩·萨布提斯(英语:Jon Sabutis)作说明.由GPT Astra公司制造的.有一种我爱的软件,它越来越难找到。它只做一项工作。开得很快明天和今天一样一个星期后,你不再注意到它,这是最好的事情 任何人都可以说一个工具。在过去的一年中,许多这些工具被逐一交换,换来更大的工具。我键盘上面的字条我祖母的语音助理",
+    "a860cd97e1301aac6fd062662902bba290d145a3959dec8021d29fc3fb632ba5": "为了得到一个很好的出口,不要建设一个出口",
+    "76fe5f0bf6cc4c6ba1e0e72a7940750c2ffc4455fe2dee0c4df5834cb25a7ead": "企业很少出售.如果你打算卖掉你的,但没人买,你还跑什么?"
   },
   "articles": {
     "https://blog.cloudflare.com/clef-decision-models/": {
@@ -30811,6 +30815,63 @@
       "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-12.png",
       "kind": "原文配图",
       "imageSourceUrl": "https://www.qbitai.com/2026/12/515585.html"
+    },
+    "https://www.v2ex.com/t/1262542": {
+      "checkedAt": "2026-12-06T18:51:24.937706+00:00",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "https://www.eeo.com.cn/2026/1207/1115921.shtml": {
+      "checkedAt": "2026-12-06T18:51:24.937706+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/1F8618801244950542BBFCCF46856BB4.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1207/1115921.shtml"
+    },
+    "https://www.ithome.com/1/037/778.htm": {
+      "checkedAt": "2026-12-06T18:51:24.937706+00:00",
+      "description": "韩国教育部今日表示，将从明年 3 月起推进“大学生 AI 共同订阅支持项目”，让大学生无需承担个人费用即可在学业和研究中使用生成式人工智能。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/037/778.htm"
+    },
+    "https://decohack.com/producthunt-daily-2026-12-06/": {
+      "checkedAt": "2026-12-06T18:51:24.937706+00:00",
+      "description": "Clipjack：将《侠盗猎车手 VI》的直播内容制作成人们喜欢重温的短视频。；Wispr Flow Canto-2：Wispr Flow的新语音模型，比Canto-1大了10倍。；Notion Notetaker：为你、你的团队和你的人工智能助手提供会议纪要功能；CybeDefend Open Source：你编程助手运行的开源Snyk替代工具；Toat：一个拥有自己手机的人工智能助手，让你可以放下自己的手机。",
+      "image": "https://decohack.com/producthunt-daily-2026-12-06/opengraph-image?f8ffb0d666431a57",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://decohack.com/producthunt-daily-2026-12-06/"
+    },
+    "https://www.eeo.com.cn/2026/1207/1115920.shtml": {
+      "checkedAt": "2026-12-06T18:51:24.937706+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/1F8618801244950542BBFCCF46856BB4.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1207/1115920.shtml"
+    },
+    "https://www.ithome.com/1/037/763.htm": {
+      "checkedAt": "2026-12-06T18:51:24.937706+00:00",
+      "description": "2026 搜狐视频关注流国风盛典于 12 月 6 日在北京举办。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/037/763.htm"
+    },
+    "https://www.eeo.com.cn/2026/1207/1115919.shtml": {
+      "checkedAt": "2026-12-06T18:51:24.937706+00:00",
+      "error": "<urlopen error [Errno 104] Connection reset by peer>"
+    },
+    "https://www.ithome.com/1/037/753.htm": {
+      "checkedAt": "2026-12-06T18:51:24.937706+00:00",
+      "description": "这份报告借鉴 Spotify 年度总结形式，将员工按 AI 使用水平分为四类，展示高频工具、Token 消耗量、智能体使用情况等，并依据使用习惯匹配麦肯锡历史人物 AI 人格形象，旨在帮助员工发现新工具、明确学习方向。##麦肯锡##AI年度报告#",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/037/753.htm"
+    },
+    "https://www.eeo.com.cn/2026/1207/1115918.shtml": {
+      "checkedAt": "2026-12-06T18:51:24.937706+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/1F8618801244950542BBFCCF46856BB4.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1207/1115918.shtml"
     }
   }
 }
