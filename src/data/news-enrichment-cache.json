@@ -30762,6 +30762,55 @@
       "image": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill",
       "kind": "原文封面",
       "imageSourceUrl": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+    },
+    "https://www.v2ex.com/t/1262503": {
+      "checkedAt": "2026-12-06T10:15:12.101080+00:00",
+      "description": "独立开发者 👨‍💻 - @jplay - 现在软件开发成本和复刻难度都降到了极低的水平，中轻度应用难以构建护城河，重度应用成本大头不在开发上，那么独立开发者该如何找到合适的方向切入？有没有大佬分享下自身的成功样例，或者介绍下打法也行。",
+      "image": "https://i.v2ex.co/wq2q97Krl.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.v2ex.com/t/1262503"
+    },
+    "https://solo.xin/topic/6395": {
+      "checkedAt": "2026-12-06T10:15:12.101080+00:00",
+      "description": "如果你的 SaaS 或独立站主要服务欧盟用户，最近又在考虑续约、换云或自托管，有个日期值得记下来： 2027 年 1 月 12 日 。从这天起，按照欧盟《数据法案》第 29 条，适用范围内的 云服务商 不得向客户收取切换费用，包括为完成切换而产生的数据传出费。合同里的常规服务费、提前解约费，以及你自己承担的迁移工时，…",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://solo.xin/topic/6395"
+    },
+    "https://www.eeo.com.cn/2026/1206/1115739.shtml": {
+      "checkedAt": "2026-12-06T10:15:12.101080+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/1F8618801244950542BBFCCF46856BB4.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1206/1115739.shtml"
+    },
+    "https://www.eeo.com.cn/2026/1206/1115554.shtml": {
+      "checkedAt": "2026-12-06T10:15:12.101080+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/1F8618801244950542BBFCCF46856BB4.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1206/1115554.shtml"
+    },
+    "https://www.ithome.com/1/037/687.htm": {
+      "checkedAt": "2026-12-06T10:15:12.101080+00:00",
+      "description": "指引阐释了现行专利法律框架下的审查标准，涉及伦理、动物品种、疾病诊断治疗方法、外科手术方法及说明书公开等五大问题。该指引旨在引导创新主体提升专利申请质量。##人工智能 +##脑机接口#",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/037/687.htm"
+    },
+    "https://www.qbitai.com/2026/12/515599.html": {
+      "checkedAt": "2026-12-06T10:15:12.101080+00:00",
+      "description": "Agent框架也有苦涩的教训",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-2-11.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/515599.html"
+    },
+    "https://www.qbitai.com/2026/12/515585.html": {
+      "checkedAt": "2026-12-06T10:15:12.101080+00:00",
+      "description": "皮衣换成了夹克，没变的是面临的危机。",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-12.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/515585.html"
     }
   }
 }
