@@ -5854,7 +5854,10 @@
     "917d1e1f9a502496dbfb416c2ecb1f45215842d46d7376479fc7348b23087447": "挑菊花的叉车",
     "86ff6388503ffe6fdd55e68e64d07dfcda22ee01327c2f280d598807290551dc": "许多AI功能正在取代实用的小工具.值得建造的软件可以让开,让工作完成.由乔恩·萨布提斯(英语:Jon Sabutis)作说明.由GPT Astra公司制造的.有一种我爱的软件,它越来越难找到。它只做一项工作。开得很快明天和今天一样一个星期后,你不再注意到它,这是最好的事情 任何人都可以说一个工具。在过去的一年中,许多这些工具被逐一交换,换来更大的工具。我键盘上面的字条我祖母的语音助理",
     "a860cd97e1301aac6fd062662902bba290d145a3959dec8021d29fc3fb632ba5": "为了得到一个很好的出口,不要建设一个出口",
-    "76fe5f0bf6cc4c6ba1e0e72a7940750c2ffc4455fe2dee0c4df5834cb25a7ead": "企业很少出售.如果你打算卖掉你的,但没人买,你还跑什么?"
+    "76fe5f0bf6cc4c6ba1e0e72a7940750c2ffc4455fe2dee0c4df5834cb25a7ead": "企业很少出售.如果你打算卖掉你的,但没人买,你还跑什么?",
+    "ee377cd1d723da02a9c77cae005938bc6f837ea89d03a5603fdf408a89f10179": "企业很少出售.如果你打算卖掉你的,但没人买,你还跑什么?",
+    "4d98093329392a62ef15616207dd425bba7bd54b37c7bc037f98115cf243b319": "v0.35.0rc2: [XPU][CI]Fix (BMG) Quen3-30B + V1 KV 连接器路径问题(# 71451)",
+    "2c67a50baa26abc35f6d1e39f3bc809b399221f815b1944a4978d7f0ebd9db1c": "签名日期:zengxian xiangdong.zeng@intel.com 共同作者日期:vllm-agent craw@inferact.ai(摘自承诺1920eae)"
   },
   "articles": {
     "https://blog.cloudflare.com/clef-decision-models/": {
@@ -30872,6 +30875,13 @@
       "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/1F8618801244950542BBFCCF46856BB4.jpg",
       "kind": "原文配图",
       "imageSourceUrl": "https://www.eeo.com.cn/2026/1207/1115918.shtml"
+    },
+    "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2": {
+      "checkedAt": "2026-12-07T01:50:32.011121+00:00",
+      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs - Release v0.35.0rc2: [XPU][CI]Fix (BMG) Qwen3-30B + V1 KV Connector path issue (#71451) · vllm-project/vllm",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2"
     }
   }
 }
