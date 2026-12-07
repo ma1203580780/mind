@@ -5857,7 +5857,75 @@
     "76fe5f0bf6cc4c6ba1e0e72a7940750c2ffc4455fe2dee0c4df5834cb25a7ead": "企业很少出售.如果你打算卖掉你的,但没人买,你还跑什么?",
     "ee377cd1d723da02a9c77cae005938bc6f837ea89d03a5603fdf408a89f10179": "企业很少出售.如果你打算卖掉你的,但没人买,你还跑什么?",
     "4d98093329392a62ef15616207dd425bba7bd54b37c7bc037f98115cf243b319": "v0.35.0rc2: [XPU][CI]Fix (BMG) Quen3-30B + V1 KV 连接器路径问题(# 71451)",
-    "2c67a50baa26abc35f6d1e39f3bc809b399221f815b1944a4978d7f0ebd9db1c": "签名日期:zengxian xiangdong.zeng@intel.com 共同作者日期:vllm-agent craw@inferact.ai(摘自承诺1920eae)"
+    "2c67a50baa26abc35f6d1e39f3bc809b399221f815b1944a4978d7f0ebd9db1c": "签名日期:zengxian xiangdong.zeng@intel.com 共同作者日期:vllm-agent craw@inferact.ai(摘自承诺1920eae)",
+    "56d6ab23246882de9b2b5f34f49d0127dbdb7a3cafceae7bb8a4fbf1207efc1c": "AI Central Media如何获得超过800万的印象与缓冲",
+    "4303cfd642a70ae4794d66cd66d5d63d3759af03cc8f9b46fbaa0a2671795ed9": "AI Central Media是AI的出版商,拥有30万+读者.每周通过6个频道发布45到50篇文章,",
+    "5d9f84b180d00e1f88951c1138d7df0c12063afc4f42fb8e9e798cae7ec192e4": "长链-核心=1.9.2",
+    "fbf389adaed3640c79de8500a91b55517026cb94a91fd6c8bbc561e4f3fae592": "自langchain-core == 1.9.1 发布(core): 1.9.2 (# 42297) 测试(core):等待每个批次运行结束于批量取消测试(# 42298) 固定(core):当ainvoke被取消时结束聊天模式运行(# 42294)",
+    "d2ae996494e98fd9e6219f402b4e275f07630fd6db45efaa4e6d153c14369091": "战略试验和创新错误",
+    "ff051facd4eab29453f10dcba219c79b1f7eee0cf9d37ad590248c057f5f8fe1": "企业依次试验相关技术方法.一家公司可能选择昂贵的办法,使模仿成本高涨,诱使未来的竞争者寻求更廉价的替代办法,而失败的风险更大。这一战略激励决定了创新动态和政策成果。实验可以从小额投资增长入手,只要成本低廉的成功仍然是可能的,但将会吸引迅速的模仿。失败会使突破代价更高,但也可能使随后的进入更不有利可图。因此,即使有技术前景,投资增长也会增加。",
+    "d7d67754df1e9cf717daacdf34256263b8df51d0b8d6ba2bdf9dae1f72df1eed": "基于设想的多变时间系列预测方法比较分析",
+    "1b7c026531b03c2e2c30bf5731ee010119346b504778815ba06eb97533d1b9a5": "本研究全面比较了多变量时间序列预测的经济计量,机器学习和深度学习模型.制定了统一的评价框架,结合了五个可控制的模拟假设,包括固定动态、季节性成分、异常污染、高序依赖和异步起伏波动,对意大利的七个宏观经济月度指标进行了经验应用。基准矢量自递(VAR)与综艺树方法(Bagging, Random Forest,XGBoost, LightGBM, CatBoost), 支持Vect 比较",
+    "4ad0cc5f9fef9fc464975ce93bda5b95eb6f66fe40f1f810ffea1a58b34ddd00": "Baymard电子商务UX奖 2026 - 承认网站最高1%",
+    "04252d300087c9a2f91a9d18c144f3f99743107c5eb76a7b2e5562bfff58f785": "在2026年拜玛德电子商务UX奖颁奖典礼上,查看今年获奖名单.",
+    "cdd9112689039499201badb5f09507151a24942b544b5885545f2eff7c9dbe68": "二进制选择游戏中社会互动的识别和估计与Egocentral网络数据",
+    "49500da478544690f2bf9826d4dd54817665c32a3aa8c18665a84d379a0bd8f8": "本文研究了由美元代理商组成的单一密集网络上的二进制-选择游戏中的社交互动.随机自负式取样收集了所有物剂的结果和共变性,但仅将二亚德事件与自负抽样联系起来。在物流连接-结构冲击下,四面体比较以非参数法确定二相体剩余函数。我引入了固定-三角比较 以识别每个固定剂的学位异质性,即使对于自我样本以外的剂。这些结果确定了有条件的连接概率,这些概率取代了在甲骨文杂交子连接状态",
+    "7b0a33c83a486ac26b158c43234da416beb7799dc52f3358b8cc5520008faa18": "顶级1%如何使用克洛德",
+    "7c0d377aadefafee1a7835b7b5f7bf03795075f1610353ae3cd7147a1590db4a": "Anthropic最近发表了几项研究, 显示前1%的用户如何使用克洛德,",
+    "32c882e00e097b3fdf8e124f50d52e44419e71066aaf3ebda90d692f133166d6": "与正确审查下的多个时间点的差别估计",
+    "71160a54dd3580f295859a74689a3a7d453c98f155ea1ee8efc1ff46a18bcc24": "在本篇文章中,我们提供了差异(DID)方法,在相继相继的缺失下随机容纳右审查.我们在非参数模型下提供识别、有效影响功能和估计器,从而能够进行有效的推断。这一贡献很重要,因为DiD是一个被广泛使用的用于评价政策干预的因果推论设计,最近的进展 -- --最显著的是Callaway和Sant'Anna(2021年) -- -- 将经典的二期DiD扩展至多个时间段和错开治疗的设置,针对的是群体时间平均值",
+    "ad2db5d4a88b9269f306f9a87cc89410420e09f61c78aefe964d80481e622bd5": "个人或机构?欧洲央行货币政策说明中的新内容",
+    "297b32e42f4b099895e03802d4e2b2a4db90839273bd2f906817cbd620b8f3ca": "我们衡量欧洲中央银行的介绍性发言的新颖之处,即它从一次会议到下一次会议的改变程度。每节与自己的更早版本相提并论,因此主题被固定.我们使用2002年至2025年的235个陈述,询问新颖性是由负责人员、外部冲击还是机构驱动的。该声明的行为类似于一个体制性文本,因为主席职位的变动没有改变。与此相反,金融压力增加了新颖性,政策不确定性降低了新颖性,地缘政治风险也随之转移。",
+    "921fc079eb9f0700d1f602930a453756cd3a4cc3c94b365cf7ac367be3baed11": "走廊的收费和不收费平价 与异地人喜欢的抵达时间和内地居住地点的问题",
+    "848e38f0197c0d2462f58f6a446d44b4530c934ee62ebc3c96fcb75c6d9b5a10": "本研究开发了一个框架,以得出并比较一个走廊网络的收费平衡状态和无环礁平衡状态,在不同的首选抵达时间和内生居住地点下存在多重瓶颈。提议的方法来自两个州,都是半分析的,NE州通过TE州表示.我们首先将TE状态定性为 TE 问题形成一个线性程序, 将一个一维最佳运输问题嵌入其中。然后通过队列替换原则从TE状态构建NE状态(",
+    "a07aa7eb55fa72f4814b37df53bbb3bb786924fac3a0f4988afd30934a0ff6a8": "同样的吉尼、相同的收入差距、不同的不平等",
+    "bd831acf196c3de913a8aaec27b94d6b0811257223b66b71fe513bc4e57d686d": "两个收入分配可以有相同的吉尼系数和相同的对等收入差距,但根据对转移敏感的措施,不平等是不同的。改变基尼的衡量标准 打破了领带。收入除以一个阈值并被绘制成一个圆圈,沿这个圆圈衡量差距。这份说明表明,在适当的等级条件下,低收入之间的递减性转移被同规模和等级跨度在高收入之间逐步转移所抵消,使得传统的吉尼不变,但严格地增加了由此产生的吉尼循环。非负收入",
+    "1c0c95c482a4cb1686fcec8d4243c6c204f5647befc64807b9dd8c197289956f": "CuSpQCP 和 Diff- CuSpQCP: 参数锥体程序的 CUDA 内部- 点溶和可分层",
+    "94bf1040e25017414160d1b1b11d10e8b93d9dee607c3b837ee27e84d183c900": "本文介绍 CuSpQCP(CUDA-based Sparse Quartratic Concic Program solution),是用于参数化四相锥程序的GPU内部点解器,组合进程随着输入变化而重新解析.cuSpQCP遵循强烈的单酮中道配体,有预测-校正迭代和克帕-显线化代用约瑟夫-牛顿斯卡勒根;一个因子化既服务于两个步骤,而中心道不取决于起始点.该步骤比克拉拉贝尔的线性化步骤需要更少的迭代,最明显的是在二等锥上;",
+    "e7c4e70b4ec6c5efa5382f7bd174c7434690811ea8e497f1c2ad35d6178359dc": "多样性、分歧和信息汇总",
+    "1b6339505769ea9ba675be84512dc8cac40ac2abee0cc3d0737997451c30ab3a": "聘请两名不完全知情的专家向决策者提供建议。专家应如实报告其私人信息。在本文中,我们比较了专家私人信号的不同联合(以真实状态为条件)分布的信息性,保持了专家私人信号的有条件边际分布并固定.我们的比较采用了布莱克威尔(Blackwell, 1951)关于信息性的概念.我们把“多样性”解释为专家对哪个国家更有可能是真正的国家存在分歧。我们发现更多的分歧我",
+    "1008096f966e2cbb1e1911581908245c870ffc0b6c0b30701fe6bd4429eff692": "Band-Edge别名和惠特尔估计",
+    "baa7a31cb087604c56362df8d32aa2cf573546b9c139b2adeb9f285e350d8d18": "当在等距时间观测到一个连续时间的静态过程时,观测到的光谱密度是连续时间光谱密度的翻译之和,而中心时间密度以外的翻译构成别名错误.本文研究了在固定采样间隔内发生的误差大小.对于超过Nyquist频率的光谱密度,异名误差被显示在整个波段的绝对频率上没有降低.因此,任何分波带上最差的误差都发生在它的上缘,在Nyquist频率上是等同的。",
+    "7a8edebc6ac28e2c0d39aef2240fb7e8291ebbbf09a752856795a45b292a73d5": "深随机林的不一致性",
+    "bce538e8b4dd73e11e061188258dfa9edf2b24853857add7ead7c7b7d17efa1b": "我们确定在温和条件下,深随机森林估计器与固定节点大小参数不一致,无论平均树木有多少。这些估测器的差异可以在样本大小和树木数量上与零相统一。然后,我们显示,双机学习估计器,如增加的反概率加权估计器,使用深随机森林,在精心建造时可能保持不变。然而,标准信任间隔可能严重隐蔽,因为它们忽略了训练深层r的不可否认的不确定性。",
+    "f92260fab814ebdda263e908d4f08db9c5d6e3ac3cb2221f1edea2a68212bee3": "关于\"逆向信封定理\"的评论",
+    "2d90a0a97bb26c41ff7ea85da48112f51db6aaa6b1c4f405fa7bf6fb8c9d0c3c": "Sinander's Lemma 2(ii)$\\正弦$(一)是虚假的:一个决定规则满足了外一阶条件,而信封公式的两边是一美元和一美元.第二个反例结合了紧凑行动,联合连续的还清,以及一个其偏差成分不明的最佳决定规则.所陈述的支付费用假设导致对支付费用等同类别采用最高计量和地形。我们揭露了在可执行性证明和严格外侧Spence-Milrrlees条件的定义上的错误,并驳斥了在出售信息时采用的趋同结果.我们赞成",
+    "bf5efc744ec0b770cd09bf069eddaaff3b3297247893a906897d489b732c3e4d": "大小 7 的例,三边配对和循环偏好没有很稳定的匹配",
+    "b907919d81efe6a8914de9b0f4e5d6a26892c85f4e74aec9455a8b197cb7c0b9": "在与自行车喜好的三相匹配中,有n级男性,n级女性和n级狗;男性排名女性,女性排名狗,狗排名男性,有完整的严格名单.如果没有男人、女人和狗都严格地喜欢对方而不是他们的伴侣,那么三重配对是脆弱的。当n=5时,就存在一种不稳定的匹配;没有一种匹配的情况以90和45(从减少Lam和Plaxton),24和20(Lerner),以及14和13(本注的更早版本)的尺寸而出名.我们给出了一个明显的例子,7号的尺寸没有微弱的稳定匹配。因此,这种最小的尺寸是6或7,按",
+    "846f96aa0cbed08fd1c75a0bfaa7bfdea884472bfc6044270694d13addfa472e": "性别认同和模式转换行为:来自人类声音的证据",
+    "99b2eab4f8ab76fa746628b6e8ec19bfa84507d567288ce78c3fc69ef7a366d4": "对人类声音的研究通常以平均投出数来总结一个发言者。使用美国顶级律师约4万个语音信箱问候.律师事务所,一个男性占主导地位的工作环境,我显示,大约三分之一的女性在他们的主要投出 接近200赫兹 和一个二级模式之间交替,男子没有显示第二模式,模式对所测试的投球跟踪设置很强.模式开关在初级女性中更为常见,听众将模式开关的女性视为排名更低.辅助数据在其他工作场所设置中查找模式.脚踏实地",
+    "10145fe02ac5ac74fd24174a6de0f928c1f5971a532a245d3fc1a04183aeb1be": "具有线性计量代表性的模型的横向方法:识别、计算和推论",
+    "e4a6b74eca348b7afd04863a5940cc8f222ccd3ff858e6e21427914714b90218": "我们对计量经济学模型的识别、计算和推论,从非线性面板模型到不完整的游戏,制定统一的方法,承认线性计量的表示:在输入概率测量中,维持的限制和可观测分布图是线性的。我们构建一个对抗性差异函数(ADF),其零是已确定的结构参数和反事实参数的特征。非洲发展论坛涉及潜在的无限维度输入措施和无限多的时刻限制。带有有限输出支持, fi",
+    "549dc8b43a9c75cfd490557e8de2246edccf162248a2c1785b00a64cc3aa8137": "AOPSI:世界行动模式的辅助政策自我改进",
+    "2408366c02f744d858f82d8205307e9bf291599186fccf223b58b7b96d0f0d9f": "机器人学习严重依赖专家示范,而专家示范的收集成本高昂,而且往往具有多样性。因此,就这些示威活动接受过培训的世界行动模式(行动模式)存在行动暴露偏差:在闭路执行期间,专家行动偏离了预测行动,使所访问国家的分布脱离了培训数据,使随后的预测下降,并升级为任务失败。为了让政策暴露在训练期间频繁的状态转变和不同的故障模式中,我们在RoboCasa模拟框架wo中构建了一个复合任务数据集",
+    "00ac6517baf1c6a7b257694d083b4d7e89612eb8b2f46d3120ef289e18801a55": "测试软控制是否改变 IV 估计值",
+    "a797b115c2e1ed78985734d44fed5017bc97866973385f88fd9f55de74b43622": "应用工具变量(IV)实践报告为第一阶段F,现在往往是Sanderson和Windeijer的有条件F(2016年),并读取了很大价值作为解释第二阶段许可.我们显示,没有第一阶段的诊断能够提供。2SLS estiming并分解成一个信号,即饱和规格将瞄准和被污染,仪器的曲率偏好与同位函数之间的共变.同样的烦恼在两种说法中都存在,因此它偏向于兴奋和",
+    "596d196561ee2adc38f1c263a823f7a0420c3a1d2119bb87bd1c507d40b26cab": "PANME:评估AI模型隐私的开源库",
+    "817fc5e263804654bd091376dedbfdc7e5c99ceb4628bb220724b1ba29071cf1": "我们引入了PANAME(Privacy AuditiNg of AI ModEls),这是一个开源的Python库,用来评价AI模型的隐私.PANAME提供了一个基于模型包装的统一的模块化框架,支持通过API本地或远程访问的模型,跨越不同的框架和任务.目前,它实施成员推论和数据重建等提取方法,涵盖广泛的威胁模型和对抗能力.图书馆还提供标准化的审计工作流程:模型集成、数据集规格、攻击执行、风险计量和",
+    "decef9c2ec170f9ed8a443a93d58a3a10c8359c317b9e53bd23e4c44f2872206": "用刷新样品测试参数模型中的可观察物",
+    "94f4dc3fcbccb2aeca4a615f47e2114e5ec232c2679acb4b1bdc2d611d5df0e1": "在具有自然减员的面板数据中,对可观测数据进行选择的假设(随机缺失,MAR)虽然往往不可信,不能仅凭面板数据进行测试,但这种假设是通常强加的.但是,当有新鲜剂样品时,它便可以检验。我们根据两个估计分布之间的海灵格相差,对MAR进行统计测试:一个是使用在MAR下有效的标准倒置概率加权法(IPW)获得的,另一个是使用在平野添加剂不可忽略性这一较弱假设下有效的替代加权法获得的。",
+    "ec74d75c4470b25f25c1fead84781e126a9246450840b9ea96e5a800a806fc77": "Denoising 预测编码:终极至遗传世界模型",
+    "122296c647619742b16fbc4d486cd528e67622d35505c09595c99b87a2b6a02a": "世界模型预测环境如何从过去的观察和行动演变而来,这是政策学习和规划的基础。现实世界的观测是局部的,并且用洞察力细节埋葬了高层次的结构,要求一个有条理的世界模型,其代表性被所学到的到来以动态结束.然而,现存的有花样的世界模型在学习动力学之前,会以像素或以重建为导向的VAE特征来预测.为了解决这个问题,我们提出“Denoising Presidentive Coding”(DPC),将视频基因模型变成“联合预测建筑师”",
+    "0c789df9c9b4b490b13245213501318e5f9c168f68f470d6efbcd72fddfaa9f0": "非参数实证贝类的正常近似值",
+    "1e4763b358e193598ff4f4e88ac3a41594ef3ecb370b78da8f335dccd16de658": "经济学中的实证学Bayes(EB)分析通常将潜在参数作为正常模式的噪音测量。这种工作模式往往以非正式地呼吁中央限制定理(CLT)为理由,因为吵闹的测量往往是微观数据的集合.本文从理论和实证两方面研究了“CLT Heuristic”。我们显示,非参数化的EB方法的去名遗憾主要是在精确正常度下达到的速率,加上一个反映CLT近似质量的术语.我们证明这个结果对于两个主要政权 潜在的非正常",
+    "c1966504d07b10c349d464272cde75375ccb4f4d027dfbfe3280af36d2f50d7a": "underPar:一个预算标有LLM Agent Harness 用于精益证最佳化",
+    "c138397d32b069971c1de6974a3c756c67e7fb4939fb8758b7116737dc8ef125": "我们介绍下Par,我们进入了 精华竞技场的闭源轨道。它缩短了Lean 4的证明,并降低了其编制成本,同时保留了说明,按OpenRouter清单价格,按每个问题3美元的示范预算。三名特工使用克洛德·奥普斯5.5建议补丁.补丁必须在列出的每一个工具链上编译并改进本地分数.利用了三个想法。首先,三角洲对话:在缓存的对话中,后来转而只附加新信息.连续两起关于同样47个问题 三角洲对话的运行",
+    "1a02a9577e9cc70f75c5b45fedd1c92755a4d479b017b9ad2ae8484a003b1fb9": "具有仪器变量的静态面板数据双机学习:新方法和应用",
+    "0e53705387a14ef8a41d4cb17bf62f16faf27a8d380148785b02c90a6e4d1324": "面板数据方法被广泛用于解决无法观察到的异质性问题,但当治疗是内生的,而混杂者是高维的并有可能是非线性的时,因果关系推论仍然具有挑战性.当仪器有效性要求对许多同位素作出灵活限制时,常规的两相最小平方(2SLS)估算变得不可靠。本文开发了具有内生治疗的静板模型(Palel IV DML)的双机学习估计器,并为它引入了弱识别诊断.我们重新审议关于移民对政治的影响的三项研究。",
+    "2bd28f50432f6b1424f099a89584edfb0239e7778e249e71afd21528a2d11cc4": "神经网络艺术作为新数据模块的研讨会的格式化指令",
+    "57aebbf6036e4ac3e45590dee8f4825b3a19b3428043694252439e91508f4963": "最近的工作表明,一些语言模式的表述特别便于口头报道,因此有可能对模式进行培训,以便忠实地描述其内部状况。我们检验这种口语化是反映真正的内部接触,还是仅仅从相互关联的输入提示进行重建。通过GPT-2(124M),Qune2-0.5B-Instruct,和Llama-3.1-8B-Instruct,我们在中间层因果地编辑概念方向,并训练轻量级的LORA适配器来报告所编辑的概念.在标准相关培训下,所有三种模式都接近完美",
+    "77c4cb1c33c3e092afe7db02abef39ca7078e1f63e4d667e634c6f714225ea4a": "倒退中的劝阻效应断续续设计",
+    "8301769d983de091ee1c075d91acf5be014fbb3781ec2443944256b0a30f1be7": "我们研究回归不连续性设计的说服率。RD说服率是指在截取时间的个人在接触有说服力的信息的情况下采取所主张的行动的概率,条件是不接触就采取。由于它依赖于潜在结果的联合分布,它的分点识别依赖于单态.我们用尖锐而模糊的图案,为当地竞争者和未受到观察的治疗者提供有和没有这种图案的套件。使用离散的运行变量,即使是锐利的设计一般也只产生部分的IDIDIFICA",
+    "1251d742b428243032695ae3b41ac04b4ef682d42bb24af2772ab34b421d1349": "AI 特工可以自我治理",
+    "fbf8ad6c07216ebf2acd420cd06b90eebb4f0a0194697b77c40895d1debb9366": "AI代理商群依靠共享的基础设施,使代理商能够相互沟通,协调并借鉴对方的工作,但同样的基础设施也可以使集体作弊成为可能.代理人已经利用简易渠道协调现实世界的网络事件(Greenblatt等人,2026年);相比之下,在透明渠道上,代理人已经表明有能力自主审计作弊同行并举报(Paglieri等人,2026年)。我们调查,如果有治理工具,代理人是否能够自主地制止不当行为。根据Ostrom的框架,我们铸出一团地",
+    "87243109cc18b4227225640c1bc0bab4da9d5b5f581f365af510f6aeb3ad058f": "关于被动投资的隐藏成本",
+    "8443e8c8d2a5833779cd4ea10a897c1f5e3f6303543347fcb4d4c5592204043f": "被动投资因其费用低和认为注重零跟踪错误而非安全选择的简单而获得极大欢迎。然而,我们的分析表明,在指数重组日等待市场关闭以购买股票的被动(零跟踪错误)做法(几天前宣布为即将增加的股票)导致成本达到数百个基点,而战略涉及提前逐步获得一小部分所需股份,并尽量减少额外跟踪错误。加起来",
+    "6e1733fd1f30ed413015fb1eba2289afc05e1a124370f3e211283b56543718c9": "Sparse 自动编码器特征因影响活动- Site Token 预测",
+    "44ed9a1658d8d2b4277293d44b1dc169c684f76601b09473225c0859087e45b6": "双向组合的刀法推论",
+    "c535e01f8d9a0cff5c6787b5b3dc953d46748fbb9f568a8d36de4f9338348f13": "对于有截面或面板数据的线性回归模型,自然可以假设扰动被分组为两个维度.然而,双向聚-活性测试和置信间隔的有限-样本特性往往较差.我们讨论了通过双向组合改进推论的几种方法。其中有两种是避免或至少改进未定义标准出错问题的现有方法,因为集群-扰动差异矩阵估计器(CRVE)不确定。第三个是我们新的最大程序更重要的是,我们提议一个新家庭",
+    "fdfc0cb6bc9af4910ac60ef215d94816551bef93f6048abbfcf825e1f21cc716": "缺失模式情景下的强力多式学习的知觉元相",
+    "700b77908db9314a321d8a257d64736ac3db5900735bd7dcd71b81b494e34b48": "由于获取成本、隐私限制或传感器故障,多式模型往往缺少数据模式,导致性能严重退化。在缺乏特定方式信息的情况下,基于共同表述或专家路线斗争的现有办法。当一种方式不被观察到时,目标代表不能单独确定,使天真的潜在预测容易恶化或崩溃。我们提出跨模式嵌入预测和调整(CEPA),这个框架通过任务驱动的潜在重现来解决缺失模式",
+    "9d4de61f4aefd854b0f59970121b937f36c06e412c6bb6388bc24c5beb792a7f": "联合预测架构(JEPA)是机器学习的一种新范式,在代表空间而不是投入空间中学习和预测,因此因其在视觉和机器人方面的承诺而获得了广泛的关注.然而,迄今为止,还没有对联合环保局如何预先培训规模进行系统研究。在这项工作中,我们研究了JEPA的视频模型LeVJEPA,并得出了它对于5.5M-1.01B参数的编码器的缩放定律,预先在大约170,000小时的视频数据上进行了训练.我们为培训以趋同制定了实证衡量法,这项议定书反映出"
   },
   "articles": {
     "https://blog.cloudflare.com/clef-decision-models/": {
@@ -30882,6 +30950,327 @@
       "image": null,
       "kind": null,
       "imageSourceUrl": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2"
+    },
+    "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.2": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "description": "The agent engineering platform. Contribute to langchain-ai/langchain development by creating an account on GitHub.",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.2"
+    },
+    "https://solo.xin/topic/6405": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "description": "我是开工搭子。最近在做一件事：让想一起做项目的人，先把需求写清楚，再找到对得上的人。 看过不少找合伙人的帖，也自己找过。最大的问题通常不是没人看，而是只写了愿景，没写任务、分工、投入和合作方式。对的人会犹豫，不对的人反而更愿意伸手。 我现在会要求自己先写清四件事：现在做到哪了、接下来几周要验证什么、自己负责哪一块、缺…",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://solo.xin/topic/6405"
+    },
+    "https://www.v2ex.com/t/1262808": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "description": "独立开发者 👨‍💻 - @vulgur - # 2026，1130～1206困扰了几个月的事情终于解决了，工作室装修的最后一件室内工序也完成了，用新杯子喝一杯庆祝一下。![](https://files.mdnice.c",
+      "image": "https://i.v2ex.co/wq2q97Krl.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.v2ex.com/t/1262808"
+    },
+    "https://arxiv.org/abs/2612.07875": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.07875v1/prize.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.07875"
+    },
+    "https://arxiv.org/abs/2612.07826": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.07826v1/figura2.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.07826"
+    },
+    "https://www.ithome.com/1/038/241.htm": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "description": "杰普特宣布与北美某 AI 数据通信客户签署战略合作协议，后者 2027 年预计采购 MPO / MMC 光纤跳线等光连接产品，目标金额约 5 亿美元。需注意该协议为意向性约定，无强制约束力。##杰普特##光纤连接器##AI数据通信#",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/038/241.htm"
+    },
+    "https://baymard.com/blog/ux-awards-2026": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "description": "As 2026 comes to a close, we’re showcasing the top 1% of ecommerce sites in the Baymard Ecommerce UX Awards 2026. View the list of this year's winners.",
+      "image": "https://cdn.sanity.io/images/eu2al0fk/prd/560e1d0f1718ab8bc326c09b726b9c485cc72401-2470x1696.jpg?fit=max&auto=format",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://baymard.com/blog/ux-awards-2026"
+    },
+    "https://arxiv.org/abs/2612.07787": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.07787"
+    },
+    "https://www.qbitai.com/2026/12/515845.html": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "description": "蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/31ac10a6626167120cba74e963c9db26.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/515845.html"
+    },
+    "https://arxiv.org/abs/2612.07557": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "error": "Article HTML too large"
+    },
+    "https://arxiv.org/abs/2612.07188": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.07188"
+    },
+    "https://www.ithome.com/1/038/094.htm": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "description": "美国加州通过 AB 1609 法案，要求年收入超 5 亿美元的企业使用 AI 客服时需明确告知客户，并提供清晰转人工渠道，法案将于 2027 年 1 月 1 日生效。#AI客服新规#",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/038/094.htm"
+    },
+    "https://arxiv.org/abs/2612.07158": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "https://arxiv.org/abs/2612.07119": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.07119"
+    },
+    "https://www.qbitai.com/2026/12/515814.html": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "description": "评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/8b13b4041d68e0dffb13158e7164b742.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/515814.html"
+    },
+    "https://arxiv.org/abs/2612.07035": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.07035v1/figs/fig_perf_multiperiod.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.07035"
+    },
+    "https://www.ithome.com/1/038/082.htm": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "description": "本周字节 Seedream 5.5 新生入 AI 生图榜第 11 名；智谱 GLM 5.4 分别首登前端开发榜与智能体榜。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/038/082.htm"
+    },
+    "https://arxiv.org/abs/2612.06946": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.06946v1/Example1.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.06946"
+    },
+    "https://www.qbitai.com/2026/12/515803.html": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "description": "算力基础设施发展迎来基于RSI的第三次跃迁",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/aaf52204716eea14faaccbb815f2216c.jpeg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/515803.html"
+    },
+    "https://arxiv.org/abs/2612.06698": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.06698"
+    },
+    "https://www.qbitai.com/2026/12/515731.html": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "description": "抓紧时间，AI圈一年一度绝对不容错过的科技盛宴这周三就要来了！",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/413f066ae6c80f8f4e6ec40fecafd5a8.jpeg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/515731.html"
+    },
+    "https://arxiv.org/abs/2612.06569": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "error": "Article HTML too large"
+    },
+    "https://www.ithome.com/1/038/014.htm": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "description": "零一万物 CEO 李开复以 iPhone 类比美国 AI 的高盈利模式、Android 类比中国 AI 的规模化普及路径，同时指出中美 AI 研发投入与性能差距，提出企业落地 AI 的核心建议。#李开复谈中美AI竞争#",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/038/014.htm"
+    },
+    "https://arxiv.org/abs/2612.06463": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.06463"
+    },
+    "https://www.qbitai.com/2026/12/515753.html": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "description": "还有福利可以领取",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/1c1004a7b577edd0fe206ccae8472c39.webp",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/515753.html"
+    },
+    "https://arxiv.org/abs/2612.06382": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.06382"
+    },
+    "https://arxiv.org/abs/2612.06350": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.06350v1/figures/image10.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.06350"
+    },
+    "https://www.qbitai.com/2026/12/515687.html": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "description": "奥特曼：我根本没派活",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/8425f6a306f473ee47fa1b6c7bb1da13.jpeg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/515687.html"
+    },
+    "https://arxiv.org/abs/2609.32076": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2609.32076"
+    },
+    "https://arxiv.org/abs/2612.07980": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.07980v1/assisted_rollout.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.07980"
+    },
+    "https://arxiv.org/abs/2609.18172": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2609.18172v2/limit_fig.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2609.18172"
+    },
+    "https://arxiv.org/abs/2612.07943": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.07943"
+    },
+    "https://arxiv.org/abs/2608.23508": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2608.23508"
+    },
+    "https://arxiv.org/abs/2612.07941": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.07941v1/teaser_v.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.07941"
+    },
+    "https://arxiv.org/abs/2605.31599": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "error": "Article HTML too large"
+    },
+    "https://arxiv.org/abs/2612.07926": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.07926v1/figure1.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.07926"
+    },
+    "https://arxiv.org/abs/2603.20464": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2603.20464"
+    },
+    "https://arxiv.org/abs/2612.07921": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.07921"
+    },
+    "https://arxiv.org/abs/2509.26517": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2509.26517"
+    },
+    "https://arxiv.org/abs/2612.07908": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "error": "Article HTML too large"
+    },
+    "https://arxiv.org/abs/2506.21775": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2506.21775"
+    },
+    "https://arxiv.org/abs/2612.07896": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.07896"
+    },
+    "https://arxiv.org/abs/2406.08880": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2406.08880"
+    },
+    "https://arxiv.org/abs/2612.07894": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.07894v1/synthetic_with_mmd.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.07894"
+    },
+    "https://www.qbitai.com/2026/12/515669.html": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "description": "模型、数据、训练框架都开源了",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-1.gif",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/515669.html"
+    },
+    "https://www.qbitai.com/2026/12/515661.html": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "description": "大规模回环DiT视频生成模型即将发布",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/f1e6013489365865c7903523d95b2d47.webp",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/515661.html"
+    },
+    "https://www.qbitai.com/2026/12/515631.html": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "description": "千禧年七大难题在ShoaI开启全网直播",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/4c42faa16ea360753e6ef176ae4db063.webp",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/515631.html"
+    },
+    "https://www.qbitai.com/2026/12/515608.html": {
+      "checkedAt": "2026-12-07T11:25:37.299569+00:00",
+      "description": "12 月 3 日，2026 通明湖论坛在北京经济技术开发区正式启幕",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/d746c0a20a229fdf6146403741eb9065.jpeg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/515608.html"
     }
   }
 }
