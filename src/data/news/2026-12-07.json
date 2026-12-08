@@ -1962,7 +1962,10 @@
       "author": "Amartya Hatua, Ashley Nicole Babjac, Adrienne Hoarfrost",
       "contentLanguage": "en",
       "titleZh": "Sparse 自动编码器特征因影响活动- Site Token 预测",
-      "translationStatus": "partial"
+      "translationStatus": "ready",
+      "summaryZh": "蛋白质语言模型编码了丰富的功能信息,然而这种信息是如何在内部组织起来的,具体特征因果驱动预测是否仍然不清楚.我们利用分层检测、稀疏的自动编码器和因果干预措施,研究无害环境管理2中的酶功能表达。功能信息在中间层而不是最后层达到峰值,说明层选择对下游函数预测很重要.关于这一层的TopK SAE培训恢复了EC的特性,这些特性被强烈地本地化到附加说明的活跃地点,具有活性",
+      "translationProvider": "Argos 英中离线模型",
+      "translationModel": "argos-en-zh-1.9-ct2-v1"
     },
     {
       "id": "feed-6053f178e13339f45fe0",

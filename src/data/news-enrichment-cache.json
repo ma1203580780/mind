@@ -5925,7 +5925,92 @@
     "c535e01f8d9a0cff5c6787b5b3dc953d46748fbb9f568a8d36de4f9338348f13": "对于有截面或面板数据的线性回归模型,自然可以假设扰动被分组为两个维度.然而,双向聚-活性测试和置信间隔的有限-样本特性往往较差.我们讨论了通过双向组合改进推论的几种方法。其中有两种是避免或至少改进未定义标准出错问题的现有方法,因为集群-扰动差异矩阵估计器(CRVE)不确定。第三个是我们新的最大程序更重要的是,我们提议一个新家庭",
     "fdfc0cb6bc9af4910ac60ef215d94816551bef93f6048abbfcf825e1f21cc716": "缺失模式情景下的强力多式学习的知觉元相",
     "700b77908db9314a321d8a257d64736ac3db5900735bd7dcd71b81b494e34b48": "由于获取成本、隐私限制或传感器故障,多式模型往往缺少数据模式,导致性能严重退化。在缺乏特定方式信息的情况下,基于共同表述或专家路线斗争的现有办法。当一种方式不被观察到时,目标代表不能单独确定,使天真的潜在预测容易恶化或崩溃。我们提出跨模式嵌入预测和调整(CEPA),这个框架通过任务驱动的潜在重现来解决缺失模式",
-    "9d4de61f4aefd854b0f59970121b937f36c06e412c6bb6388bc24c5beb792a7f": "联合预测架构(JEPA)是机器学习的一种新范式,在代表空间而不是投入空间中学习和预测,因此因其在视觉和机器人方面的承诺而获得了广泛的关注.然而,迄今为止,还没有对联合环保局如何预先培训规模进行系统研究。在这项工作中,我们研究了JEPA的视频模型LeVJEPA,并得出了它对于5.5M-1.01B参数的编码器的缩放定律,预先在大约170,000小时的视频数据上进行了训练.我们为培训以趋同制定了实证衡量法,这项议定书反映出"
+    "9d4de61f4aefd854b0f59970121b937f36c06e412c6bb6388bc24c5beb792a7f": "联合预测架构(JEPA)是机器学习的一种新范式,在代表空间而不是投入空间中学习和预测,因此因其在视觉和机器人方面的承诺而获得了广泛的关注.然而,迄今为止,还没有对联合环保局如何预先培训规模进行系统研究。在这项工作中,我们研究了JEPA的视频模型LeVJEPA,并得出了它对于5.5M-1.01B参数的编码器的缩放定律,预先在大约170,000小时的视频数据上进行了训练.我们为培训以趋同制定了实证衡量法,这项议定书反映出",
+    "cee5cc663c79f0cb7e3000c808bbb7595f1775e50c13dea97ca5df447e6a14a8": "今天轻松,明天费用高昂。你如何使用人工智能特工的风险。",
+    "a48030444a5dc9505d4091450d652c17217758ba1f0215f123d83f55009909a2": "重复的、可靠的程序需要不同的办法。",
+    "601d54da6b3087cc57f1ee0240522b6c3991b5e97ff4e1f35648420be094895d": "见见\"缓冲战\"的16位胜利者,我们的第一次建设大赛",
+    "37c57ea0bd92da6f80b30df16ea392a955be111279b24a908e266c609e4cf72c": "559名建筑商注册,154个项目在17天的建筑窗口期间进入。以下是我们的社区如何出现,他们如何建设我们的API,谁赢得了每个奖项。",
+    "c0d8c0d08870f3182a2d0c3c6839557fdcce42a8e50952232554b5d9bcdf0713": "Ian Beck Balances通过Ethereal画 应用光和软影",
+    "52c50f3f1709f5b230e860e313860bf5ee2cea08a820e7a7158e1f782cbe4dc2": "\"我突然感到一种解放,只是画我所看到的,而不是别人想象的\".",
+    "09356e92ce270d115cdd753bf148f95af2fb689a3d671d25025f2468f255bd23": "(原始内容存档于2019-09-31). Langchain-openai = 1.8.",
+    "4d794846248d54fdc4f9a692efca812fef03a93901a6c7ffba00e458909028db": "自langchain-openai == 1.8.7 发布以来的变化(openai): 1.8.8 (# 42313) 固定(openai): 严格发送: 严格未设置时对响应工具的虚假(# 42311)",
+    "76bda39b0cbf4caa242f5c242dc8f4e25fd2b104f6bde82d5da74908457f54a9": "180+ 2027年社交媒体假日:您的完整日历(+后期创意)",
+    "fff5e1b465f9316ec32a3c14ceb0f3d8fb15430a34f89fad1562c117b29b77e5": "每2027年的社交媒体节日,2027年更新.",
+    "afcabe182944f9134eff3d3627abab93a4b59e4308b446f1d79489b1ac173773": "Rojonegro对土著知识的悼念中,",
+    "aa15ca00ddcf4b578dcdfb3a465df42e107a4d6c056342f8437fdcf8e873a0fc": "对玛利亚·索萨和罗霍涅格罗的诺埃·马丁内斯来说,知识是一种活物.",
+    "bab6f5355bb830ce5bb1935c0cc634e91ad5f438d7d7cc162b55d994150a0d4e": "释放v5.27.0",
+    "35c06848006e0204772762f3984a75ae3430218b00d1c58663718143cf857f6b": "发布 v5.27.0新模式添加 Cohere ASR v2 Cohere ASR v2是来自Cohere的Conformer编码器-解码器语音识别模型,也是Cohere ASR的继任者.它分为两个大小,2.15B参数和一个0.45B\"nano\"版本.它增加了旋转位置嵌入,QK正常化,SwiGLU向导层,RMSNorm,以及解码器中的分组-query注意力.它通过CTC和字段对齐头来翻译14种语言,包括可选的语言检测、逐字记录或清洁的笔录模式、长音块和10ms或80ms分辨率的字位时间戳。链接: Documen",
+    "9de288364ed76648d27d8f76b8c0ac5b5e751d217df6ae5ac786e7ec2f669fdc": "为什么我们讨厌贪婪却喜欢发财?",
+    "0f254248b3d2681d36c88ef7eb20a8dbaf7d32086beabbcc99c2fee99117e9a3": "或许我们该停止装扮,用同样的话来说,我们早知道贪婪是丑陋的。学校的烦人孩子拿了最后两块饼干,我最喜欢的,也许最生动的例子:斯克罗格·麦克达克去他的房间里潜水时,他身边的鸭子几乎没擦过。我们在画册里教这个,盖上",
+    "ecaa538c60c24fb4ebd41f1f76a07b9dee9d8e7893c1370627e6319e01d78cbf": "多丽丝·萨尔塞多的\"光谱\"(Life-Size House)是一个人发和线网",
+    "95a99757e870b0a425a34bb8efa3c261043c8a2634144b472cf85222dcbae978": "人如何给鬼?",
+    "06292140b01540473f5c8b9eb5e6a49d202569c8936e6d8b009e0eab8851ca24": "副驾驶Fusion:在编码代理中1,成本为三分之一",
+    "9d3213332f8ec664c0b2abbb477897d9222c693d9d4411fbbb10a9c262f701c4": "副驾驶Fusion为代理编码任务的每一个转折选择模型,工作流程和推理努力.这就是我们如何建造它, 以及它是如何在人工分析编码代理索引中排名第一。",
+    "9e90fc4ea5eb99d159d9d055036439d73d4d907a5835e49f6fa4bd7470dc3957": "两位篮球教练如何与克劳德·科德(英语:Claude Code QQ Bill Detting)和迈克·墨菲(英语:Mike Murphy (Hoopsalytics))一起打造了AI助理教练.",
+    "4530968cd6d614941752803bf6bb6a7ef792c99de6e457b160ca6a670ec2555d": "现在看(41分钟)####Hoopsalytics联合创始人比尔·德特林特和迈克·墨菲展示他们的AI助理教练如何将盒子分数转化为游戏摘要,排队建议和射击报告.",
+    "c4be6c7f1cd3ff6207847401c7868b132790e93e18ed91eb18f2821366c05edc": "[CI]修复DeepSeek-V2-Lite ESLB和50GB DeepSeek-V4.1Xet下载.",
+    "e0a27c805be35e8a54c014eb1bc0f6e91437542f1e2a0cc6678a35ec5553399c": "顶部的 ARC- AGI-2 和 3 代理没有银弹",
+    "49853224409122590a5e66d5693368998522763a8bc506f38c2967836c9a0a38": "我们为ARC Prize 2026的ARC-AGI-2和ARC-AGI-3 Kaggle轨道提供了一个编码代理系统,它建立在开源的LLM Qune3.8-Flash-Next上,并且没有在有限的硬件和时间上上网而运行.对于ARC-AGI-2,独立代理在不同的工作空间构建和测试转换程序,一个精炼师检查其解决方案并修改候选输出.对于ARC-AGI-3,测试时间学习只通过上下文和代理商自己的文件进行:每个代理商测试关于游戏规则的假设,有短动作批次和记录确认规则,排除假设a",
+    "d89a667434638782837c3538ebaa69599bff73e53e82e95b3f9f80b9241076f4": "通用语言模型预测各种分子系统的变异效应",
+    "eb386a2637268aa89994c96a370ffbd918134a2ebbb3e25896c39717ca5458d5": "通用语言模型正在成为预测突变效应的有前途的工具。在这里,我们在零射和少射的设置下,以及多轮反馈指导候选人选择下,衡量了他们在不同分子系统中的表现。这些模型与专业生物模型相匹配或超过其绩效,进一步的分析表明,一般生物知识和推理是这一绩效的基础。",
+    "0e872c06ca095a951bd7d7de73c2db800b79aae3f46231cf6e41f368c46f9ba8": "PathoVERA: 学习和使用视觉证据用于一般病理学",
+    "dcad51aab6ef3ecdb99bdd4cc03dce2618424da451b21462585a6627f085ccad": "病理视觉语言模型(VLMs)可以准确回答诊断问题,同时无法识别支持其预测所需的视觉证据.我们通过两个互补的任务来研究这一差距:将文本中描述的组织区域定位,以及在视觉问题回答中识别精细的纹理形态.我们发现,现有模式往往使有关区域错位,即使没有图像,也保留了实质性的回答性能。不断提高的解码能力提供的改进有限,这表明视觉学习仍然是一个重要的瓶颈。广告",
+    "a7fcc99d1f1a4aa2520db4754694d50256bab245487fe0c67c0a20d22aed92fc": "性别预测:从全名推断性别的开放式离线工具,在40个国家有记录错误",
+    "2268b72906e3a6fc1957c767031f07e71842e0cc720e86d64b9e245ba772b883": "关于性别不平等的研究往往依靠记录姓名而不是性别的数据,然后必须推断这些数据。现有的工具是商业服务、特定名称的开放词典和大型语言模型;每一种工具都有成本、覆盖面、保密性或可复制性方面的限制,而且很少详细记录分析所需的错误。我们提出性别预测,这是一个开放的工具,它从一个人的全名中推断出一个带有小字符级神经网络的二进制性别标签,在个人电脑上运行离线,并以固定的,版本的模型进行分发.",
+    "9d24fdffeb65a36eaaf091abdf1dad06edf2ddb8600f84c4f8206eee1c61404d": "金融公司可靠和强健情感说明LLMs",
+    "881c427802978b2571cd6c56bf6dcf1383ded4dea1128f09ab587820b6cc5fc1": "大型语言模型(LLMs)已作为有希望的数据注释者出现,但其可靠性和强性对于(一)情感注释等主观任务来说却往往缺乏金本位,因为基础数据存在多种合理解释,以及(二)高吸附,特定域的设置仍然没有得到充分利用.利用GPT-4o, 这项工作开发并评价了一种由解释驱动的框架, 用于在财务收入呼吁中进行情感注释, 使用一个两阶段的提示,首先总结已准备好的评论, 然后再对这一摘要附加条件, 标注每个言论w",
+    "f5932444dbff26ad03ef8bd61ac751d457aa8750b8e2f7a8710f825e332db070": "评估AI大语言模型的多式联运感知分析:X中政治表达方式的短篇跨射线可靠性研究",
+    "54b5a2a3c899a814c53b6858e1a6bc010d4577ba01c6236087c7f38ce519b919": "大型语言模型(LLM)的出现及其在自然语言处理(NLP)背景下对内容分析的应用为研究开辟了新的途径.一个有希望的领域是利用人工智能来进行情绪分析,这是越来越流行的实证方法来理解人们的情绪,态度,和意见.在这项研究中,我们对ChatGPT、DeepSeek、Llama、双子座和Claude等几个主要大语言模型的情感推论能力进行了探索性评估。具体地说,我们分析195个政治职位",
+    "5eeb144f31d28e005dbcbdda18994aef6c7e0cbaceed43244a18d03591084a07": "作为安居局而学习的行为:自演LLM代理商的跨界披露",
+    "9a432812f8e484b7c12c5b4969a99f504245268dafd5023c9b007222f0fc2471": "自演LLM代理从自己的交互中写出程序和内存笔记,并在以后的请求中再使用.没有什么能限制在一种授权情况下学到的教训,因此,学到的行为是环境权威。我们测量了当没有人攻击特工时 花费多少钱反馈奖励任务完成,没有其他任何数据受到毒害,但了解情况的特工人员却向那些从未从他们那里学到过授权背景的要求者发布了更多的政策性数据。从7B到32B参数的六个开放模型上六代叶",
+    "853eba213f968c74e441d1b8c64fc5a35581d27826245849516d67aacb6099fa": "通过能源最小化统一理性和规划",
+    "869dd3355515e789b21868636d711bdd96d73a5fffd310f6dd640b644e8a97e5": "神经网络往往比训练中遇到的更复杂地解决推理和规划问题。以能源为基础的模型通过学习能够通过额外计算得到优化的目标,提供了应对这一挑战的自然方法。然而,现有方法依靠专门培训和推论程序,从通过迭代优化区分到对依赖噪音的能源景观进行反射。我们引入了能量最小化搜索(EMS),通过共同的培训目标和时间变化e来进行推理和规划的统一框架.",
+    "da87c9339173af48c42e253de8e3689d76ae613c0cb0a0e3ae6b97680dcfd4bf": "Beyond Pixels:将视频世界模式与国学信息定位",
+    "bb06e2749fbed9485d3826883895eb1c42379d2137ce5f6be908231b8d22748e": "视频世界模型经过培训,从一系列输入动作中预测未来的视频帧,希望只从视频数据中解锁快速,互动和物理精确的模拟环境.许多最先进的世界模型都依赖于现成的文本到视频基因模型的VAE编码器,从而继承了他们的特设潜伏空间,这也很难解释或控制,并且并不是以世界建模的任务来构建的.相比之下,在硬编码物理模拟标准(如自主驱动或机器人)的环境下,世界模型往往依赖",
+    "e2bfd41f0912dbe46b73058457ca243a0f8166d8c210ee260a1e6462463373f9": "考古-NER-希腊:考古文本实体采掘数据集和基准",
+    "f877e2ed1cee20d02c665d8d6f6b0f52103c16869ce44f5f6ce8e37308a59116": "我们介绍Archaeo-NER-Greek,这是第一个人工注释的命名实体识别数据集和现代希腊文考古文本的基准,旨在支持对考古文献的信息提取和搜索。案卷包括来自99份出版物、报告和目录说明的1 464句(5 126个实体),附有8个具体领域类别的说明(如Artefact、背景、期间);对195句的双重注解得出了0.89项微型F1协议。我们把8个开放量级的大语言模型(LLMs) 以零射和几射为基准,提示ag",
+    "de5704ab14eafead249f6527d56848cdee41fbfe1dea00c7434cbb593aa32705": "CS学生心理模型中对AI代码补全工具的误解",
+    "2d94c2d1af3e10794cf1e1f1d1db4b5858b712ffd6dfd0d299aff0df963bd41e": "GitHub Copilot等AI代码完成工具正在迅速成为行业标准.计算机学生在现代IDE中经常默认接触到这些工具.为了有效地使用这些工具,学生需要准确了解他们的工作方式。我们在R1大学的两个编程课程中调查了145名CS学生,以调查他们的AI代码完成工具的精神模型.调查包括四个开放式问题,重点是基本机制、获取范围、失败归属和信息来源。两位研究者独立的开放编码反应",
+    "4993d6dcb99df2088399e981c647fe55322b95f5b69cd98ff5485240a02d668b": "无监督的RL后续计量框架",
+    "82813cb6c3024469b5040c52d78498af3360686d79538eb7c3e47bcbaf885136": "在许多相继的决策领域,同样的根本动态被用来解决各种各样的任务.无监督的强化学习(URL)是培养这种通俗主义代理人的一种很有希望的方法.URL算法与其承担给定的奖励功能,不如利用包含使用无奖励互动的预训阶段来学习环境的抽象.然后,我们可以利用这种预先培训,为复杂的下游任务迅速获得绩效政策。为此,提出了广泛的算法范式,如Goal-Conditi",
+    "81c813cc425d303985e5e8a02000bc36233ac062bd028db234cd7b9eece38de7": "Feynman-0 Flash:科学任务可扩展RL的第一步",
+    "b78e35593ef6b881714e679836391c0def394cf302f1ad99aa5701c1a9d9d7a3": "强化学习(RL)被广泛用于培训编码和终端代理.然而,在科学中,出版的RL工作大多为单回合制问题的列车,或者在一个任务域上培训代理员,并且仅在该域进行测试.一项科学转移至其他科学及科学以外的研究任务的代理RL收益是否仍然未知.我们介绍Feynman-0 Flash,一种通过GLM-5.3-Flash的RL训练的科学代理模型,研究物理学写作的物理研究任务,只通过程序测试得到奖励.单是物理训练,就超过GLM -5.3 -Flash的分数",
+    "cc47818dfd44913a6cca788f0a191539eb3d7dcd1b41a476cc8bfcd50d835afd": "使用分布式检测器的自主经济代理商的可验证任务周期",
+    "b2238fe68d3f4e261e347433a766f9996b63b8c97e952e5cee530b1fffea6173": "自主代理机构在委托的任务范围内选择服务并开展经济行动.现有协议支持个别付款和服务电话,但本身并不能确保采购符合授权的任务,或使其记录的历史可以独立核实。本文提出了由DLT支持的生命周期,涉及授权意图、运行时间选择行动、付款和长期任务中的证据。生命周期控制员根据授权的限制和以往结果评价拟议行动。独立核查者重建reco",
+    "87df8ca425d5447bd316b0b2f09ce2e96444853ad5f6e12e0f545275a22880b2": "VoXtream3:高效的多语言 TTS",
+    "629bca058ceec7dd6a77ce5d0d7815e42cb9bb749e91108a2c8d305a2c51f860": "我们介绍VoXtream3,一种零镜头的文本对语音(TTS)模型,它既会说80种语言,又会流传其文本输入和音频输出.它以两种方式扩展了全流VoXtream模型.首先,一个混合头在每帧4个步骤中生成米米编码器的32个编码本,3个自动递归步骤和1个Gausians混合步骤,预言其余28个编码本的持续潜伏,而不是每个编码本一个自动递归步骤.第二,文本以国际语音字母表的电话为代表,而不是以子词为代表: 每一个电话被分解成",
+    "bbeb8c0b052d75bfb786238d5d506a84a8c64e88c485596229d610e49c8bc779": "Beyond Query Reampling: LLM 相关性判决下系统差异的参考-Pool Intervals",
+    "00ebaf61138fa9180bbb03a2017ab5a7b38c98bd76fec0edcca006a673cb1248": "检索评价将系统与一名或几名与LLM有关的法官进行比较,但每隔一段时间,只重新模拟查询就会使法官们固定下来,只衡量小组内的精确度。我们构建了一个参考库间隔,以重新模拟查询,并从一个可以与试验板分开的参考库中抽取其判断层。其目标是在申报法官人才库下的系统差异,这里是TREC DL 2023的33个LLM法官(7个小组)运行.在这个集合内预先指定的测试中,有1名法官和10至25个查询,查询间隔涵盖集合差0.84-0.89和t",
+    "6803b35ede4d0cd6b3f6a2d2ca3a184a76dedcc29f82372b3e5409374ac9c922": "美国的跨来源分歧.新闻集中于少数对等索赔",
+    "45475469f0b04ab49eb698eb4ae4cd1eb8392453750c1fa881082f4b5b47079d": "报道同样事件的消息来源在报道的声称中往往有分歧。现有措施以每个新闻来源的单分来总结这种差异。相反,我们提出了对跨来源分歧的索赔一级的统计分析。分析美国十六大主流公司的年长公司.关于气候变化、堕胎和选举舞弊的新闻来源,我们用一个大语言模型提取个人索赔,用句子嵌入来匹配新闻来源对同一事件的索赔,我们的模型声称错配,量度雷拉",
+    "415e2f0dcf0fcd76dee7e50c6e1ae0c268be90a35a1a508b0242f7b6d3a03edd": "EMG: 走向表达式和开放式世界多式联运场景图生成",
+    "b29fb870d141e4b0e780f4e9120b74b0580adc8339c2290ddebc68b8d8d6c200": "传统的视频场景图仍然在很大程度上受限于单视觉模式,带有近世界,低水平的视觉原始,将动态场景简化为一组平整的无足轻重的三重体,无法捕捉现实世界多模式媒体的丰富信息.为了克服这些局限性,我们提出了“快速多式联运图”生成任务。EMG提取了结构化,高序的知识,如命名的实体,对话,主张,以及跨不同长度的实时世界视频的事件.为了在平坦的场景图之外有更好的表达力我们建造EMG a",
+    "2c73e26bc8bcfacc2159ff7b55136ae4297055bdad8924ee5f3b192a00adffaf": "当AI Agents Fall Short:评价计算机使用代理促进非视觉互动时",
+    "e851a9974fc04b93c86584c59ace33808b17142159ffbca636329070dff3167b": "对计算机使用剂的现有评价主要依靠预先确定的基准任务和端到端的成功衡量标准,对日常使用的看法有限。他们很少考虑可访问性,因此不清楚CUA如何有效地支持盲屏阅读器用户导航视觉复杂的应用程序.我们提出了以现实世界互动数据为基础的以人为中心的评价,该数据来自8个盲人阅读器用户的为期三周的日记研究。使用OLLA这个屏幕阅读器可访问的CUA原型,参与者在12个桌面应用程序中发布了1,258个命令.我们评价f",
+    "a22dd7144da168e3a15268867e9fcb77878cdecef4786bcceecb0066977e9f39": "一号特工技术报告",
+    "be3ac30c0d50c633fd27063d8c060d638aca09485912ca9916dbadf43bf7e579": "Agent One是集图片存档和通信系统(PACS),放射信息系统(RIS),以及嵌入式人工智能(AI)工具的DICOM查看器于一体的AI-内置成像平台.本技术报告描述了其三个人工智能模块:数字筛查乳房X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线XX射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射N射N射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X射线X每个模块将图像分析与报告起草分开。深层学习模型首先检测、定位、分块或量化结果,然后第二阶段为放射记录起草结构化报告",
+    "795c22cd8ee9576a6002d413fb4f81acf4e6be24ba8f0d3946f361220fefb99f": "什么样的事实 脱下第二眼?核磁共振 LLM 解析",
+    "0a3a25d2eeaed9af9447aa3834db6de981d8b13c40b8eddf1747a1066a44fe86": "一个符号引擎可以准确应用一条规则,如果语言模型错误地读取了证据,仍然会做出错误的决定.我们引入了AGER,一个证书制框架 证据再研究。它的认证引擎\"AskCert\"(AskCert)对所有完成部分证据的布尔规则进行评价.它返回一个已判定结果的子集-最小证书,或一个未判定结果的与决定相关的未知数。AGER将这些事实与原始案文相提并论,将引用的转让与假设区分开来,并验证同一规则下的最新裁定。跨越五个法律a",
+    "5435599322528f995fbd43a0c6d447c3f54502587928fab83d707597c20dd0c9": "FENAND 保留预测的物理- 成型神经操作员",
+    "6f6ee48127ff6025c7a8c0531c9b90c686a9f67ad3393a58427ea6bf1333bfc1": "对铁电场效应晶体管(FeFETs)的留存分析需要反复进行,计算成本昂贵的技术计算机辅助设计模拟.我们为铁电NAND(FeNAND)开发了一个物理上知情的神经操作器(PINO)代用装置,其闸门堆放着氧化nium(HZO)/Al$_2O$_3$/HZO.PINO在保留后预测陷阱占位和极化场,使用TCAD衍生的陷阱捕获-排放和极化方程作为训练限制.这些限制应用了最高达10美元/5美元/秒,改善了在贝翁保留时间的阈值电压预测。",
+    "c6b8dc4bf813999e22f2bc218563122a94e033c69563a56cf4cfc327c5ee2111": "LiteVA:关于实时工业操纵的契约性任务设想-行动政策",
+    "e583962fce8360d3141441127060378fcc2cae7e47d0e5985fe98effcdd4521a": "通用视觉-语言动作(VLA)模型规模达到数十亿参数,支持开放式语言定位和跨任务转移.然而在工业工作细胞中,上游调度器已经指定了任务,因此这种搁浅是多余的,控制器只需要将视觉和自摄观测图映射到动作即可.我们提出LiteVA,这是一个9.54M参数的视线行动政策,它用犬类任务ID取代自由形式语言,并将其能力用于感知和控制。它与前缀混合的ConvNEXt V2 Atto编码器配对",
+    "fd0bf0f3ef3cc328ed0a5450162229e929c1ce33a99f04d32a6ce68e24605213": "Beyond Synthetic Presidents: Context-Aware 学习曲线外推法用于数据收集",
+    "109b67164d605f36732a7c2618c398a844ec057ac92aea01dd26957377a869ca": "学习曲线描述机器学习算法的性能如何随着更多的训练数据而变化.在数据收集或注释费用高昂的应用中,可以推断学习曲线,以估计未来的数据要求并减少标签浪费.然而,当学习者和任务之间的曲线形状大不相同时,推断仍然具有挑战性。现有的贝叶斯曲线推算器依赖于手工设计的合成前缀,这些前缀很难用手动来说明这种多样的曲线分布.相反,我们训练一个最先进的变压器建筑d",
+    "2f01f4608f6858680bb97435e018075e7bcabcc79f4a95be573b1dc4e931edfb": "原型FlowTS:用于文本化时间序列的检索-整齐残余流",
+    "dc1024c86167435af1df31d0db6ce22f8543a868e6201122d370c909f80975b3": "从文字描述中生成时间序列需要一种模型来合成一个遵循一个不精确的自然语言条件的现实信号.现有方法通常学习直接的文本条件映射,将语义定位,多式联运不确定性,波形合成置于单一的有条件生成器内.这种设计没有为时间序列的经验分配从生成开始的地方定位提供明确的机制,使文本的对齐和分布的忠诚性隐含地得到平衡。我们提议Proto FlowTS,一个三阶段的路线退赛",
+    "7de8572303c170a4e561467f6640bb431ea775f680f9b13c3a969175c1d95e93": "在传播语言模型中从 Per-Token 遮罩表的信号分离率",
+    "8c733a87fe1df794e072384f42f02e96e8f239fcc5dd761e4c3dd1334afcb926": "蒙面传播语言模型通过用面具符号替换符文来腐蚀文字,在标准配方中,每个符文都以相同的概率蒙面.几种方法使这种概率取决于从诸如实体频率等信号中得出的每根重量。这样的时刻表可以同时改变三件事:蒙面速率,重量横跨符符的分布,以及哪一个符的得到的重量.只有最后一项包含象征性信息,所报告的收益没有在这三个之间分开。我们给出一个协议 三个匹配的控制 将它们分开",
+    "5d09bf8be0d3c56a0f6d8cb566cc7fc2cb568aeda86c3a1b1ca0c05c9cf65482": "通过Spectral-Adaptive形式预测的下游不确定性",
+    "4a6c45141a04174f7b838f33f02eb4bcd01211146a7b59e84a4a36c7fade6d14": "地球观测平台上的机器学习模型日益自主地执行关键任务,然而,通过校准漂移、探测器的文物和噪音,收到的传感器数据可以退化。这种扰动在校准和推论数据之间转移分布,而不改变场景语义:共变移.为了研究这种集成的传感器-AI系统,我们转而采用符合性的预测,这种预测返回了一组标签,而不是一个点的预测,并带有有限样本的无分布覆盖保证:真实的标签在于有概率的预测。",
+    "7e0da547c4b513364220719e67f956639d48b1664bf87cdb2dce18a4bbe6652e": "思考的风格:理性追踪的语言指纹",
+    "fd092ac3ec2fcd0e4424391108cb05c0c49ca92c79d02194248683199cfc257e": "理性模型在产生最终答案之前会产生延伸的思想链,然而对于语言特征如何模拟思维风格却所知甚少.我们引入了一个框架,通过三个模型家族和四个推理基准 提取7种思维LLMs 生成的推理痕迹的语言指纹, 使用morpho-syntatic,Syntatic,和Lexical的特征。我们发现模型表现出独特的语言风格,其独特性随着模型尺度的缩小,与模型精度有负面的联系.比较成功和失败的轨迹",
+    "73a49d8159cde3b1c28b573c7e49043e8c82586bbacfeb044ab7478dff8dfdff": "当教师跟随学生错误:恢复行动层面的自我扭曲",
+    "1c190f95a6fa8bc665840d7d3a04e2c5bec0e5185f8bc6c6f6774341fad21034": "政策上的自我消化使用特殊的培训时间信息来指导代理商自己的轨迹,然而老师必须通过学生已经产生的推理来评价每个动作.我们确定推理引发的行动锁定:错误的推理偏向于学生的行动选择和老师的判断,限制了这些信息的纠正影响.我们的诊断显示,在动作位置上师生得分差距比在推理位置上小得多,而配对前缀比较则显示错误推理降低了老师的偏好.",
+    "6e00c3615c04e3b702dfdf076e916c69a3a219f68efe2c309e197234b409f1bf": "螺旋神经网络启动,以在任何螺旋速度下稳定伸缩性",
+    "1e4c723e784c285043e38c0e057f556e619d784d0bb95f5cc6e98e3ff025453b": "参数初始化塑造了神经网络中的训练动态,趋同,性能.在螺旋神经网络(SNNs)中,分析初始化因另外三种机制而变得复杂 -- --二元突起输出、时间复发(泄漏)和重置诱发的膜潜力下降 -- --这些机制共同抑制称为突起率崩溃的活动传播:(1) 随着时间的推移,复发和重置降低了单个神经元的发火率;(2) 跨越深度,上游活动不足会损害下游层。以前的初始化方法只涉及子",
+    "f2588b1edbbd57bf8e209436bd997506243affe523d57050c380b97eea1b84b1": "适应器为所有人,现在!",
+    "d4c92b8d443be74cf46158023a8b7faa4dc0c3cc211534516a3012f516ece73b": "蛋白质语言模型编码了丰富的功能信息,然而这种信息是如何在内部组织起来的,具体特征因果驱动预测是否仍然不清楚.我们利用分层检测、稀疏的自动编码器和因果干预措施,研究无害环境管理2中的酶功能表达。功能信息在中间层而不是最后层达到峰值,说明层选择对下游函数预测很重要.关于这一层的TopK SAE培训恢复了EC的特性,这些特性被强烈地本地化到附加说明的活跃地点,具有活性"
   },
   "articles": {
     "https://blog.cloudflare.com/clef-decision-models/": {
@@ -31271,6 +31356,267 @@
       "image": "https://i.qbitai.com/wp-content/uploads/2026/12/d746c0a20a229fdf6146403741eb9065.jpeg",
       "kind": "原文配图",
       "imageSourceUrl": "https://www.qbitai.com/2026/12/515608.html"
+    },
+    "https://www.qbitai.com/2026/12/515883.html": {
+      "checkedAt": "2026-12-08T01:51:53.449209+00:00",
+      "description": "MiniMax M4还在发力",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-14.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/515883.html"
+    },
+    "https://solo.xin/topic/6408": {
+      "checkedAt": "2026-12-08T01:51:53.449209+00:00",
+      "description": "前几天上线了自己的产品，方向是简历制作，AI生成，微调定制化简历模板，有了一些感悟，这是我第一次把产品做到上线。匆匆忙忙配置好了域名和服务器，做了零停机发布，用github actions做了CI/CD流水线，好像一切都做的非常好。但产品发布后真正的问题才来临，在各个平台中推广产品，发了几条帖子以后，浏览量寥寥无几，…",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://solo.xin/topic/6408"
+    },
+    "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.8": {
+      "checkedAt": "2026-12-08T01:51:53.449209+00:00",
+      "description": "The agent engineering platform. Contribute to langchain-ai/langchain development by creating an account on GitHub.",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.8"
+    },
+    "https://decohack.com/producthunt-daily-2026-12-07/": {
+      "checkedAt": "2026-12-08T01:51:53.449209+00:00",
+      "description": "Mira：为那些不停推出新产品的开发者打造的代理工作区；Ultramock：一款用于创建高品质产品视觉效果的设计工具；2026 Year in Code：用 GitHub Wrapped 回顾你的编程年度；PandaProbe：帮助你的客服人员减少错误。；Rex by Superlogical：神奇的现代化终端",
+      "image": "https://decohack.com/producthunt-daily-2026-12-07/opengraph-image?f8ffb0d666431a57",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://decohack.com/producthunt-daily-2026-12-07/"
+    },
+    "https://github.com/huggingface/transformers/releases/tag/v5.27.0": {
+      "checkedAt": "2026-12-08T01:51:53.449209+00:00",
+      "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. - Release Release v5.27.0 · huggingface/transformers",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://github.com/huggingface/transformers/releases/tag/v5.27.0"
+    },
+    "https://github.com/vllm-project/vllm/releases/tag/v0.35.0": {
+      "checkedAt": "2026-12-08T01:51:53.449209+00:00",
+      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs - Release v0.35.0 · vllm-project/vllm",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0"
+    },
+    "https://www.ithome.com/1/038/289.htm": {
+      "checkedAt": "2026-12-08T01:51:53.449209+00:00",
+      "description": "SQLite 作者 Richard Hipp 表示，3.54.1 版本为最后一个纯人工编写的版本，后续开发将引入大语言模型协助，同时当前团队面临 AI 生成的大量漏洞误报带来的维护负担，正通过智能体分析报告缓解压力。#SQLite#",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/038/289.htm"
+    },
+    "https://www.qbitai.com/2026/12/515849.html": {
+      "checkedAt": "2026-12-08T01:51:53.449209+00:00",
+      "description": "20万用户验证、覆盖29省招录库",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/03476a75c0b14d1044cd7d937f7f6fb2.webp",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/515849.html"
+    },
+    "https://arxiv.org/abs/2612.07885": {
+      "checkedAt": "2026-12-08T01:51:53.449209+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.07885"
+    },
+    "https://arxiv.org/abs/2612.07874": {
+      "checkedAt": "2026-12-08T01:51:53.449209+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.07874v1/figure1_ppt_20261202_2316.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.07874"
+    },
+    "https://arxiv.org/abs/2612.07869": {
+      "checkedAt": "2026-12-08T01:51:53.449209+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.07869v1/fig1_teaser.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.07869"
+    },
+    "https://arxiv.org/abs/2612.07866": {
+      "checkedAt": "2026-12-08T01:51:53.449209+00:00",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "https://arxiv.org/abs/2612.07863": {
+      "checkedAt": "2026-12-08T01:51:53.449209+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.07863v1/figure_1-twostage_cumulative_v2_highlighted_r2.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.07863"
+    },
+    "https://arxiv.org/abs/2612.07862": {
+      "checkedAt": "2026-12-08T01:51:53.449209+00:00",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "https://arxiv.org/abs/2612.07857": {
+      "checkedAt": "2026-12-08T01:51:53.449209+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.07857"
+    },
+    "https://arxiv.org/abs/2612.07853": {
+      "checkedAt": "2026-12-08T01:51:53.449209+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.07853v1/method_v3.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.07853"
+    },
+    "https://arxiv.org/abs/2612.07837": {
+      "checkedAt": "2026-12-08T01:51:53.449209+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.07837v1/figures/dataset_samples/match_1.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.07837"
+    },
+    "https://arxiv.org/abs/2612.07830": {
+      "checkedAt": "2026-12-08T01:51:53.449209+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.07830v1/figures/cm_5shot_gemma_4_31b.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.07830"
+    },
+    "https://arxiv.org/abs/2612.07827": {
+      "checkedAt": "2026-12-08T01:51:53.449209+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.07827"
+    },
+    "https://arxiv.org/abs/2612.07822": {
+      "checkedAt": "2026-12-08T01:51:53.449209+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.07822v1/src/rlu_scatter_plot_rep.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.07822"
+    },
+    "https://arxiv.org/abs/2612.07814": {
+      "checkedAt": "2026-12-08T01:51:53.449209+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.07814"
+    },
+    "https://arxiv.org/abs/2612.07806": {
+      "checkedAt": "2026-12-08T01:51:53.449209+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.07806"
+    },
+    "https://arxiv.org/abs/2612.07804": {
+      "checkedAt": "2026-12-08T01:51:53.449209+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.07804v1/figures/architecture.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.07804"
+    },
+    "https://arxiv.org/abs/2612.07802": {
+      "checkedAt": "2026-12-08T01:51:53.449209+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.07802"
+    },
+    "https://arxiv.org/abs/2612.07784": {
+      "checkedAt": "2026-12-08T01:51:53.449209+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.07784v1/Figures/fig_methodology.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.07784"
+    },
+    "https://arxiv.org/abs/2612.07782": {
+      "checkedAt": "2026-12-08T01:51:53.449209+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.07782v1/pipeline.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.07782"
+    },
+    "https://arxiv.org/abs/2612.07780": {
+      "checkedAt": "2026-12-08T01:51:53.449209+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.07780v1/Figures/application_success_heatmap.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.07780"
+    },
+    "https://arxiv.org/abs/2612.07771": {
+      "checkedAt": "2026-12-08T01:51:53.449209+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.07771v1/media/figure_2_4_1.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.07771"
+    },
+    "https://arxiv.org/abs/2612.07766": {
+      "checkedAt": "2026-12-08T01:51:53.449209+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.07766"
+    },
+    "https://arxiv.org/abs/2612.07765": {
+      "checkedAt": "2026-12-08T01:51:53.449209+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.07765"
+    },
+    "https://arxiv.org/abs/2612.07734": {
+      "checkedAt": "2026-12-08T01:51:53.449209+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.07734v1/jack_va_teaser.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.07734"
+    },
+    "https://arxiv.org/abs/2612.07730": {
+      "checkedAt": "2026-12-08T01:51:53.449209+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.07730"
+    },
+    "https://arxiv.org/abs/2612.07725": {
+      "checkedAt": "2026-12-08T01:51:53.449209+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.07725v1/0729ProtoFlowTS.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.07725"
+    },
+    "https://arxiv.org/abs/2612.07723": {
+      "checkedAt": "2026-12-08T01:51:53.449209+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.07723v1/fig_signal_example.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.07723"
+    },
+    "https://arxiv.org/abs/2612.07719": {
+      "checkedAt": "2026-12-08T01:51:53.449209+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.07719v1/fig_framework.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.07719"
+    },
+    "https://arxiv.org/abs/2612.07718": {
+      "checkedAt": "2026-12-08T01:51:53.449209+00:00",
+      "error": "Article HTML too large"
+    },
+    "https://arxiv.org/abs/2612.07712": {
+      "checkedAt": "2026-12-08T01:51:53.449209+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.07712v1/action_lock_in_overview.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.07712"
+    },
+    "https://arxiv.org/abs/2612.07709": {
+      "checkedAt": "2026-12-08T01:51:53.449209+00:00",
+      "error": "Article HTML too large"
+    },
+    "https://huggingface.co/blog/harness-adapters-for-all": {
+      "checkedAt": "2026-12-08T01:51:53.449209+00:00",
+      "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "image": "https://huggingface.co/blog/assets/harness-adapters-for-all/thumbnail.png",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://huggingface.co/blog/harness-adapters-for-all"
     }
   }
 }
