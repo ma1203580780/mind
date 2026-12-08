@@ -6010,7 +6010,30 @@
     "6e00c3615c04e3b702dfdf076e916c69a3a219f68efe2c309e197234b409f1bf": "螺旋神经网络启动,以在任何螺旋速度下稳定伸缩性",
     "1e4c723e784c285043e38c0e057f556e619d784d0bb95f5cc6e98e3ff025453b": "参数初始化塑造了神经网络中的训练动态,趋同,性能.在螺旋神经网络(SNNs)中,分析初始化因另外三种机制而变得复杂 -- --二元突起输出、时间复发(泄漏)和重置诱发的膜潜力下降 -- --这些机制共同抑制称为突起率崩溃的活动传播:(1) 随着时间的推移,复发和重置降低了单个神经元的发火率;(2) 跨越深度,上游活动不足会损害下游层。以前的初始化方法只涉及子",
     "f2588b1edbbd57bf8e209436bd997506243affe523d57050c380b97eea1b84b1": "适应器为所有人,现在!",
-    "d4c92b8d443be74cf46158023a8b7faa4dc0c3cc211534516a3012f516ece73b": "蛋白质语言模型编码了丰富的功能信息,然而这种信息是如何在内部组织起来的,具体特征因果驱动预测是否仍然不清楚.我们利用分层检测、稀疏的自动编码器和因果干预措施,研究无害环境管理2中的酶功能表达。功能信息在中间层而不是最后层达到峰值,说明层选择对下游函数预测很重要.关于这一层的TopK SAE培训恢复了EC的特性,这些特性被强烈地本地化到附加说明的活跃地点,具有活性"
+    "d4c92b8d443be74cf46158023a8b7faa4dc0c3cc211534516a3012f516ece73b": "蛋白质语言模型编码了丰富的功能信息,然而这种信息是如何在内部组织起来的,具体特征因果驱动预测是否仍然不清楚.我们利用分层检测、稀疏的自动编码器和因果干预措施,研究无害环境管理2中的酶功能表达。功能信息在中间层而不是最后层达到峰值,说明层选择对下游函数预测很重要.关于这一层的TopK SAE培训恢复了EC的特性,这些特性被强烈地本地化到附加说明的活跃地点,具有活性",
+    "608d32a08870eec142a4ec808659a407737a2cd4704f1fab9f07b254fb2bba22": "v0.35.0 突出此发布功能 1709来自571 贡献者 (193 new)!.新型号:Kimi K3.1 Pro现在可全程保存在NVIDIA Blackwell和AMD MI355X之间,并配有专门的解码,DCP,P/D分类,以及GQA DSpark草稿(#66037,#66532,#65685,#66027,#68701);Tencent HY4和HY4 Flash配有多模式支持,DF投机解码,以及ROCm MI355X启用(#68296,#6875,#68839,#70300);思考机器 Inkling 2 Small(594B-A17B,1M背景,DSpark).和Inkling 2 Mini横跨布莱克韦尔,霍珀,阿达,安佩尔,和鲁宾(#67325,#67880,#69028)",
+    "e62dfa1fabf80d1a85daf478177d5ae129d294c13d0d00aaad6fa06b8c9d1ae2": "第862集 设计的重要性,AI本土服务,以及更多倾听者的问题",
+    "17297e8bb5f7047dcfdcabf191f448f7fe30844cf41f828135a65f07cbbf2b9c": "是时候给你的SaaS增加服务了吗?在这部独奏剧中,罗布·沃林(Rob Waling)回答了听众的问题:如何在不向一家前公司告密的情况下向一个小市场出售,在预算大相径庭时如何公平定价,是直接委托人还是向咨询商发放产品许可证?他还解释了为什么他不为Drip MVP感到尴尬,为什么设计在有些市场比其他市场更重要,为什么他比以往更欺负AI动力服务.想问你的问题吗?将你的问题提交到即将到来的一集。我们讨论的议题: (3:07) – 出售给伯爵",
+    "e1bc2104530ea5c955649b674b23b39f7d762d46690564f1d2f9d5793577ad6f": "飞利浦 R.Lane:采访世界报社",
+    "021adc49d3587849f79e5e1f75dd0ea282af14bf10e1ba607c2ea199135eaaf7": "巴塞尔委员会公布对健全流动性风险管理和监督原则的定向审查",
+    "708c39a7c02cfa1475a772ca0e6932fa70e734af6abfaef36f551a1e0e8db062": "巴塞尔委员会公布了对健全流动性风险管理和监督原则的定向审查。该提案借鉴了委员会自2008年以来确定的相关投入和见解。《原则》仍然具有相关性,不需要大刀阔斧地加以修改,而一些关键差距则值得进行有针对性的审查。",
+    "5e7e754b10ed930c0863a99283f6b83831e4aa7435203ee0a340d518a1affbdf": "2026年,170万建筑师 教我们如何实现自动化",
+    "bb641722f38d09de67bbec1f807b2d2ca5c64914807a5d04d9624379200c5bf4": "N8n 2026年审查:AI、代理和社区工作",
+    "7f308f90040c47b17fd1c65e71c860af8379698a92f9c955e012e4bd50bff6b6": "为何你和领导层的设计对话 需要精明而简短",
+    "fc4bbe64072e94fa87c004db3ac438d53a2f1e4c9826d78ea55fd404cf765dce": "对设计者来说最重要的沟通技巧:何时停止交谈?",
+    "dc40e796521561f91f5f4168f8aa5fc6e772a4408fbc9bc5ce03d0fc11b1dd37": "组织的想法是下一个设计前沿吗?",
+    "e43623a4d87e006880940a03910083882650d13ea0eada982686688fe35e31ed": "随着AI成为我们如何思考的参与者,也许一些最激动人心的设计机会超出了产品,服务以及.",
+    "08e9d456324e072be3415224701b974ccf80a7d746c316b6d63c5b49c329d07a": "为什么人们无视紧急警报:为疲惫的人写作",
+    "783f662a3456ae31ea9cd4fba26cc8147d0d7009c5d4a685abc5989f11ffe76e": "为恐惧、不确定和世界末日而写作。继续阅读 UX 集体",
+    "54203db88027ab61e4445b53f2e0a55476980dbd5a3fb65e159e8997d8036fa0": "如何使您的设计系统文档 AI- Ready",
+    "3e0b676920ffc9d00c2ad1460678c94052597e3820414a43bdfe67b42b407588": "当AI特工读到你的设计系统文件时会怎样?利用大约1000名特工的运行情况 卢克·墨菲展示了特工们对你的文档的处理方式他们掉到哪里了",
+    "dd10a52475d3984504c93510d817f239dda9591e50a28f8e72b88191f1532a21": "3月宣布(3月15日至3月26日)",
+    "0d04f16f80d60bd5009b535c380f3103ff45d988e163791539cca08fbf7b9596": "接受5个深入的培训课程,教授用户经验最佳设计成功.培训的重点是为UX专业人员提供长期技能。2026年3月15日-3月26日 (中文(简体) ).",
+    "e6edd3807eaa56b46632dccb2eb1de8d7c702caa40459389d386102d17c0b56b": "设计分歧,接受AI,2026设计奖",
+    "c13db3901b004bc58e5fce7ad1b7102c1d83519b7d0aa2c407f78261f73eee3c": "每周为设计者——思想家和制造者——提供资源。“我们已非常善于设计能够理解我们意图和适应我们喜好的技术。但当同样的逻辑延伸到我们的想法时,会发生什么?当我们周围的一切被设计成有帮助的、包容的和可接受的,让我们质疑我们假设的阻力从何而来?”我们设计了消除分歧—— 2026年的Aurélie Radom Readymag websites of the Year: The winners are here— 三个赢家,三个观点:陪审团、社区和Re承认",
+    "7dc963c8ef8f750c04aaff2c2cc145d15f25472623ab2dc2fc20499c7fa35c09": "以人为中心的方法设计师给AI evals带来",
+    "c844ddc34ea852720784cf5a86f93cba33a8bd38dfccebd0067694a5c34cfb51": "如果我们最了解用户,难道我们不应该有发言权来评估AI系统的可靠性吗?AI评价(更名为AI evals)是许多做法之一,似乎是软件开发者和产品管理者独有的.当团队决定评估AI产品时,他们还定义了产品“好”的含义:AI是否正确完成用户的任务,产生准确和相关的反应,安全行为,处理边缘案例,以及提供一致的经验。设计师应该是",
+    "460c855e0bf956379551056afd7127414cb47a063044db48a6043e39df2cb6ee": "枢纽上的量子后SSH"
   },
   "articles": {
     "https://blog.cloudflare.com/clef-decision-models/": {
@@ -31617,6 +31640,136 @@
       "image": "https://huggingface.co/blog/assets/harness-adapters-for-all/thumbnail.png",
       "kind": "原文封面",
       "imageSourceUrl": "https://huggingface.co/blog/harness-adapters-for-all"
+    },
+    "https://permalink.castos.com/podcast/5031/episode/2706152": {
+      "checkedAt": "2026-12-08T13:06:11.530246+00:00",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html": {
+      "checkedAt": "2026-12-08T13:06:11.530246+00:00",
+      "description": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+      "image": "https://www.ecb.europa.eu/paym/financial-stability/html/index/fsr_1000x750.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html"
+    },
+    "https://solo.xin/topic/6411": {
+      "checkedAt": "2026-12-08T13:06:11.530246+00:00",
+      "description": "大家好，我是观潮 / TideView 的独立开发者。 产品现状（欢迎直接体验感受一下） 国内版（观潮） ： https://guanchaotv.com — 上线大概 3 个月，自然增长做到了 5 万+ 用户 ，产品完成度和留存已经经过市场验证。 国际版（TideView） ： https://tideview.a…",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://solo.xin/topic/6411"
+    },
+    "https://www.bis.org/media-releases/20261208-basel-committee-publishes-targeted-review-principles-sound-liquidity-risk-management-and": {
+      "checkedAt": "2026-12-08T13:06:11.530246+00:00",
+      "description": "Basel Committee publishes a targeted review of the Principles for Sound Liquidity Risk Management and Supervision The Basel Committee has published a targeted review of the Principles for Sound Liquidity Risk Management and Supervision. The proposal draws on the relevant inputs and insights the Committee has identified since 2008. The Principles remain relevant and do not require a major overhaul, while some key gaps warrant a targeted review.",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.bis.org/media-releases/20261208-basel-committee-publishes-targeted-review-principles-sound-liquidity-risk-management-and"
+    },
+    "https://solo.xin/topic/6410": {
+      "checkedAt": "2026-12-08T13:06:11.530246+00:00",
+      "description": "产品已经做出来并上线了，是一个简历制作的网站，但是个人不太懂的营销推广，运营这一类的工作，没法很好的去宣传产品，想找个人帮忙做这一块，并收集用户反馈以便让我不断改进产品，成果你我五五开。可以看一下，产品地址是jianliye.com",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://solo.xin/topic/6410"
+    },
+    "https://www.nngroup.com/training/march/": {
+      "checkedAt": "2026-12-08T13:06:11.530246+00:00",
+      "description": "Take up to 5 in-depth training courses, teaching user experience best practices for successful design. Training focused on long-lasting skills for UX professionals. March 15 - March 26, 2026.",
+      "image": "https://media.nngroup.com/media/events/opengraph_images/March_2027_LOT_Social_Card.png",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://www.nngroup.com/training/march/"
+    },
+    "https://www.ithome.com/1/038/841.htm": {
+      "checkedAt": "2026-12-08T13:06:11.530246+00:00",
+      "description": "字节跳动启动新一轮组织架构调整，将抖音、TikTok 等信息平台业务的产品、研发、算法团队整合，强化产品技术职能化，明确信息平台、AI、交易平台为三大主干业务，加速技术创新与智能升级。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/038/841.htm"
+    },
+    "https://www.qbitai.com/2026/12/515992.html": {
+      "checkedAt": "2026-12-08T13:06:11.530246+00:00",
+      "description": "就在明天，不见不散！",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/ebba1ec2433867dbd574fe5df789fe8d.jpeg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/515992.html"
+    },
+    "https://www.ithome.com/1/038/777.htm": {
+      "checkedAt": "2026-12-08T13:06:11.530246+00:00",
+      "description": "美网安公司 CrowdStrike 披露，疑似有攻击者借助 AI 一周内攻破三家企业的 Apereo CAS 单点登录系统，攻击效率远超人工，传统安全防护手段难识别，受影响企业需尽快升级系统。#网络安全#",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/038/777.htm"
+    },
+    "https://www.ithome.com/1/038/774.htm": {
+      "checkedAt": "2026-12-08T13:06:11.530246+00:00",
+      "description": "马斯克表示万亿美元身家大多是企业股份，并非银行现金，出售大量股份会影响公司股价。他认为 AI 和机器人发展将降低成本，未来贫富消费差距会缩小，但实体转型慢于软件领域。#马斯克谈万亿身家#",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/038/774.htm"
+    },
+    "https://www.qbitai.com/2026/12/515980.html": {
+      "checkedAt": "2026-12-08T13:06:11.530246+00:00",
+      "description": "守护从终端到边缘的核心数据资产",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/929b2d0f29a2c1fdb4106ba25d8ff2ab.jpeg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/515980.html"
+    },
+    "https://www.qbitai.com/2026/12/515954.html": {
+      "checkedAt": "2026-12-08T13:06:11.530246+00:00",
+      "description": "87美元搓出复杂3D大作",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-15.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/515954.html"
+    },
+    "https://www.qbitai.com/2026/12/515936.html": {
+      "checkedAt": "2026-12-08T13:06:11.530246+00:00",
+      "description": "光合智能物理 AI 引擎，重构算力基础设施“确定性”",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/0f66da0bf767ce1903fff6d85450fb08.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/515936.html"
+    },
+    "https://www.qbitai.com/2026/12/515917.html": {
+      "checkedAt": "2026-12-08T13:06:11.530246+00:00",
+      "description": "45秒直出、70个全模态参考",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/ef94d6c0c7f4007125b749248f14db46.jpeg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/515917.html"
+    },
+    "https://www.qbitai.com/2026/12/515914.html": {
+      "checkedAt": "2026-12-08T13:06:11.530246+00:00",
+      "description": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/455c617ba3a8c33599cc90f663f2c572.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/515914.html"
+    },
+    "https://www.qbitai.com/2026/12/515904.html": {
+      "checkedAt": "2026-12-08T13:06:11.530246+00:00",
+      "description": "比亚迪将继续加大在匈牙利的投资与运营投入，深化本土产业链合作",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/131109b6d140a1d495c732c862aabe02.jpeg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/515904.html"
+    },
+    "https://www.qbitai.com/2026/12/515899.html": {
+      "checkedAt": "2026-12-08T13:06:11.530246+00:00",
+      "description": "比亚迪当月新能源汽车销量达500170辆，同比增长4.16%，连续7个月实现单月销量同比增长",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/96a33611d608e6bd2c3ce61dba494235.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/515899.html"
+    },
+    "https://www.qbitai.com/2026/12/515891.html": {
+      "checkedAt": "2026-12-08T13:06:11.530246+00:00",
+      "description": "做出“影像云平台+大模型”长期运营新模式",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1.webp",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/515891.html"
+    },
+    "https://huggingface.co/blog/ssh-post-quantum": {
+      "checkedAt": "2026-12-08T13:06:11.530246+00:00",
+      "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "image": "https://huggingface.co/blog/assets/ssh-post-quantum/thumbnail.png",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://huggingface.co/blog/ssh-post-quantum"
     }
   }
 }
