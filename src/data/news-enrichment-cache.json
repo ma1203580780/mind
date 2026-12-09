@@ -6115,7 +6115,15 @@
     "fc6d97b07e76044bcf551fbe932a04632aedc0c2eeb130fa48d95927448420f6": "数据辅助导矿器( 扩展版本)",
     "c7ab82cb6a89e4d981e95e52d9393d900f8d84173406b707e2643f1bd7f20320": "模拟和分析数据依赖的动态系统是AI中的一个基本问题,其应用涉及规划、核查、业务流程管理和流程开采。这个设置中的一项中心任务是过程发现,其目的是从执行痕迹中自动合成符号过程模型.实践中使用的算法精确地重建了控制流,但要么忽略数据,要么将数据条件与事先固定的控制流结构相适应,因此数据从未影响发现的结构。我们扩展了诱导矿工 发现Data Petri",
     "6504383adb228cd53b6baf636e6a06e43ddcd29814c2849a9c76f0b09f06490d": "与频繁行动相称",
-    "695349f0c8aa923ae5f56f41e53120622b0891cd23bc188869c091661e1f1696": "我们为法因戈德和桑尼科夫(2011年)的连续声誉模式提供了频繁互动的基础.一个大玩家,要么是战略演奏的普通类型,要么是承诺类型,总是扮演固定的,可能混合的动作,在离散的时间内反复面对一系列小型匿名玩家.大型玩家的行动被隐藏,但通过有有限费舍尔信息的吵闹的公众信号进行监控.我们显示,随着时间的缩短,所有公共顺序的等离子体(可能是多重的,取决于整个公共历史)都与e相汇合。"
+    "695349f0c8aa923ae5f56f41e53120622b0891cd23bc188869c091661e1f1696": "我们为法因戈德和桑尼科夫(2011年)的连续声誉模式提供了频繁互动的基础.一个大玩家,要么是战略演奏的普通类型,要么是承诺类型,总是扮演固定的,可能混合的动作,在离散的时间内反复面对一系列小型匿名玩家.大型玩家的行动被隐藏,但通过有有限费舍尔信息的吵闹的公众信号进行监控.我们显示,随着时间的缩短,所有公共顺序的等离子体(可能是多重的,取决于整个公共历史)都与e相汇合。",
+    "15f48567d3348f96655e5138737b948db31820bac234ebbb4b916431c2182ef3": "Ipsen和Skoulakis(ICML 2026)在一次已知价值的一价拍卖中,在网格上为每出价0美元、1克美元、1美元和每出价人最多1美元互换后,对收入损失的预期值估计为1美元(k+\\epsilon)。我给两个投标人一个反例两个都值一等价对于$\\epsilon=1/k$,独立出价的预期损失至少为$2\\sqrt{2/k}-4/k$.最大的损失是 $\\ Theta(k^{1/2)美元。我也给任何投标人一个约束它只利用两个价值最高的投标人的所得",
+    "3472253b2dda4e2d079fd00f9d72f73177a5f65708d5527ed35642257217b640": "自 langchain \\\\ 1.5.2 发布后的变化(langchain): 1.5.3 (# 42354) chore(langchain):允许 langgraph 1.3 (# 42353) feat(core):当一溪没有完结信号结束(# 42321) feat(langchain): 时间停放 MCP 调用和返回失败到模式 (# 42249) 固定(opai): 严格发送: 严格发送:当严格设置时对响应工具的假 (# 42311)chore(deps):在 /libs/langchann_v1 (# 42295) 中从 4.2.5到 4.3.0 凸出文件锁.重构: Python 3.10 移除后清理(# 41860) 测试( langchain, langchain- classic): 期望在模型垃圾堆中进行人体活化(# 4)",
+    "0c0c37fa04b4cfb09d90b251d90272433e9bb6a7d9d11eea72a41fd72ddcc776": "产品设计者纳米香蕉3",
+    "1161c8a0fda2aa09566c67b95f32b30ef9740e67e2407088c569ab22fae18eea": "Google于2026年12月8日发布了\"纳米香蕉3\",在 UX 星球上继续读取 。“",
+    "543ae513c86987ef8a6c6d694c138a5df6f1de95ab33eccdde0927f6c953708b": "满足 Maturing 设计系统,一个品牌- 新的 smashing 书籍",
+    "e13646776636d1fe6855187e2477b5c50e86cb7b8acd683291a4a26a3d6e0953": "迎接我们的新书“设计系统 ” 。本·卡拉汉从多年的经验积累和设计系统咨询中汲取了经验,创造了增长和稳定的框架。预先订购打印版或立即取出eBook.",
+    "7474aeba7989d62c0a5d153c77a685462882d9194ba12a9c9191c58f2c575ae3": "你的特工记忆能找到答案吗?引入召回-eval",
+    "e0b11006727a4f7c413b7f82bd1957f75357dcc3f1b528f0a75698afa4881c47": "每周为设计者——思想家和制造者——提供资源。“我们已非常善于设计能够理解我们意图并适应我们喜好的技术。但是,当同样的逻辑延伸到我们的想法时,会发生什么?当我们周围的一切被设计成有用、包容和可接受的事物时,让我们质疑我们假设的阻力从何而来? “我们设计了消除了分歧—— 由Aurélie Radom编辑选了设计师,你付不起削减费用—— 初级设计师的判断力从何而来?Dolphia机器公司试图收取费用"
   },
   "articles": {
     "https://blog.cloudflare.com/clef-decision-models/": {
@@ -32126,6 +32134,153 @@
       "image": null,
       "kind": null,
       "imageSourceUrl": "https://arxiv.org/html/2612.09487"
+    },
+    "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3": {
+      "checkedAt": "2026-12-09T14:42:41.562502+00:00",
+      "description": "The agent engineering platform. Contribute to langchain-ai/langchain development by creating an account on GitHub.",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3"
+    },
+    "https://sspai.com/post/120249": {
+      "checkedAt": "2026-12-09T14:42:41.562502+00:00",
+      "description": "北京试点智驾专属车险，魅族发布魅蓝 30 等。",
+      "image": "https://rssfile.sspai.com/2026/12/9/article/797693a5-849e-6d2c-0927-f3d177fc0756.jpeg?imageMogr2/auto-orient/format/webp/ignore-error/1",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://sspai.com/post/120249"
+    },
+    "https://www.ftium4.com/ux-weekly-300.html": {
+      "checkedAt": "2026-12-09T14:42:41.562502+00:00",
+      "description": "系统的知识来源于对碎片的整理和思考，为了更好地输出系统知识，记录本周我发现的体验设计和思考，为构建系统知识做准备。",
+      "image": "https://www.ftium4.com/attachments/%E4%BD%93%E9%AA%8C%E7%A2%8E%E5%91%A8%E6%8A%A5/ux-weekly-300-cover-v3.jpg",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://www.ftium4.com/ux-weekly-300.html"
+    },
+    "https://www.ithome.com/1/039/527.htm": {
+      "checkedAt": "2026-12-09T14:42:41.562502+00:00",
+      "description": "该智能体面向企业用户，可云端处理多步骤任务并嵌入 Workspace，还能连接 Microsoft 365、Salesforce、Slack 等企业软件。它可根据任务自动选择谷歌、OpenAI 或 Anthropic 模型，谷歌还推出可处理重复任务的个人和团队 minis。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/039/527.htm"
+    },
+    "https://www.ithome.com/1/039/519.htm": {
+      "checkedAt": "2026-12-09T14:42:41.562502+00:00",
+      "description": "《2026 研究前沿》发布，123 个前沿覆盖 11 个学科，AI 成贯穿各领域核心线索，健康精准化、能源绿色化成趋势；中美呈基础研究双中心，中国多领域领跑，差距持续缩小。#2026研究前沿#",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/039/519.htm"
+    },
+    "https://www.eeo.com.cn/2026/1209/1119462.shtml": {
+      "checkedAt": "2026-12-09T14:42:41.562502+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/D0B26D6D42D4DBB0693694E1491CC809.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1209/1119462.shtml"
+    },
+    "https://www.eeo.com.cn/2026/1209/1119459.shtml": {
+      "checkedAt": "2026-12-09T14:42:41.562502+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/D0B26D6D42D4DBB0693694E1491CC809.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1209/1119459.shtml"
+    },
+    "https://www.ithome.com/1/039/507.htm": {
+      "checkedAt": "2026-12-09T14:42:41.562502+00:00",
+      "description": "群联 11 月合并营收 302.16 亿新台币，同比大增 330.32% 创同期新高，1-11 月累计营收同比增 301.36%。其执行长潘健成称 2027 年 AI 与服务器需求仍强劲，企业级 SSD 供不应求，将适时提升库存应对需求。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/039/507.htm"
+    },
+    "https://www.eeo.com.cn/2026/1209/1119457.shtml": {
+      "checkedAt": "2026-12-09T14:42:41.562502+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/D0B26D6D42D4DBB0693694E1491CC809.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1209/1119457.shtml"
+    },
+    "https://www.eeo.com.cn/2026/1209/1119458.shtml": {
+      "checkedAt": "2026-12-09T14:42:41.562502+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/D0B26D6D42D4DBB0693694E1491CC809.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1209/1119458.shtml"
+    },
+    "https://www.ithome.com/1/039/486.htm": {
+      "checkedAt": "2026-12-09T14:42:41.562502+00:00",
+      "description": "欧盟《优质就业法案》草案拟禁止雇主用 AI 处理员工脑数据、评估认知能力或监控精神活动，预计 12 月 15 日公布。但高风险场景下的疲劳、注意力监测可获豁免，欧洲工会呼吁推迟发布。#欧盟拟限制AI职场脑力监控#",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/039/486.htm"
+    },
+    "https://www.qbitai.com/2026/12/516191.html": {
+      "checkedAt": "2026-12-09T14:42:41.562502+00:00",
+      "description": "技术闭环始终取决于核心业务场景。",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/e1bd94aff5a4f2b6124023c42c25eb0f.webp",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/516191.html"
+    },
+    "https://www.qbitai.com/2026/12/516185.html": {
+      "checkedAt": "2026-12-09T14:42:41.562502+00:00",
+      "description": "构建智能的前沿，以及用智能去构建的前沿",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-17.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/516185.html"
+    },
+    "https://www.qbitai.com/2026/12/516163.html": {
+      "checkedAt": "2026-12-09T14:42:41.562502+00:00",
+      "description": "整个11月都焦头烂额的英伟达，在12月迎来了学术界的最高认可。",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/cf5d3686b01b9c84575e63776cd25d28.webp",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/516163.html"
+    },
+    "https://www.ithome.com/1/039/352.htm": {
+      "checkedAt": "2026-12-09T14:42:41.562502+00:00",
+      "description": "银河通用创始人王鹤在今日举办的机器人生态大会上表示，2028 年具身智能将迎来“ChatGPT 时刻”，届时人形机器人自主部署量将达 1 万台，2030 年有望升至几十万台。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/039/352.htm"
+    },
+    "https://www.qbitai.com/2026/12/516148.html": {
+      "checkedAt": "2026-12-09T14:42:41.562502+00:00",
+      "description": "全球大模型代码能力强弱分化明显",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-16.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/516148.html"
+    },
+    "https://www.qbitai.com/2026/12/516144.html": {
+      "checkedAt": "2026-12-09T14:42:41.562502+00:00",
+      "description": "代码能力专项TOP10 国模仅剩MiniMax M4",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/6032532e7bdb50fb48163d4f93112fd5.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/516144.html"
+    },
+    "https://www.qbitai.com/2026/12/516116.html": {
+      "checkedAt": "2026-12-09T14:42:41.562502+00:00",
+      "description": "SkyAudio 将声音理解、生成与编辑连接到具体创作流程中",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/651fb6834c9a45f89bf0313b42c274ec.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/516116.html"
+    },
+    "https://www.qbitai.com/2026/12/516096.html": {
+      "checkedAt": "2026-12-09T14:42:41.562502+00:00",
+      "description": "MEET2027智能未来大会",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/4c050614ca8e3df28450230ab2664995.webp",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/516096.html"
+    },
+    "https://www.qbitai.com/2026/12/516091.html": {
+      "checkedAt": "2026-12-09T14:42:41.562502+00:00",
+      "description": "千问创作首发上线阿里新一代视频生成大模型HappyWan",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/ede75bfa59a77ee490661e5239519de1.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/516091.html"
+    },
+    "https://huggingface.co/blog/recall-eval": {
+      "checkedAt": "2026-12-09T14:42:41.562502+00:00",
+      "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "image": "https://huggingface.co/blog/assets/recall-eval/thumbnail.jpg",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://huggingface.co/blog/recall-eval"
     }
   }
 }
