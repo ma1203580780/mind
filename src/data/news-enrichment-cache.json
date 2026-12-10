@@ -6214,7 +6214,113 @@
     "6049487e150d887fa586d731ded07f11c632157fa301794aaa9e01b33598fca4": "马兹达和OpenAI如何与Astra重新思考汽车设计",
     "25932373d5222507b8ff0ea5699860959beb425119a848d347ff95b588cac6de": "马兹达和OpenAI探索汽车设计的AI代理,利用模拟测试坠机组件,改进空气动力学,为未来的研究提供信息.",
     "8ae58a51689aa105cb93dbfa4ee39cc9a2ae89fc3f9857f338fe3977088e7352": "AI用多少水和电?",
-    "84e8771f70d213004dd09316cda0a934cc2d5304125cd0ec70bef6d966accc21": "新的研究估计了用于回答ChatGPT和Codex询问的能量,水和排放.探讨调查结果、方法和限度。"
+    "84e8771f70d213004dd09316cda0a934cc2d5304125cd0ec70bef6d966accc21": "新的研究估计了用于回答ChatGPT和Codex询问的能量,水和排放.探讨调查结果、方法和限度。",
+    "0efa1a38c5f55346cc6f257faec2808c3478c7c789e29cba89ae828196bb48f0": "2026年5月GitHub安全事件的最新情况",
+    "e2872502c22df36a4f6f7fb0c3f29fa95a84bc7accd0a67a0780b9c6206c6378": "我们完成了对这一事件的审查。以及我们所改变的。",
+    "a6567dc17e497f636e3359cc225c7d84247b08ac2973d27e2ebb08470a7260a0": "如何从 ChatGPT 发布到社会媒体— 简单设置指南+提示",
+    "e5d853af4e1dddb1d6d0932e8cafad91e303c2c8166a397f98483b84e6e556f0": "ChatGPT可以在Buffer的一点帮助下,起草,安排和发布您的社会帖子.下面是1分钟后如何设置,加上一些方便的提示.",
+    "f5f49391213def006e9cdb4d954ee1c03215f8323fc22c518b35e07749642ec6": "每个人都是设计师:为什么设计被忽略了?",
+    "ee1f52d9e0defa4d96f201043f198daca7166973324c1f00047b21cb7d9fc4b6": "设计需要重新关注 自身的一致性 和更广泛的思考我上周正和一个朋友谈论当设计者面临交付压力时会发生什么。第一个被剪掉的角落是清理他们的设计文件,导致对工程的交接不善.其后果通常导致工程师对从未整理过的东西做出假设.这不是什么新鲜事。设计师们已经做了好几年了你可以成为一个杰出的设计师 偶尔还是会交一个狗屎交接在压力下,几乎所有人都错过了标记.一个真正的好德斯之间的差距",
+    "ed36e5e9dfbc8a2bda344c727bc3c4d5d9a1001d365435037f0ed8a135417221": "克里斯·沃尔斯顿(Chris Wolston)的狡猾的威克主席们有一场戏剧大战",
+    "cba40482f16e5914e28334545a3879631ba1a25bbfc69897a48fd788e3752653": "游乐和狂野的表达,克里斯·沃尔斯顿(Chris Wolston)的设计渠道是全方位的情感.",
+    "91d18ae9ebf54010964f7a8fe9088e0c4339331bd7e51025de30a8725c771170": "自 langchain \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\客户端工具搜索中件 (# 42055) 固定( langchain):只运行在跳动_ to=“ 工具” 上的待决工具调用( )",
+    "c3b6f5efacb9541f6c184e5df6836d9f08c92659ba5d19a1a0e0f13a6229f106": "SEO的旧东西又变新了",
+    "ee6813039700e817db647a517ed5fa617df7649ae45bcaf40a0aaaef30f30459": "到1953年,权威评分有正式先例。内容块化在1956年进入认知心理学.到1960年代,引用索引正在追踪其他研究人员不断引用的论文。校对:Soup没有...",
+    "035d9b904ce36f232b6463a2e6c0de5a355491f116a8d105351c8a96dc24f5be": "我之前看过这部电影,",
+    "e4d64c565ee40ef97e0ffae01ff8f398df8657942d9ec729165d716d0b7415eb": "从早期技术变化中汲取的教训,以及他们对AI下一步走向何方的建议。历经4次反复出现的科技浪潮,01-Novelty,02-Overreach,03-Shakeout,04-基础设施.图片来自作者.每隔几年,新技术的到来就会带来它会改变一切的希望.我看过这个故事好几次,我对新兴科技的喜爱之一是,很少有既定的公约和令人难以置信的 f 感",
+    "cb93c07d3364da054f3e710be274d628e7a3be921383289e58e5ab38294f95e0": "200名艺术家在 \" 名义 \"为粮食和住房安全筹集资金",
+    "9a8b591579e0b71bf578c78a32817b342d6831cba92626fd1870d8985ac81f24": "支持两个非营利组织为你的树找到新的魅力",
+    "15ed4dcd6c1d0c7f68222c6b1404e446c4493fd8d26e2775569cb812fa0be9c6": "长链-核心=1.9.4",
+    "c401d035baac86d4fd3ac2c554ce1c4af0cf6ef0e8f4dda3ea59a2eecd33dc56": "自langchain-core == 1.9.3 发布(core):1.9.4 (# 42386) chore(core):ump LangSmith 和 LangGraph SDK 最小值 (# 42383)",
+    "ee9c01ceb904dd0dc9418c3a1914bc8e09b0a45a6baedc3bb6eb30160e4134c0": "设计,见见律师",
+    "f3abbac7917c9d1b5a3215c2bb3f5232ef0d722a1163fea6a9e690ceb3e33a52": "设计师们现在有法律成果。DesignOps最适合拥有它们,并成长为RegOps.2026年11月11日,欧盟委员会提出\"数字公平法\".这会阻止公司设计网站和应用程序来欺骗或不公平地引导消费者。我最近提出接口正在解体代理将构建用户所看到的和经验,设计师将塑造意义而不是像素.有第二股力量将设计推向同一方向。大部分设计师还没有注意到它,它伴随着一个最后期限.欧美为什么拿D",
+    "a3f20a7be34051b68c8618afd61780eab5297f0df3f876cfe67c1a0272c0aec0": "构建 v.购买:AI代理基础设施决策指南",
+    "10c6e08cd0e9e9e22980772ce27286bbdad34c50e38866107ac60ae23cff86f0": "建筑与购买AI代理基础设施很少是全能或一无所有的选择.查看平台的帮助和定制代码的保存地点。",
+    "6fadb51fe5c99443208fc0972a4c43fe84a675adb7e49e38877246162a35df44": "尼莫特龙模型背后的开放数据",
+    "df39802960a9fbb10f93f1948da85f065fbc9628aef4b77e808faff1586798a6": "表格随即出现",
+    "ce06d59eb2b9f407b9bbb4297b949f5a87b8931d5dd24c4ea0ea35d656eb3724": "我们重写工作时骑着火马 2026年是火马的年头,是一只快速而无节制的动物,它去它想去的地方.这显然是一个坏消息对于一个修工, 计划猴子像我,谁喜欢驾驶。星座的建议很简单:坚持住。明初知是年变化.我改变的大陆, 可能的工作。我身边的工业和工艺都变化很快当我不知道如何准备时,我转而谈一些能激励我找到方法的东西:朋友、播客和是的星座。坚持到底",
+    "aee6787727645ceee2398b9c5eb7f75e6fbe3a9325e02656e8d40927c1d4b058": "关于图像到视频的注释: 保存框架和移动框架之间的交易",
+    "1bd4331d48228d819afbf2e07c781da687ab15814645fbccf278c0a3b285d8e7": "我对图像到视频的解读, 首先是对明显假设的校正。它不是一个幻灯片,也不是一个动物园的锅 横跨一张照片。这是一个短短的剪辑片段, 时间上是连贯的: 帧应该看起来像是同一场景的连续时刻,一项有关该主题的调查指出,这项任务将参考图像(带有可选条件)转化为一个时间上一致的视频,并指出,它对内容一致性、身份保存和移动Coheren提出了更严格的要求。",
+    "0b3a07e93061a4cd698e61c04866aaedba0eb1447d08cdfcd0a958ac27f15045": "Claude Pointing 2.0: 8 更好的结果新规则",
+    "69dd3f72b3d26e3c1e033be4f03abf7dc7568fabbc1e86e5cb5ff2450f3552e2": "Anthropic最近发表文章,",
+    "d4cbf5eeaacbc74336a9162143f4b2cf1d09bae0384ad0f188b3cbcebfd3354a": "用 Google 云 TPU 训练下一个 Olmo",
+    "2ab6dfecd0d8e51957027e4890b60f048c4f132b8fe40508e5f98dff4febeb12": "关于分层思考的注释:为什么编辑作为决定的堆叠而不是一个即时而效果更好",
+    "21d95c11acede12e2b817e68cf5b9b7f5d73ff3ac57ce7ea494399574e9a5823": "大多数人都以同样的方式遇到AI图像编辑器.他们打开一张图片,看看它,并打出一个包含他们想要改变的一切的句子:让它更温暖,放下背景,将主题移到左边,给它一个海报的感觉.判决对一个人是一致的。对模型来说,它是一个单一的指令, 应用在一个单一的物体, 整个画面, 任何回来的通常都是恭维比要求的。我的理解是,这样做是出于结构上的原因,而不是措辞上的失败,在写下一个提示之前,理由值得理解。",
+    "d0747228b642709b05675d0d8f4187d8ec248e6d6f9d45a15ebecb47757b2eb3": "各机构颁布最终规则,使资本管制框架现代化,并保持银行系统的力量",
+    "2b4e2d409b794a4b1de9408b379b990768004f4c02d8152cb81597144dba2a96": "投资旧金山",
+    "3c7ae971b9888a8c843ca3877e153331bf992837531e04899288f665e51e92e8": "OpenAI正承诺向住房加速器基金提供高达1亿美元的贷款。目标是帮助旧金山陷入僵局的住房项目。",
+    "a4b6f853dbe9b1d774612cb813e6ee232f8038757fd8edddbfbb90142372153a": "Frank Elderson:对Milano Finanza的采访",
+    "b1069c9ffbd03ec9a49fd3fd765f3932d4f5107e5872a350d7dba882421e03ae": "尊重人权维护者",
+    "3a9d972d8a45787c801dd2db6ea54db807002e77c738ab75adcffbcfc10fb862": "在人权日,OpenAI为使用AI的人权维护者共享资源.学习如何保护你的账户,管理数据,并报告关切。",
+    "fff053bd6895bed38a8f5d368224e082201f591761999e9eca2c20bd17ec26f7": "利用外部工具强化的本地预测",
+    "f1f243f1a2d79f4dae3e62f464a37863fb1d3fede31d479d507681dddcda654d": "本文研究了用外部仪器(FA-LP-IV)进行因子强化的局部预测,在动态因子模型中,结果,政策变量和控件都存在误差.双步FA-LP-IV估计器基于主元件和两相最小方块,是一致和不对称的正常的,不受因素估计错误的影响,在极限中不受影响.相对于标准LP-IV,因子增殖削弱识别所需的异质性条件,使异质性-硬性标准误差足以进行推论而无滞后增殖.",
+    "685fc9dc86dfcbc2b3ee171df2853f9556baf2ef758bd0829a3b46388c4e2753": "由Kamada和Kandori撰写的关于\"修正游戏\"的评论",
+    "79aca0c532dad2231b2e8e20f68f7e31b6e2dc3613667473ce42500f065fa52c": "Kamada和Kandori(2020年)将限定时间条件(FTC)确定为在假设A1-A6下进行修订游戏合作的必要和充分条件.我们为这一结果提供了一个反例,表明仅靠公平贸易委员会是不够的。然后,我们得出了仅根据假设A1-A4进行合作的可能性的一般定性。作为必然结果,我们表明,在A1-A6之下,只有在公平贸易委员会坚持和最大偏离收益在纳什行动中是正确持续的的情况下,合作才具有可持续性。最后,我们讨论我们家族的新经济影响",
+    "1195b4f2100f0013a6675bd5a77fb77e279bfb55422f99d5679dbdfffe8867af": "澳大利亚用户的额外隐私信息",
+    "32cdcc505146dad817f0e3f5e6a53064e8bd356ca0e0a7bade311df0c9cf64b6": "了解OpenAI的电脑程序可以用来管理澳大利亚用户的账户和个人化服务。",
+    "7a2adba8c2eb257f7006b8913e433e653a558181687acc3cbe2a87762b45579c": "代理责任的相关风险",
+    "89258fd4b6e1173876c74a1f4d5f51661a8f631e835a9557cf04dc9e8c342488": "保险从保险费节余中出资。我们在Knightian不确定的情况下对固定的保险组合 提出价格索赔和生产商赔偿随着评估尾巴缩小,可执行证据的可负担单位成本以反逻辑率下降。非负性补偿和统一的降低成本约束给私人生产带来线性上限;一个例子就是实现了这一比率。预期损失阈值将约束扩大到不平等手段。常见损失模糊性在填充尾巴前会耗尽证据预算.在CARA参与下,采购结束",
+    "574a3dedae54c680f3aa2456c594ff52e25d541982b0d7cec8b91dcf7cef17b1": "外交游戏中财富不平等的决定因素:经济和计算视角",
+    "0477bd84e764fb4bea07b4392b4fd48968273a1c8cbeb564a82266cb0c9bc08f": "本文对外交战略游戏中的财富不平等进行了第一次全面分析,解决了现有文献中的一大差距,这些文献通常侧重于战术、合作和欺骗而不是分配结果。我们利用游戏结束时的100多万张记录(供应中心和所有领地)的匿名数据集,计算出吉尼系数以量化不平等。分析显示,外交显示出中度至高度的不平等(供应中心为0.56吉尼,所有中心为0.52吉尼)。",
+    "88243e9386ca4368e6cc8950ae6c8b01e204b44a85702ea319e8f9039c0d410f": "水平还是垂直?管理关注和组织结构",
+    "7c54c126bef2ab89eab218778ca1765c3608b82bd8193b2c73fb81bcc652d9de": "本文分析了团队-理论框架内的横向和纵向组织结构,其中所有行为者都有一个共同的目标,没有奖励冲突。它孤立了管理关注有限和交流能力各不相同如何影响信息汇总。工人收到有关世界状况的响亮信号,并向会议时间相对受限的决策者报告。每项报告的清晰度都取决于会议时间长短以及工人不同的沟通和处理能力。当Wo",
+    "d2f4f90a61f37e623b565b914d0659037318aa041af806ee36ccd01a2aa96da0": "QVAC TrancisPsy2:从电话到 GPU 更精确的多种语言语音识别",
+    "6799e2b0bb4142b8ee27e85ff19a3e8b110ce8396e66ced1003cdc4f88610519": "精英目标的种族:韩国的教育竞争和低生育率",
+    "22e520844b64db54a977034e1643feb6d79a33d6ab59918ab557ae59133a7177": "韩国是世界上生育率最低的国家之一,教育种族激烈.家庭将每个孩子3.8%的收入用于私人教育。我证明,竞争贪婪的职业 会产生外在的任务。当所有家庭花费更多的钱时,入住酒吧就会上升,使给另一个孩子同样的机会获得一个地方的成本更高.在校准模式中,用同一录取份额的彩票取代计分分配,使每对夫妇的完成生育率提高了0.39个孩子。由统一家庭税资助的助产现金转移必须p",
+    "d55580835cec1f73670a29bf6a0d81deccad1bcb73af07935dc88d7cfabd7c3a": "与Pairwise Battles的团队比赛战略奖分配:平衡与优化设计",
+    "e7b17cb12b7b5cb90d624f3174bc255cf7fa0d0ef979537a4ae1604df9f33b41": "里瓦尔管理者在球员之间分配奖金,只有在他们的球队赢得大多数对战时才收取奖金.在包括每个玩家在她的努力中胜负的精准度在内的规律性条件下,分配游戏具有独特的纳什均衡,这是纯粹的.尽管预算,成本,技术各有不同,但对立的球员却获得各自球队球员池的相同份额.每场战役的分数与其歧视性强力时的接近度时的枢轴度成正比.这些平衡结果维持了任何计数阈值,在这一阈值下,一个小组必须赢得一定数量的战斗;r",
+    "15b2d107cc2c79c1ce17d32f51cc1e4fb91a27cb0d1754f3f3593cfb055f5603": "销售、投资和有毒排放",
+    "c22908556ac7efb60d728e468419d425330ed927a739250599e40e0ddd587517": "我们研究母公司销售和投资与美国有毒释放物增长的关系。1993-2023年期间,使用时间变化的中组估计器制造设施。估计器使用内核平滑来获得单位特有系数,然后在单位之间平均.我们发现,销售与释放量增长有着积极的联系。投资估计数为负数,统计支持取决于推断方法和报告样本。这种联系模式的证据也随着财务管制和敏感性检查而出现。这些模式突出",
+    "a27d2e2cfbf43a248f38d4e6a1922ad134eee093353a2a423c283dc6d5bf8cbe": "用AI重建分子结构",
+    "4b6295a608a6b6ab14a3f5ac65281eb5beccfa3e1f3826d8a0a42e2b4906c9a0": "OpenAI和Ligo Biosciences建立了CryoAnalysis Bench,在100个Cryo-EM任务上测试AI.GPT-6.2 Astra与一些较简单的分子结构的专家结果相匹配.",
+    "31e38cf0f2d77c781204f4f78f3c67e6defac27db1d025c89e5673332abb20de": "《盟约》会计调整理论",
+    "09bcd0f0081bfaf5e69902167ea0f8450235621293ddf70948ee6546bff25618": "我们研究借款人或贷款人如果私下发现违约契约会计规则有错误,则在签署贷款合同之前提出更正。标准会计规则(例如《公认会计原则》)可能产生错误警报,使控制权经常转移给放款人,也可能造成过度乐观的错误,使借款人(管理人员)能够经常保留控制权。知情方可以提出可核查的调整,纠正错误.知情的管理人员总是建议纠正错误,但只是有选择地纠正不当的乐观错误。披露的不对称",
+    "80ff810f152a4959635bf1173065d8e74884aebbce1adb6c7c2cae304ff5cebd": "RepoMech:减少Repo调解的平衡面影响的方法",
+    "77ca579e92fec13c94d0829d78537156a54ca568ccc9f8b571b400a65be8d499": "回购交易涉及出售担保和以后再回购合同。2008年金融危机后,会计准则得到更新,要求主要是银行的回购中介在第一次交易时增加记录的资产。与此同时,美国银行监管机构实施了附加杠杆比率限制,限制允许银行记录的资产数量。新的会计规则与银行规章的相互作用限制了银行可以中介的回购交易量.减少资产负债表的简便",
+    "8d214603b9f4c037f2dd7d1ed39763b8a57a5026f8695ea151c9e56940685453": "谁用AI来编码?基因AI的全球传播和影响",
+    "e01630ca3834d9f9bcc90c515fea1d969132faf32b6867d2b077d7929128fbb4": "基因编码工具有望大大提高生产率,但吸收率不均可能扩大技能和收入差距。我们训练一个神经分类器在超过3000万的GitHub中 发现人工智能生成的Python功能 由17万开发者承诺, 跟踪这些工具的速度和位置。今天,AI在美国估计有29%的Python功能,这是比其他国家低而缩小的领先优势.我们估计,以在线代码贡献衡量的季度产出因此增加了3.6%。我们的证据表明,使用AI的程序员也可以更方便地扩展为:",
+    "bde4a294304180662aadd26a771f7ed2122da8a69d4c1d2f001ff55479e305e9": "面板数据中的近似分组结构",
+    "138c979d314b3c6072b17f902f597fc49e75f3e8d6afae32d399e64616737f89": "在本文中,我们考虑采用具有不同坡度系数的线性面板数据模型中的近似分组结构,使递归和误差过程能够几何为$/alpha$-mixing.我们描述刺激者在不同相对增长率(N$和$T$)下的不对称行为,确定在适当增长条件下的汇合率($1/\\log N$),而不需要群体分离或一致的分类,并在比额表常数未知和面板被单声道观察时,得出一个较小的下限进行刺激性估计。",
+    "e37ebee53b43def6e0f542c2b96f5f2240b57c857bc5a3794fc3a624a8076d24": "使用 Stochastic- Lyapunov 规范化的基于量子的 少热学习",
+    "dbe261c0cecbd96182a66e708afdc7b69489839fbebab65182b9722a410c1b80": "原型网络按其与类原型的距离对一个查询进行分类,即少数支持实例的平均嵌入.因为嵌入在每集训练后都会更新,每个原型都通过嵌入空间追踪一个轨迹,我们观察到这些轨迹徘徊而不是安顿下来: 投射到它们的主要部件上,它们形成长长的,环绕和错乱的路径,所以课堂中心以及它们之间的决定界限会在整个训练中不断移动.我们通过模拟原型的动力学来解释这个行为, 以一个扭曲的微分方程驱动",
+    "4b2bbde901a1a55d98407796ca60ca4f07fe117f24010980bb765f7e0d868ace": "认知:可信赖自主代理基金会",
+    "40e239e3635d33ff1ab53b33f7208b6349d9e5b96c5b109c021b9c74c7ee108b": "大型语言模型(LLMs)使得代理商能够处理复杂,现实世界的互动,然而对于严格规则下需要多步推理的任务,它们仍然不可靠:精度随着复杂性的增大而下降,产出因运行而异,决定无法审计.Neurosymbolic AI通过将LLMs配以明确的表述和象征性的推理来解决这些失败,并在从法律到规划和优化的领域取得了强劲的成果.我们提出\\cog,一个开放的 Python 框架,它基于这些成功提供\\emph{ integrative}代理建筑师",
+    "1c1583d1c519dc91a2c83824c75762640df05bc7ed258592022871a42973cb1e": "部分探测器有多可信?议长表彰跨领域业务审计",
+    "22c2a8af2a049024927966291333a948c52567bfd6af35c5a0feffb9bde06432": "部分的spoof检测比全点检测更难,因为只有一小部分的信号被操纵.同时,其余的仍保持善意,因此探测器需要既决定一个言论是否被操纵,又决定其发生地点.现有系统在PecificSpoof上表现良好,但较新的数据集使用更现实的攻击(LLM-导词替换,现代多语种TTS,神经语音编辑),因此尚不清楚从旧攻击中吸取的提示是否仍然转移,或者不同的架构是否以不同的方式失败.我们审计三个地方化的代表",
+    "7d5cacbafa2f38ddad1d8973d1ba309cd86bfb798f10262b54f2a45e2e22f8cd": "FR-FP4:为LLMS设计一个可逆的FP4量化",
+    "91625fbfce079d4dd18b974c6b33fac81181b90dbc3778a2f8133beb12a4ebff": "在安全关键应用中快速部署大语言模型(LLMs)对内存效率,能耗,可靠性提出了严格的要求.低精度量子化,特别是4位浮点(FP4)格式,已成为在保持高模型精度的同时降低内存和计算成本的有效方法.然而,FP4量化有限责任公司故障应对能力基本上仍未加以探讨。现有减缓技术,如误差校正码(ECCs),造成了大量的储存和能源间接费用,从而减少了FP4 qu 的好处。",
+    "3231c5309d73d058b11d4e3932ddf51f373b9cae067c33ab2b507bed2f607bad": "学习分享,而不是理性:什么是递减的集体情报教导LLM代理组",
+    "f19afcd290093c255140da1b3c48ebfd5acd22689dc8d7128ea8cefcc1983cba": "递归性集体智能(RCI)是递归性自我改进的集体对应体:一组大型语言模型(LLM)代理人员接受自身经核实的讨论培训,世代生成,对于分布式信息的任务的准确性会上升而无回答标签.我们问这样一个多代理系统学到了什么。我们重建了He等人的RCI链.(2026)在1个消费GPU上采用4B模型和低档适配器,在两个独立线条中运行四代,并将组精度写成一个代理商可获取的私人事实数量的总称.拒绝",
+    "9076f97b6c5731913e73fb9a7848fae8a034d8a084d95b82e2e76ac07031c345": "HyperLean: 学习从多科普斯精益4 校对:Soup",
+    "517e8a18c343f93bd1d9b1028a00797776bad539eb932033afdfcf16f5c09286": "来自Google DeepMind、OpenAI、Anthropic和Teorth的新型开放源代码研究级精华4正规化,我们引入了HyperLean,一个统一的多公司Lean 4 and-OR验证超全图, 分层数据集索引, 以及跨72个存储库的超全图导训练框架(17.24M申报和164.3M验证-校准记录)。我们建造了冷冻的整张纸片(火车、Val、测试和直播)",
+    "189db79293f032a13f50009a52a06aeac012926a00794586804a774f234b5e68": "CATCH:对长视线物剂轨迹背景处理的反事实评估",
+    "a97d0c897a06c6c4e66aa4609083d9b7b2f54ba6aa5c2c04dbf9846bfa6a9e9a": "长视距特工必须先决定保留什么,然后才知道进化轨迹的哪些部分会很重要。现有的长文和内存评价常常在证据选择或只评分最终结果时揭示查询,使得难以区分状态的不可用,读取失败,以及状态到行动执行不正确.我们采用CATCH(轨迹环境处理实际评估),这是一个访问-认识基准,用于测试上下文管理路线是否保留以后行动所需的多事件状态。在其核心套房,CATCH-Conforse,",
+    "0323a849a451cc7f4c2290281a498b1be32a25a9f7c6b616f4e0c51243caf0a9": "DP-RAG: 双重数据库文件 供应-回收-强化代毒",
+    "3b9e115907ab3afa1786ecebc14e66c6bc278f9e86bb305dd8456464ada9dad6": "大语言模型(LLMs) Retrival-Augmented Generation(RAG)将LLMs基于特定域的知识库,但沿文件供应链引入了严重的安全弱点.现有的安全研究经常评价孤立的攻击技术,依赖刚性二进制度量衡,或承担不切实际的特权,如获得模型权重或管道码.为了克服这些限制,我们提出了DP-RAG(Dual-database Undersed RAG),这是一个可复制的框架,保持平行的清洁和有毒病媒储存,以系统地隔离黑波下的供应链中毒。",
+    "59a205313fb4e98c2f645ef5664e8227171ea20f41d2db47966a4e06dd4b3dd9": "量子存储计算器,用于传播量子-国家重建与图像生成",
+    "92a9b1b2e48e4b730884a7563f7b3551d099d6f55ba5b11c7f632169c8683a18": "扩散模型已成为生成量子态集合和合成图像的替代品。他们依靠逐渐腐蚀数据和训练神经网络的阴茎来引导反向过程.我们提出一个基于量子库计算(denoiser),其中固定库从吵闹的输入和传播时间步骤中提取特征,一个训练有素的古典山脊读数估计出干净的表示.为了评估这种方法,我们考虑采用模拟量子反射器和D-Wave量子处理器,采用模拟量子反射器。",
+    "adeac395edd727d364c645e3e66ba7d0a2bb4d82a89d4d46aeede30a6a2a4a1f": "机器人每日考试:为日常工作中的机器人使用代理制定基准",
+    "0831c56e04fa8c506d7da6926ed84868bff4ea7d1baa0daa85e864110da0b7eb": "大型语言模型(LLM)越来越多地作为直接控制物理机器人的机器人使用剂部署.然而,大多数现有包含的基准只评价孤立的任务,忽视人类的持续互动、持续的身体状况和跨日的自我改善。为了弥补这一差距,我们引入了机器人每日考试(RDE)这一基准,在这个基准中,一名代理商在六个现实的工作场所,即家庭、办公室、医院、图书馆、餐馆和超级市场,每个工作地点连续工作10个工作日。每个工作场所都设有一个模拟器,用于模拟日常日常活动和人机器人碰撞",
+    "d8af60ae60d3727ff615ba81834ad824e4620e95113572bf8bd8fa7720baf6d5": "EvoHint:通过一个可学习的Hint生成器来演化代理",
+    "9758296472decaba38b4ae9904792a27a7d38aec328e473ef3eeb78d3f32895f": "自然语言提示可以指导语言模型代理培训,但其实用性取决于代理当前政策,并随着学习的进展而变化.因此,一个中心挑战是利用任务结果的反馈,使提示适应不断发展的代理人。我们引入了EvoHint,这个框架可以联合训练一个代理和一个专门生成反射提示的生成器:指导以代理的自身尝试为条件,并使用随后的提示附加条件的尝试所产生的奖励来优化.生成器利用了有效的提示的持续内存,将检索到的提示适应观测到的提示",
+    "126397edaefeb69d0b71941bdd90a506206bc3c1a3872fbed04d6663162b2295": "C-Vis:通过自主课程对愿景-语言模式进行有针对性的自我演变",
+    "277d6c8b323915eec294e52d88552f34dd5e2bd1a9673c801497b1e941d36e1d": "自我进化已经成为一个有效的视觉语言模型(VLM)培训后计划,因为它需要最低限度的外部监督.目前的自我演变框架通常依靠Proposter-Solver自我游戏来提升任务难度,但可能无法可靠地确定解决者挣扎之处的具体专题知识差距,导致培训瓶颈.为此,我们提出C-Vis,一个通过自主课程综合来引导VLM自我演变的框架.首先,课程调度器在单独的探针集上评价当前解析器.然后分配",
+    "54d20b419ddbecf1f15867f13f7b4a9f2eaa5c64c55e2c4de3108cd4894e8aff": "重新思考视觉-语言模型重力校准:源选择,流设计,以及模块-特定敏感性",
+    "8a779a30274dc2c2f66417fb5990df126c86914f5822b828a503188f258c224b": "重量计算是在资源限制下部署视觉语言模型的有效手段。然而,现有方法通常依赖于固定的校准数据集和跨不同模块的共享多式联运前流,使校准数据优化的潜力基本上没有得到探讨。在这项工作中,我们介绍了关于这一被忽视的设计空间的首次系统研究,并探讨了两个基本问题:应使用何种校准数据,以及应如何在各种VLM模块中使用这些数据?具体地说,跨越五根VLM主干线",
+    "04c9d49410fea26e8142386ff00c16a614ba394f4d610ca44ecedfed0b05e9ed": "LLM 数据剂中的多重失忆症和瘫痪症",
+    "31e35ae8c730a056e43a9b3721bf5019f1fe0e66c476f5d3511634b6658670ef": "具有SQL访问数据仓库的LLM代理测试了许多分组假设,并报告最引人注目的情况.我们研究了两种失败模式:无辅助剂丧失了测试次数和报告的噪音(多重失忆症),而有些则促使严格地过度纠正,几乎没有任何报告(多重瘫痪)。我们比较一个统计学的迅速、分级统计和信号守护系统,这是一个分类账,它计算数据库评价的每个假设,并对照经关联调整的搜索宽度验证结果。在两次预先登记的研究中(328次,4次前沿)",
+    "6094da0cc4d55946ed01aaf40bf49e69a0a9b86995eb394f2e883e43790a3092": "使用 GPU- Level 遥测对AI 数据中心功率和冷却负载进行分钟范围预测",
+    "359b44ec54296c563e1b8da99271f6066dcaf3fc2364eee4618388f4382cdd6a": "对AI数据中心电源需求的精确的分钟级预测对于冷却系统操作和电网协调很重要.使用来自麻省理工学院超级云数据集的GPU级遥测,我们显示,总的GPU5分钟功率的平方变化有88%来自运行工作内部的波动,激发了自下而上的预测方法.我们提出一个自下而上的预测器-校正器(BUPC)框架,这个框架结合一个量子PatchTST和一个适应性的跨通道校正器来预测单个GPU的功率轨迹和总需求.用30天的遥测和6天的距离",
+    "1f73540bbaedc370b33855c15ef7ccde87e45da8b18994661cac84295eb1402c": "AI作为认识增强者及其在科学理解中的作用",
+    "b5dea506d85bd8752910a1b727b819ea51c1da92a911a26a6ed13811dd947c02": "这篇短篇散文概述了在物理科学中使用AI进行深处前学习的历史,并将AI工具与其他感官增强器进行比较.然后讨论科学发现和理解与人类科学家参与之间的区别.",
+    "7868ec2e1845a4e57e4e9f3996bb87a50db9e568bc113200577e9c30b2906311": "LeanASP:在Lean 4中对稳定模式语义进行可执行和交叉检查的正式化",
+    "cca87f8f40ce12b8946209f6255c582bc3313738d6c187524cb015e1367bd09c": "我们介绍LeanASP,这是在Lean 4中将Answer Set编程的稳定模式语义化的自成一体的形式,只使用标准文库,不包含遗憾.每一个定义都是可执行的,并且链中的每一个语义——还原,补全,公式,这里和那里,扩展——被证明以最小化的形式与Gelfond-Lifschitz,Fages的紧凑定理,Lin-Zhao的正确循环形式,Pearce的均衡性格,等同于这里和那里(Lifschitz-Pearce-Valverde),以及Lifschitz-Turner分定理.因为...",
+    "27a1820c7b7f811c482e4a7c20c884cf4f121906bb7a96ed6592fd003455f85f": "反常 API 请求 使用 LLM- 辅因子化 Naive Bayes 检测",
+    "b3d06061f04c9211807f4b9539650398fa8da4047cc57e48a798ca09b2500802": "检测恶意的API请求是困难的,因为正当的更改,如新部署的端点,可以像以前所未见的攻击一样罕见.因此,仅以稀有性为基础的探测器就会产生过多的假阳性或缺失新的威胁。我们为一般API请求日志提供了一个不受监督的检测框架,该框架将因果化的Naive Bayes与正格法分析和LLM辅助分解相结合。框架将每个URI正常化为稳定的图案签名,并代表每个请求具有60多个行为,结构和背景特征.它能转换",
+    "e327cf4b22eb0c9fb05289c23486e69624b02b0396fdd2b48ebca5c3427d7a03": "Phonon TTS现在讲15种语言",
+    "754648886408faa0f27570437552e95e5ccd6325c5c4312bac9091a544516ea3": "欧盟AI办公室有害操纵评价的公开、标准化报告",
+    "e19d8ebf05e1f5c564d56c74c0212e48dd0f79783242dace024a5033a1d57a56": "以开放模式加速颜色的β开发",
+    "7e5892f14acf69c38a067258de03ecf7d65fbcab319f4f3631dd28ec46f5b094": "Propensity-score匹配是应用因果推论中最广泛使用的工具之一,但其采样理论主要侧重于平均效果,而许多经验性问题则涉及处理如何改变结果分布的不同部分.我们通过使用偏差-分数比对来估计反事实分布功能,然后推翻这些估计,得出最近-邻邻对准处理效应和处理效应对被处理者的限制理论。用固定的比对数来描述差异 并显示如何进行"
   },
   "articles": {
     "https://blog.cloudflare.com/clef-decision-models/": {
@@ -32678,6 +32784,448 @@
       "image": "https://images.ctfassets.net/kftzwdyauwt9/7Aae6wokZ2a4HDnvg2n2sD/a3684220c0b37e946e680650fa819426/how-much-water-and-electricity-does-ai-use-social.png?w=1600&h=900&fit=fill",
       "kind": "原文封面",
       "imageSourceUrl": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+    },
+    "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing.",
+      "image": "https://blog.github.com/media/blog/update-on-the-may-2026-github-security-incident/header.png",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/"
+    },
+    "https://solo.xin/topic/6429": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "5月那会儿开始用 AI 写代码，一晃6个多月了。 中间断断续续做了好几个东西，真正上线的就两个。一个是今天想说的这个「一码成名」，另一个是个 AI 工具平台，也都扔在那儿没什么人用。 说不上失败，但也真谈不上成了。就是那种——东西做出来了，能把页面打开，功能也能跑，然后就没有然后了。 发朋友圈，亲戚朋友点个赞就没下文…",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://solo.xin/topic/6429"
+    },
+    "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.6.0": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "The agent engineering platform. Contribute to langchain-ai/langchain development by creating an account on GitHub.",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.6.0"
+    },
+    "https://ahrefs.com/blog/everything-old-in-seo-is-new-again/": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "From topical authority to personalization, discover the historical roots of modern SEO and how to apply them in the age of AI search.",
+      "image": "https://ahrefs.com/blog/wp-content/uploads/2026/12/everything-old-in-seo-is-new-by-despina-gavoyannis-ai-search.jpg",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://ahrefs.com/blog/everything-old-in-seo-is-new-again/"
+    },
+    "https://www.eeo.com.cn/2026/1211/1121059.shtml": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/6D8D4149A7DA20EAE4D508EB6231CEE4.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1211/1121059.shtml"
+    },
+    "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.4": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "The agent engineering platform. Contribute to langchain-ai/langchain development by creating an account on GitHub.",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.4"
+    },
+    "https://decohack.com/producthunt-daily-2026-12-09/": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "Buffy by Freebuff：你的100%免费，无限制的个人AI助手；Evals by Agnost AI：自我维护的评估系统，用于你的AI代理；Concourse：根据您的数据构建主动的金融人工智能代理。；MagicOS by Magic Patterns：Claude Design的替代方案；OfinTech Desk 2.0：基于您账本的会计计算工作区",
+      "image": "https://decohack.com/producthunt-daily-2026-12-09/opengraph-image?f8ffb0d666431a57",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://decohack.com/producthunt-daily-2026-12-09/"
+    },
+    "https://www.eeo.com.cn/2026/1211/1121058.shtml": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/6D8D4149A7DA20EAE4D508EB6231CEE4.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1211/1121058.shtml"
+    },
+    "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "A Blog post by NVIDIA on Hugging Face",
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/68d2fec8856b85d927e44d32/bYDLlZ7wNENkPPLdi-NfX.png",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
+    },
+    "https://w2solo.com/topics/8825": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "",
+      "image": "https://indiehackers-1251406926.cos.ap-chengdu.myqcloud.com/hackers/7cl3u.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://w2solo.com/topics/8825"
+    },
+    "https://www.eeo.com.cn/2026/1211/1121057.shtml": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/6D8D4149A7DA20EAE4D508EB6231CEE4.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1211/1121057.shtml"
+    },
+    "https://www.ithome.com/1/040/189.htm": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "Siri 联合创始人汤姆 · 格鲁伯牵头成立非营利组织，拟制定 AI 购物智能体开放协议，让 AI 自主比价、砍价、核实商品真伪，避免商业推荐偏向，目前协议仍处于讨论阶段。#AI购物#",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/040/189.htm"
+    },
+    "https://w2solo.com/topics/8824": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "",
+      "image": "https://indiehackers-1251406926.cos.ap-chengdu.myqcloud.com/hackers/7cl3u.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://w2solo.com/topics/8824"
+    },
+    "https://www.eeo.com.cn/2026/1211/1121056.shtml": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/6D8D4149A7DA20EAE4D508EB6231CEE4.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1211/1121056.shtml"
+    },
+    "https://huggingface.co/blog/allenai/google-cloud-neurips": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "A Blog post by Ai2 on Hugging Face",
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Wk_3rI123oP2lzt2RJjVt.png",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://huggingface.co/blog/allenai/google-cloud-neurips"
+    },
+    "https://w2solo.com/topics/8820": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "",
+      "image": "https://indiehackers-1251406926.cos.ap-chengdu.myqcloud.com/hackers/7cl3u.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://w2solo.com/topics/8820"
+    },
+    "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "The federal bank regulatory agencies today finalized a rule to modernize the regulatory capital framework for banks of all sizes. The rule streamlines capital",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
+    },
+    "https://openai.com/index/investing-in-san-francisco-housing": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5jEQZpUot57PqIUPJZOgCH/be3a1a57c4721b9ad05cb7de89fe6d33/investing-in-san-francisco-social.png?w=1600&h=900&fit=fill",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://openai.com/index/investing-in-san-francisco-housing"
+    },
+    "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+      "image": "https://www.ecb.europa.eu/paym/financial-stability/html/index/fsr_1000x750.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html"
+    },
+    "https://openai.com/index/honoring-human-rights-defenders": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/Xdmtv5tdXIocz3bPm5yfj/5edcd08c885e9947fdc6349dfeedd7a9/honoring-human-rights-defenders-social.png?w=1600&h=900&fit=fill",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://openai.com/index/honoring-human-rights-defenders"
+    },
+    "https://arxiv.org/abs/2612.13809": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "error": "Article HTML too large"
+    },
+    "https://arxiv.org/abs/2612.13804": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.13804"
+    },
+    "https://openai.com/policies/au-privacy-information": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/2ZvnganSbDqeRLZ86SMUZU/897adb4c64135c37304a5999b96f77aa/au-privacy-information-social.png?w=1600&h=900&fit=fill",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://openai.com/policies/au-privacy-information"
+    },
+    "https://arxiv.org/abs/2612.13783": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.13783"
+    },
+    "https://arxiv.org/abs/2612.13711": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.13711"
+    },
+    "https://www.qbitai.com/2026/12/516410.html": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "激辩Agent时代",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-4.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/516410.html"
+    },
+    "https://arxiv.org/abs/2609.35244": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2609.35244v2/K_same_comm_ability_horizontal_vertical.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2609.35244"
+    },
+    "https://huggingface.co/blog/qvac/transcribepsy2": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "A Blog post by QVAC on Hugging Face",
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/6468b319b2321e47d3267049/UlkIoHF8utiV_2uPcieKD.gif",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://huggingface.co/blog/qvac/transcribepsy2"
+    },
+    "https://arxiv.org/abs/2608.27980": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2608.27980"
+    },
+    "https://www.qbitai.com/2026/12/516403.html": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "奖金和新股票也暂停了",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/5dc70612ccf5bb797aca2769e5f4e246.webp",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/516403.html"
+    },
+    "https://arxiv.org/abs/2605.25349": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2605.25349"
+    },
+    "https://www.qbitai.com/2026/12/516393.html": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "触觉训练数据暴涨近10倍",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/44e71bdf721663954de5ae44786b2a38.webp",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/516393.html"
+    },
+    "https://arxiv.org/abs/2605.22994": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2605.22994v3/results/multiple/joint.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2605.22994"
+    },
+    "https://openai.com/index/reconstructing-molecular-structures-with-ai": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5cpdDuGFAF9RnbxGAmqKTr/daaa9e353a4e501bd6f036d2f6834bab/reconstructing-molecular-structures-with-ai-social.png?w=1600&h=900&fit=fill",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+    },
+    "https://arxiv.org/abs/2604.15661": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2604.15661"
+    },
+    "https://www.qbitai.com/2026/12/516330.html": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "12 月 5 日-6 日，由极客公园主办的「极客公园创新大会 2027」在北京 798艺术区成功举办",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/e8b276be4669e3a7b9432b00ca01952e.jpeg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/516330.html"
+    },
+    "https://arxiv.org/abs/2512.23842": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2512.23842"
+    },
+    "https://www.qbitai.com/2026/12/516326.html": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/bbbae2c2a4015b3ab86960b0e5a9fdb1.jpeg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/516326.html"
+    },
+    "https://arxiv.org/abs/2506.08945": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2506.08945v2/f1.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2506.08945"
+    },
+    "https://www.qbitai.com/2026/12/516318.html": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "「从模型训练场到真实世界：Agentic RL 的下半场」闭门沙龙在深圳南山成功举办",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/f905dbee11795e79ac9b24c41cd55fde.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/516318.html"
+    },
+    "https://arxiv.org/abs/2407.19509": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "error": "Article HTML too large"
+    },
+    "https://www.qbitai.com/2026/12/516312.html": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "一句话，说给全世界听。",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/23ef6544e9493163231cbb034443aa42.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/516312.html"
+    },
+    "https://arxiv.org/abs/2612.15391": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.15391"
+    },
+    "https://arxiv.org/abs/2612.15388": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.15388"
+    },
+    "https://arxiv.org/abs/2612.15384": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.15384v1/error_correlation.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.15384"
+    },
+    "https://arxiv.org/abs/2612.15379": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.15379v1/fault_locations_v2.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.15379"
+    },
+    "https://arxiv.org/abs/2612.15369": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.15369"
+    },
+    "https://arxiv.org/abs/2612.15368": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.15368"
+    },
+    "https://arxiv.org/abs/2612.15367": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.15367"
+    },
+    "https://arxiv.org/abs/2612.15364": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.15364v1/RAG_arch.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.15364"
+    },
+    "https://arxiv.org/abs/2612.15362": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.15362v1/architecture.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.15362"
+    },
+    "https://arxiv.org/abs/2612.15352": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.15352v1/fig1_overview_teaser.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.15352"
+    },
+    "https://arxiv.org/abs/2612.15347": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.15347v1/figures/evohint_overview_illustrated.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.15347"
+    },
+    "https://arxiv.org/abs/2612.15338": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.15338v1/method_o.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.15338"
+    },
+    "https://arxiv.org/abs/2612.15336": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.15336v1/fig2_semantic_drift_combined.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.15336"
+    },
+    "https://arxiv.org/abs/2612.15333": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.15333v1/figures/fig1_study1_preregistered.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.15333"
+    },
+    "https://arxiv.org/abs/2612.15332": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.15332v1/GPU_Telemetry_Forecasting_Pipeline.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.15332"
+    },
+    "https://arxiv.org/abs/2612.15328": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.15328"
+    },
+    "https://arxiv.org/abs/2612.15324": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.15324"
+    },
+    "https://arxiv.org/abs/2612.15320": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.15320"
+    },
+    "https://www.qbitai.com/2026/12/516244.html": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "都是大模型，套上一层Agentic架构，机器人干活的水平就不一样了.",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/d95b0ee37e188820a6fb2abb34848350.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/516244.html"
+    },
+    "https://huggingface.co/blog/phonon-15-languages": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "image": "https://huggingface.co/blog/assets/phonon-15-languages/thumbnail.png",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://huggingface.co/blog/phonon-15-languages"
+    },
+    "https://huggingface.co/blog/evaleval-eu-ai-office": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "image": "https://huggingface.co/blog/assets/evaleval-eu-ai-office/thumbnail.png",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://huggingface.co/blog/evaleval-eu-ai-office"
+    },
+    "https://huggingface.co/blog/color-speech": {
+      "checkedAt": "2026-12-10T23:28:20.185570+00:00",
+      "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "image": "https://huggingface.co/blog/assets/color-speech/thumbnail.png",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://huggingface.co/blog/color-speech"
     }
   }
 }

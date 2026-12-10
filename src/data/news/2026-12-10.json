@@ -1444,7 +1444,10 @@
       "author": "Antonio F. Galvao, Ulrich Hounyo, Li Lu",
       "contentLanguage": "en",
       "titleZh": "按专利分数比对的定量处理效果",
-      "translationStatus": "partial"
+      "translationStatus": "ready",
+      "summaryZh": "Propensity-score匹配是应用因果推论中最广泛使用的工具之一,但其采样理论主要侧重于平均效果,而许多经验性问题则涉及处理如何改变结果分布的不同部分.我们通过使用偏差-分数比对来估计反事实分布功能,然后推翻这些估计,得出最近-邻邻对准处理效应和处理效应对被处理者的限制理论。用固定的比对数来描述差异 并显示如何进行",
+      "translationProvider": "Argos 英中离线模型",
+      "translationModel": "argos-en-zh-1.9-ct2-v1"
     },
     {
       "id": "feed-bd890b50c897ed02817e",
