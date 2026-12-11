@@ -6320,7 +6320,17 @@
     "e327cf4b22eb0c9fb05289c23486e69624b02b0396fdd2b48ebca5c3427d7a03": "Phonon TTS现在讲15种语言",
     "754648886408faa0f27570437552e95e5ccd6325c5c4312bac9091a544516ea3": "欧盟AI办公室有害操纵评价的公开、标准化报告",
     "e19d8ebf05e1f5c564d56c74c0212e48dd0f79783242dace024a5033a1d57a56": "以开放模式加速颜色的β开发",
-    "7e5892f14acf69c38a067258de03ecf7d65fbcab319f4f3631dd28ec46f5b094": "Propensity-score匹配是应用因果推论中最广泛使用的工具之一,但其采样理论主要侧重于平均效果,而许多经验性问题则涉及处理如何改变结果分布的不同部分.我们通过使用偏差-分数比对来估计反事实分布功能,然后推翻这些估计,得出最近-邻邻对准处理效应和处理效应对被处理者的限制理论。用固定的比对数来描述差异 并显示如何进行"
+    "7e5892f14acf69c38a067258de03ecf7d65fbcab319f4f3631dd28ec46f5b094": "Propensity-score匹配是应用因果推论中最广泛使用的工具之一,但其采样理论主要侧重于平均效果,而许多经验性问题则涉及处理如何改变结果分布的不同部分.我们通过使用偏差-分数比对来估计反事实分布功能,然后推翻这些估计,得出最近-邻邻对准处理效应和处理效应对被处理者的限制理论。用固定的比对数来描述差异 并显示如何进行",
+    "b9ab5ec32d1d2a02532550b4c3930f4a57f69473d78f443ce6e893373e0b8739": "研究层面的Lean 4正规化需要查找和编译纸-局部定义和帮助者lemma,覆盖了数十万个文件,然而原始的储存库仍未得到保存,部分被未完成的证明所玷污,并被平整为孤立的文件.我们引入了HyperLean,一个统一的72-构建的Lean 4 and-OR验证高分法(17.24M申报和164.3M验证-professional records),其中包含被冻结的整纸分解,中转的歉意/Axiom标签,双向无漏和完整的图解释放,以及两个1000定理10-domain内核验证评价基准(val_comble_1000 a).",
+    "5c139363b0f78acc1f584eb0f45c70f7fb29bd9febfa738cbff3c4c7f6a1e323": "v0.40.22- rc2:mlx: 过期未使用的磁盘缓存并澄清磁盘限制(# 20323)",
+    "04a0aecb21f0fc16531364eb89024310616db0778d17bebb123503312f9f8c6c": "mlx: 已过期未使用的磁盘缓存并澄清磁盘限制 默认24小时后已过期未使用的磁盘检查点,可配置为OLLAMA_KV_CACHE_DISK_TTL.在起动时进行清理,在模型载荷和卸货上进行清理,每5分钟一次.服务器关闭时停止清理 。将大小设置完善为OLLAMA_KV_CACHE_DISK_SIZE,并接受字节计数或人可读单位.地址评论 地址评论",
+    "ceb0c926b74bacd713fd75a65163456a6fc2866f9189ac2bcee110ccead4152a": "Claude 探索: Anthropic App Store 的开始",
+    "35be5660bdac84ae3d782593fbb1dd5385b3e73fbb99aee55682689c7b788e41": "Anthropic 正在向释放自己的 App Store 继续在 UX Planet 上阅读“",
+    "dfeb3881a6ec592bf98a605d1a18a1be53befe6c73040eb07234b1ca2e609a49": "Claude 2.0: 5个您应该尝试的新特性",
+    "e7348627877f6b662badd350ac2478fd2bc13997fe34fa383a8cfa3949db9f98": "Anthropic不断运送克洛德像疯狂一样的新特征,在过去几周里,他们发布了5个伟大的新特征.在 UX 星球上继续读取 。“",
+    "128b1d9ddb5e68011ea45fd6c18b28ef248b1a8f13bb4a36579a4f33c48adc8a": "Swarars, Solos, Messageboards, and Artifactory:让一群人说话什么时候有帮助?",
+    "fd57b8b110fce89cf0f7e2d4129ba71e1f6ffbb3ff4ad8c4cc8047532a4e856b": "从 Amazon S3到 Hugging Face Buckets 的 petabyte 比例流版",
+    "e4c066aae577e1c88b37f868d392dadade833454f5d7da62865459b291d2aee3": "openai:在回复中保留助理文本,使用工具调用 /v1/ 回复,保留工具调用的任何转折文本。ToResponse 仅当没有工具调用时才创建了消息项,而流转换器只处理到第一个工具调用之前的文本,并且从未从同样有工具调用的块中获取.客户在电话周围失去了模型所说的内容,流出和非流出的答复也不一致.在工具调用前处理块文本, 关闭信件项, 并在工具调用后启动新信件项以获取文本 。非流化的响应将信息放在"
   },
   "articles": {
     "https://blog.cloudflare.com/clef-decision-models/": {
@@ -33226,6 +33236,90 @@
       "image": "https://huggingface.co/blog/assets/color-speech/thumbnail.png",
       "kind": "原文封面",
       "imageSourceUrl": "https://huggingface.co/blog/color-speech"
+    },
+    "https://github.com/ollama/ollama/releases/tag/v0.40.22": {
+      "checkedAt": "2026-12-11T14:55:31.414750+00:00",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. - Release v0.40.22 · ollama/ollama",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://github.com/ollama/ollama/releases/tag/v0.40.22"
+    },
+    "https://sspai.com/post/118462": {
+      "checkedAt": "2026-12-11T14:55:31.414750+00:00",
+      "description": "人会选择最省力的路径。那时，不仅是 AI 的工作原理，连 AI 的工作产出本身，也将变成「黑箱」。",
+      "image": "https://sspai.com/post/118462",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://sspai.com/post/118462"
+    },
+    "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc2": {
+      "checkedAt": "2026-12-11T14:55:31.414750+00:00",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. - Release v0.40.22-rc2: mlx: expire unused disk caches and clarify disk limits (#20323) · ollama/ollama",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc2"
+    },
+    "https://solo.xin/topic/6435": {
+      "checkedAt": "2026-12-11T14:55:31.414750+00:00",
+      "description": "做 App 推广这几年，见过太多人产品写完才发现没人用。写点实在的，都是自己跑出来的。 先说冷启动。最怕的不是没钱，是没人给你反馈，压根不知道哪一步掉了。找个量小但够垂直的渠道，按注册结算，几百块钱就能把次留跑出来。次留过不去，投再多都是打水漂。这一步省不得，很多人跳过它直接大预算，钱就这么没了。 免费渠道现在真没剩…",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://solo.xin/topic/6435"
+    },
+    "https://decohack.com/producthunt-daily-2026-12-10/": {
+      "checkedAt": "2026-12-11T14:55:31.414750+00:00",
+      "description": "Solid：让你的生意实现最大自主化。；Switch AI：你的AI助手现在可以成为你在Slack或Teams中的团队成员了。；Viktor Jobs：委派结果，而不是任务。；Lenz：为你的 ChatGPT 和 Claude 工作提供第二双眼睛。；Mistral Crashtral：Mistral的前撞仿真物理模型",
+      "image": "https://decohack.com/producthunt-daily-2026-12-10/opengraph-image?f8ffb0d666431a57",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://decohack.com/producthunt-daily-2026-12-10/"
+    },
+    "https://www.eeo.com.cn/2026/1211/1122561.shtml": {
+      "checkedAt": "2026-12-11T14:55:31.414750+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/4DBE762ACF2BD03073E7CBAEF82521E0.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1211/1122561.shtml"
+    },
+    "https://www.eeo.com.cn/2026/1211/1122549.shtml": {
+      "checkedAt": "2026-12-11T14:55:31.414750+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/4DBE762ACF2BD03073E7CBAEF82521E0.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1211/1122549.shtml"
+    },
+    "https://www.eeo.com.cn/2026/1211/1122548.shtml": {
+      "checkedAt": "2026-12-11T14:55:31.414750+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/4DBE762ACF2BD03073E7CBAEF82521E0.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1211/1122548.shtml"
+    },
+    "https://www.ithome.com/1/040/761.htm": {
+      "checkedAt": "2026-12-11T14:55:31.414750+00:00",
+      "description": "#闲鱼发布AI商品治理公告# 明确禁止境外大模型账号买卖、API 密钥交易、AI 越狱工具、深度伪造工具等六类违规商品，违规将面临删帖、封号等处罚。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/040/761.htm"
+    },
+    "https://www.ithome.com/1/040/748.htm": {
+      "checkedAt": "2026-12-11T14:55:31.414750+00:00",
+      "description": "可灵 AI 推出的 4.5 preview 模型目前正处于超前内测阶段，据内测用户反馈，该模型在动作表现、角色空间理解层面表现突出，支持最长 45 秒的视频内容直接生成。 #可灵AI#",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/040/748.htm"
+    },
+    "https://huggingface.co/blog/training-swarms-part-2": {
+      "checkedAt": "2026-12-11T14:55:31.414750+00:00",
+      "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "image": "https://huggingface.co/blog/assets/training-swarms-part-2/thumbnail.png",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://huggingface.co/blog/training-swarms-part-2"
+    },
+    "https://huggingface.co/blog/hf-s3ream": {
+      "checkedAt": "2026-12-11T14:55:31.414750+00:00",
+      "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "image": "https://huggingface.co/blog/assets/hf-s3ream/thumbnail.png",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://huggingface.co/blog/hf-s3ream"
     }
   }
 }
