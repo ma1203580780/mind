@@ -6330,7 +6330,96 @@
     "e7348627877f6b662badd350ac2478fd2bc13997fe34fa383a8cfa3949db9f98": "Anthropic不断运送克洛德像疯狂一样的新特征,在过去几周里,他们发布了5个伟大的新特征.在 UX 星球上继续读取 。“",
     "128b1d9ddb5e68011ea45fd6c18b28ef248b1a8f13bb4a36579a4f33c48adc8a": "Swarars, Solos, Messageboards, and Artifactory:让一群人说话什么时候有帮助?",
     "fd57b8b110fce89cf0f7e2d4129ba71e1f6ffbb3ff4ad8c4cc8047532a4e856b": "从 Amazon S3到 Hugging Face Buckets 的 petabyte 比例流版",
-    "e4c066aae577e1c88b37f868d392dadade833454f5d7da62865459b291d2aee3": "openai:在回复中保留助理文本,使用工具调用 /v1/ 回复,保留工具调用的任何转折文本。ToResponse 仅当没有工具调用时才创建了消息项,而流转换器只处理到第一个工具调用之前的文本,并且从未从同样有工具调用的块中获取.客户在电话周围失去了模型所说的内容,流出和非流出的答复也不一致.在工具调用前处理块文本, 关闭信件项, 并在工具调用后启动新信件项以获取文本 。非流化的响应将信息放在"
+    "e4c066aae577e1c88b37f868d392dadade833454f5d7da62865459b291d2aee3": "openai:在回复中保留助理文本,使用工具调用 /v1/ 回复,保留工具调用的任何转折文本。ToResponse 仅当没有工具调用时才创建了消息项,而流转换器只处理到第一个工具调用之前的文本,并且从未从同样有工具调用的块中获取.客户在电话周围失去了模型所说的内容,流出和非流出的答复也不一致.在工具调用前处理块文本, 关闭信件项, 并在工具调用后启动新信件项以获取文本 。非流化的响应将信息放在",
+    "02a02706beec99533347a1cc485fe44a808a650a285e60d8c347bc7295188074": "克里斯蒂娜·基思(Christina Keith)的 \" 祖传遗产 \" 超越了生动的Portraits Atop Astral地图",
+    "e05056a528a6ba41c0d76de7bfbe1b30a66322d7e1e0c15045a67e22580c067f": "在\"祖先的继承\"中,克里斯蒂娜·基思(Christina Keith)展示了亲密的肖像画,即宇宙映射.",
+    "6e496c788e5a88c3103c066b59af94b284dbf07853b6c5240b1740df84c9eaa2": "朗链-开口语 = 1.8.9",
+    "f1d5042533e67006860a112281f53579399506564a97d2c3059304deef6acff9": "自 langchain-openai == 1.8.8 测试(openai): pintest_tool_use to Chat Informations (# 42427) 测试(openai): 替换已退休的 gpt-5-nano 集成模型(# 42426) 发布(openai): 1.8.9 (# 42424) chore(核心): 凸起 LangSmith 和 LangGraph SDK 最小值(# 42383) 功绩(openai): 默认需要 OpenAI 自己的 API 上的完成信号(# 42351)",
+    "4e9922dc688f32c18f8f2a4c082e5d4c349a9f7cfce894c7a5fd42571dbf9944": "连锁消防队 = 1.8.1",
+    "5009123b74ffe51ee97d4e28762d0ae7f60d6b9fd326f7038c4f2040df88ae13": "langchain-fireworks == 1.8.0 发布(fireworks): 1.8.1 (# 42425)chore(型号简介):刷新型号简介数据 (# 42395)chore(型号简介):刷新型号简介数据 (# 42374)chore(核心):刷新型号简介数据 LangSmith和LangGraph SDK 最小值 (# 42383) feat(消防):默认需要完成信号 (# 42352)chore(型号简介):刷新型号简介数据 (# 42282) 重构:在Python 310移除后清理(# 4180)chore(型号简介):刷新型号型号简介数据 (# 42259)chore(型号简介):刷新模型配置数据(# 42230) chore(模型配置):刷新m",
+    "81d9a7ab66eb727885e8716ac945c79d98ed00e3a8cf4b3a4e2d8fa23091ce2f": "默尼克斯语Name",
+    "4767d4f63173415be8392936499b7b2da7c1e982e1fc4449f5731402623995da": "长链人类学 = 1.9.1",
+    "439234794cbe07cd904d01918f8832d0635daac088693f2fafe64936a5b8fb27": "langchain-harmic ===1.9. 发布(人类):1.9.1 (# 42423) chore(核心):颠倒LangSmith和LangGraph SDK最小值(# 42383) 壮举(人类):默认需要在Anthropic自己的API(# 42365)上发出完成信号.",
+    "53b9197644044b1ae5a1634d3a58bb704a4c4c986954f4cd92d0db0359601ebf": "联邦储备委员会向夏威夷银行前雇员BancFirst和Frost银行前雇员发布强制执行行动",
+    "db915d2db142fc2f040abefa3bb87dddf4dd16e87376b92780b1146c12a31b05": "13个人AI代理比较:哪一个对你最好?.",
+    "03147e17f322b171fe06e2be51fbd620e0add3fe1d61c62ba0b19457738a3d67": "比较13个个人AI代理,按他们独立行动的程度,你的数据生活的地方,以及他们采取的每一个步骤的透明度.",
+    "89477f4bded71c255687c0142e991b5b39db8432b0a8539447b31800945f61b0": "补丁发布 v5.27.1",
+    "fe68828c487ad96c79b901f7f9a728d52d25e062499e701c035d2a5dee7565bc": "补丁发布 v5.27.1此补丁为Inkling 2 解决了几个问题和其他小问题.请参看下面的完整列表: 将墨水2环形电文闸门的下移_proj从四进制(#51740)中移出@qgallouedec 将墨水2相对的偏差和动态弯曲移入命名函数(#51374) 由@kashif Pass位置_ids移入 gpt-os, AFMoE, GraniteMoeHybrid, Popt,XGLM和BioGPT(#51756) 由@qgallouedec Fix Trainer 跨越具有可移动的Dataset和梯度积分(#51449)的注意力罩.由@ Kaif10 编辑 。",
+    "0bc6433067ed458a1938884b6b058c49999e8992cd6c5e12c9ee3555243a1685": "(原始内容存档于2017-09-26). Langchain-Mistralai = 1.2.1",
+    "76e09cb986122370f98ac62e839b66f382ec1530610b737e3071be83e6fec640": "自 langchain-mistralai = 1.2.0 发布(mistralai ): 1.2.1 (# 42402) 固定(mistralai ): 合并在索引 0 (# 42399) chore(核心): shump LangSmith 和 LangGraph SDK 最小值 (# 42383) chore(deps): shump filelock从 42.5到 4.3.0 in /libs/partners/mistralai (# 42308) 重构: Python 3.10 移除后清理(# 4180) chore(模式- profile): 更新模型配置数据 (# 42259) chore(模式配置):更新模型配置数据 (# 42230) chore(模式配置):更新模型(模式配置):剖面图数据 (# 42214) chore(模型- profiles):刷新模型剖面图数据 (# 42203)",
+    "d3b6e2e54ed2b9ab12c7b9533c91c41530344774017b96e5722f367a3d984738": "MI-MMSarch:多式联运代理搜索多图像视野中心基准",
+    "cef5d3ed7807ca3e88483e9af884dc7b3e8e570188788e69b66ce818e0b64317": "多式联运大语言模型(MLLMs)现在能够利用外部搜索工具进行视觉问答.然而,现有的多式联运深层研究系统仍然显示出浅浅的多式联运推理。目前的基准一般依赖于单一的图像,之后检索和推理主要在文字领域进行.同样,大多数数据生成管道仍然以文字为中心,主要使用图像作为检索提示,而不是推理的组成部分。这种设置无法捕捉到诸如跨图像证据聚合,视觉分裂等挑战,",
+    "02f624a084b5ff18d8833ec75bb0cbf54e380a695f62eaf69a04df50589ea3b5": "你的飞机是用来承受最坏的为何你的产品不是?",
+    "e216ef66faa7a1351d1553726bb487171126c5890c909389d317468ae07b4705": "从航空学到如何最好地失败的教训.继续阅读 UX 集体",
+    "f12a92af7c760e1a16971ca83b17c45b99844457aef0ee3408d37c3d6486f155": "带点音轨的代理视频运动编辑",
+    "9168bacd9a9baa20c1d4e9ebdd5407381bc3ad4989691253ef91e207db9eb1a1": "许多视频编辑会改变发生的事情,而不是事物的外观:一个传球应该到达另一个球员,或者一个球应该击倒所有十针.此类动议编辑必须改变其引发的动作和事件,同时保持视频其余部分的完整.然而,现有的基于教学的编辑和视频生成模型却与这些任务相冲突。我们为文本驱动的视频运动编辑工作提供了一个代理框架。首先,一个编码代理来测量源视频作为有视觉工具的点轨道的运动,并写出将这些源轨道转化为目标轨道的代码,以供提示.我们",
+    "5181c0a8e5c996b572d431c20ec3bce095aadda33705660a5f8d1cf0c5efa68f": "前10名 UX 学习指南和花样: 2026版",
+    "2d4e97dff64ae04d90283d0e4c277de23765c65853a39e17d8b91aa84811695a": "2026年最受欢迎的研究指南和词汇",
+    "22c673a192a28d14dac870112942afdc7135bb3e9f70fe0a08a95d05302b9d95": "迷你-Frontier-Lab:来自Scratch的Agents Automate AI研究和列车语言模型可以吗?.",
+    "3e723f9eb30206f10550688cac1cd8a90ba699686e4c84af6dbf4ac731d5d89c": "AI系统越来越有能力建立其继任者,将递归自我改进(RSI)从一个想法转变为一个可衡量的能力.然而,大多数关于RSI的现有基准只涵盖有限的设置,侧重于小型模型和有限的GPU访问.我们引入了Mini-Frontier-Lab(MFL),这是仿照前沿模型发展循环的基准.我们的基准包括29个长视距,大型建筑的开放式研究任务,现实的LLM训练堆和一个8GPU节点.基准的现实主义和困难的关键是\\emph{chain -",
+    "c7a780b42793a827896997d4448d1f3243da3a3231edaecc9e23109ce358f96a": "UX的AI:从6个核心专业开始",
+    "5e272db10af88ff0d401f6b68747a946bde0cc747e37f38b49c1ca9bd92ec671": "经常使用人工智能并不能保证熟练使用。建设这6个能力 将帮助你从AI获得真正的价值在你的UX工作。",
+    "1ea9d109f951a5c5f6163b0519f2b74f7d2134ff8920e2f1e83f323e73444c6d": "认知Zeitgeist:绘制工具如何影响人类的互动框架",
+    "d5453bcd1c3b05fc9a4944ccd73bcfef0c82d64f8097dc1d0fea987fcd15e6f2": "人类是脆弱的物种,我们进化为生存在社会中,共同工作,紧密依靠我们如何模拟其他人类的性能和行为,最终使我们的信息成为生存货币.从认知上看,对我们输入,输出,过程,保存,记住,甚至当我们忘记时的所有信息都有征税.我们建造了各种工具来帮助自己完成各种认知任务,从正在学习的学生到患有老年神经退化疾病,如阿尔茨海默症或其他形式的痴呆症的老年人.围绕我们处理信息的认知努力的分布",
+    "b3f1b4daef81e74f8274567e2ba2148442e33d86d6539d3a50a89638e30da4c2": "明日的秘密:超越平面设计走向互动体验",
+    "6277d807b941a5b5f1c6f8292c48cfb59ddd2c60d533eacc8d92d91fbdc5b632": "UI设计不断演变,每个新趋势都会改变界面的外观,感觉和行为.从skeuomorphism和平面设计到neumorphism,Glassmorphism,以及苹果的液态玻璃,探索不同风格最有效之处以及如何结合其长处,让界面更具接触性和可访问性.",
+    "df55447d4462fadf3bc7be87943400de91ab38defd72202099e8a9abe8d3af1a": "物理方法:将程序知识纳入实际经验",
+    "8fc8016505548ef642e9b13eb9a8b03a84f3f8402aeb883b06c9b5aa6c97a319": "编码代理快速改进,因为每个软件任务都可以通过运行其测试来检查.但是,物理程序没有这种检查。超过20万的在线指南告诉一个人要\"冲洗测试管\",但并不是说水只进入运行的溅射下,或者倾斜时填充的管子会溢出,细节是机器人只有通过尝试才能学习.我们介绍PhysHow,它把书面程序作为模拟环境的依据,使这些细节成为物理经验。从一个指南,一个编码代理写 现场,子目标 安全限制,和物理交互规则,和r",
+    "f4f05fdb845c8c1383caf55b2c30a7470612c3ebd7804a31778bbfc25a6b241e": "自动化仓库多机器人协调的多目标布局优化",
+    "bb02f2edc99f6a93b810b431aec8f5fe2cd96b7e31bf6fe51d9402c2e1fb44b5": "我们研究自动化仓库的多目标布局优化问题,其中协调了数百到数千个机器人,将包裹从一个地点运送到另一个地方.以前的工作试图优化仓库的系统吞吐量,优化其布局(例如储存架的实际位置),同时假设固定的储存容量(即储存架的数量).然而,在实践中,储存能力也严重影响了仓库的运作成本,因为储存能力较小,需要仓库占用。",
+    "e99a804addf4c72a5f53519d5fc36c5c433517c207a6d48fddd71cef2bdd5d95": "政策上的自我消化作为自动化:在理性模型中思考崩溃的时间和原因",
+    "7f71282afae5f330f601cc444f661042df02ed5f8558ef9aed3ee09fc7d93927": "政策自我消化(OPSD)是一种培训后技术,一个模型通过从一种被赋予特权的文本中提炼出来来教导自己,如对任务的地面真相回答。据报道,它以可核查的奖励与强化学习相匹配或超过业绩,例如GPRO,同时产生了更短得多的推理.然而,在一些任务上,OPSD如此激烈地削减推理以至于精度急剧下降,这种现象被称为思维崩溃.使用可用信息框架,或$\\mathcal{V}$-,我们发现,与答案相关的时间越长,",
+    "459d1718fd42ff2f5b6152afc1f5f365558353f923267d2f395b4efdf311b7d8": "学习而不回头:球形原型Routing和Chebyshev 适应域内增量学习",
+    "489e6b8e735b95a801927be47c844a6f9f3316cbc19babccdfc5fbb804322422": "域-增量学习(DIL)要求适应顺序域,而不会灾难性地忘记或通过推论获得域身份.我们提出SPA,一个无排练框架,将球形原型域路由与参数效率持续适应相结合.首先,我们的k-近邻域域域代码簿(kNN-DSC)通过汇总顶-美元余弦的相似度来识别域位,与由冷冻的DINov3特性构建的球形原型相比.其次,我们引入了域名特定的低级调整 更高排序的Chebyshev系数在预告",
+    "fddd8dddb2a587d426548049972ea751ff6a1a7b726f7ab2ab74b9cc8b5b21db": "(原始内容存档于2018-10-21). Smoke on the AI Waters: 惠心,无意后果.通过代表性转变对AI调整的看法",
+    "2ca7c3aa732f6c4ee4967faa7adaad86facd2aad6a4d4eac390b91f42bf3beb3": "AI的协调统一既涉及使系统遵循预期目标,也涉及决定哪些意图和价值观应指导这些目标。技术控制和独立安全评价本身并不能确定这些选择的合法性或作出选择的机构的责任。这一视角通过利用社会学、工业历史、城市规划、肿瘤学和技术哲学的7个代表性转变来审查一致性。烟草先例将宣布的仁慈与独立支助的保证区分开来;城市规划将歌剧区分开来。",
+    "a225200e9b2d39fc897338366473f1fdc2cba39a10e2cc803b8334f02e0761e3": "发电机在像素中思考吗?在图像和视频生成器中查找原因",
+    "e5591540e562d6131a03d3077c282c2268f71f7133cf11ab4dba68cb47fcc7ba": "图像和视频生成器越来越多地被测试为视觉理性:由于一个问题作为图像,它们必须生成答案.当它们成功时,还不清楚推理是用像素还是用文字出现的,在失败时,是缺乏答案还是没有绘制的能力.我们把这些病例与PixelProbe分开,这是从现有的基准中解析出来的诊断套件:1800个问题,从10个基准中解析出来,从文字唯数学到视觉数学,再到迷宫,ARC和Queens,用对联的视角来解析并绘制答案,画出我们给出的答案,用模型自己的话来解析答案.维文",
+    "bb32ae5c807b69f9515d8e0511d12075d0b473eb0d0d2481b87f1cbc00d38b2d": "视频和世界模型应该理解时间的箭头,但可以秘密地欺骗 与压缩术代替",
+    "17648cd239fb0d6b646bc5105ec0578323a5aef82287e1b4da8ece04150e6ae3": "讲述一个视频是向前还是向后播放,\"时空之箭(英语:The Arrow of Time (AoT))\"是视频和世界模型中时间理解的自然测试.我们重新审视对AoT的评价,并揭示非对称视频编码文物在视频及其嵌入中持续存在,提供了解决AoT的捷径.为了调查对这些提示的依赖,我们采用了两种互补的方法:COCOCAOS衡量对视频编码信息的敏感性,AoT Codec-Free评价在视频编码提示没有可用时的性能.采用两种共同的评价模式,即检测和违反预期效果",
+    "e2f4f9eb4fa42ab76fab4edb0c99b1a00a88fee1d4abed53f97b86990dccac2b": "DocTwin: General Document Forgery 检测工具的 Paired, 系数化数据集",
+    "b2f9257068e9988113f4da1031de39ada86cc1033453f8e73c61009c66f1d76c": "Generative AI已经将文件伪造从一个手艺变成一个商品:一个量,一个日期或一个名字可以在页面本身的字体中重写,而其他的像素则保持不变.我们争论说,在基因时代测量法医学需要双胞胎:一个伪造的网页,它与真正的网页不同,只有编辑者才能进行。我们提出DocTwin,这是一套基于这一原则的对等和因数化的数据集和评价框架,有32k/3.7k/7.6k列车/val/测试样本。DocTwin在6个公共单位的收据、发票、多语种表格和技术文件以及3个攻击瞄准镜之间,从1个Spl",
+    "6dc2f1277a5a2dfaf63b63f820908a0c743bd0f875c5df18a806f0d3e59e8b05": "多回合代理轨迹修复干扰部分重播",
+    "85cdef41c99261610b8ad8db9f27d9c35aebca9e06a629b3b0310eee9fd649bc": "AI代理在现实世界应用中的存在日益增加,与之形成对比的是它们在任务执行中的可靠性非常有限,导致代理故障,其内在依赖上下文,在逐个处理的基础上难以解决.多回合互动的失败往往发生在任务启动时难以预见的远处。为了理解和减轻这些故障,我们考虑在多回合相互作用中测量剂的可靠性,作为寿命测试,并通过剂-剂相互作用构建局部插入修正.受对话中修复机制的启发",
+    "53782ea85732761adac13c1b595a0201ba1c043dc8b8d448cb1c74ac2bfb769f": "学习声学场面分解",
+    "fc1cf2d348389c6a5416b5eb8c7688e94795cac8d73b9d6d3b65715477538857": "我们研究将单一音频录音分解成产生它的潜在因素的问题:每个源的干音频和通过它到达听众的室冲反应。现有方法孤立地解决这一问题的片段,侧重于RIR估计,音频源分离,或脱落,通常在单源假设下.相反,我们把它说成是一个单一的反向问题,并提出了ASCEND,这是一个以传播为基础的框架,可以共同恢复所有组成部分。我们的关键想法是 正确的分解当通过已知的ac重新下手",
+    "bcdb0109ce3355e964c9398083b1cbee549f1f594912330ce3029ce99bf14cb8": "Axiom@mReDDIT2026:多语种遗憾检测和领域识别的成本敏感学习方法",
+    "3705e7b4e512fa7fe3c89729b89e2d8500cd16cea81ed6ca6aced6f33c86592d": "本文介绍了Axiom小组在HASOC 2026共享任务中为任务3-mReDDIT提交的系统。我们利用语言特定的基础编码器将问题模拟为两个脱钩的序列分类任务:英语的XLM-RoBERTa和图卢的MuRIL。为了解决数据集固有的严重阶级不平衡,即“不后悔”“行动”和“不行动”的数目大大超过“行动”的数目,我们通过动态加权的交叉输入损失函数,采用了对成本敏感的学习方法。此外,我们将职称与正文合并,以尽量扩大背景",
+    "70293606c1afc82d7d7ba0a17474f56b51bf7c8c9a875942e3d0b1614d768cbf": "FM-Pochi-32B:使用完全开放的IMO-Medalist LLM来研究紧急数学理性超越开放重量",
+    "6a30ea3e3a084ac1454199a958e29e94c01ecd098dc9b45a8dc666105e181d7e": "FM-Pochi-32B是一个完全开放的32B参数模型,基于Olmo-31-32B-Think。据我们所知,这是第一个完全开放的语言模型(不仅放弃加权,而且放弃培训数据、代码和中间检查站),以便在专家人力评估下获得相当于海事组织奖章的奖章。我们的模型首先作为研究文物存在:它使社区第一次能够详细评估数学能力如何在语言模型中出现。竞争结果主要是为了表明它清除了一个有意义的数学性能障碍:",
+    "49e7be40b6e77f0ed70932208380865aa34bd72df675b4dc30fb8b358e52d666": "$\\mathcal{ E\\mkern-2mu L} $和 $\\mathcal{ E\\mkern-2mu LI} $ 的有限特性",
+    "4453fba4a5201ec1675b41af21ea3ef2d7441af4e2ef81071978d54b7609bb4f": "我们从正面和负面例子的角度来研究在描述逻辑 $\\mathcal{E\\mkern-2mu L} $和 $\\mathcal{E\\mkern-2mu LI} 中制定的本体特征。我们以有限度的解释和有限度的尖端解释为例,后者表现出更大的表达力。我们显示,每个非肿瘤性 $\\mathcal{ E\\mkern-2mu LI} $ 概念的包含或等同性可以有一组有限的指点示例,而 $\\mathcal{ E\\mkern-2mu L} 包含 $ 的包含和 循环性 $\\mathcal{ E\\mkern-2mu L} $ 等同性甚至可以被字符化",
+    "67e6f266c31a6e928a052448c9f8c47fd5732f24a0a1cbb48001d961b672cbf3": "类型计划,轻量级法官:重新思考在工具呼叫代理中的代表权和核实",
+    "db704bbe07461721edaa82997dc86f88fe520acd5dcef76ec4bb89f9073a6a03": "工具调用代理让语言模型通过外部API行事,现在被许多助手和自动化管道使用.现有工作改进了工具规划,增加了一个检查每一次临时呼叫的大型审查员模式,或用图表和搜索方法对问题进行结构化。这些办法有两个问题。它们成本很高,因为它们在每一个呼叫上都运行一个重的模型,即使是一个小模型可以处理的简单任务.它们也不是决定性的:一个LLM审查者会产生幻觉,所以它可能批准一个错误的计划或打破一个正确的计划,结果不能",
+    "74423637e471d7817b9132c2073c8c30713573aa9f386ed62771714b68380298": "重空错位",
+    "f6f68d69c91675922e0a5ab101b8a343e78a77f4f58c0319f8ff4d1287bcddf7": "重量空间编辑通过直接修改其重量来改变神经网络的知识,行为和对齐.模型介质的重量空间操纵,又称重量空间编程或重量内注入,作为先进前沿模型的一种能力出现.虽然它为无梯度调整提供了好处,但也为一种模式在另一种模式中诱发未经授权的行为创造了机会。我们称这个重量空间错位, 类比于蛋白质错位在棱柱病中, 考虑直接干扰和假设 propagatio",
+    "e9960bd4260ee34c1ee7ca014920db9dd42a77578effeb1780fff76188ac7ffb": "AgentOpt v0.2 技术报告:LLM代理系统成本-效益-多目标客户端-Side优化",
+    "c98e5286a4a7b7ac4cbb87e8fcc1b3a9b44bd7e4ae8312ee28704ab55c5888cf": "在LLM工作流程中为每个角色选择一个模型,需要比较任务质量和部署费用方面的完整任务。随着角色和候选模式数量的增加,评价每一项任务都变得昂贵。AgentOpt是用于评价和选择LLM代理配置的框架不可知软件包.它跟踪模型的使用、成本和耐久性,同时评价候选人的模型分配。在v0.1,v0.2中的单一目标搜索的基础上,添加了Pareto建议的任务质量和部署成本.这些建议的核心算法,成本成本",
+    "c69125a12cfe2c267fa0179c467c99a9279ca331c95240f062ff100ae60335bc": "MatterGen2:具有最多100个原子的无机材料的反向设计",
+    "624a0929742b4ce340020f9a757ce23f21068736b03cc1ca8444e9e6c53e556b": "基因模型通过直接提出符合目标属性的候选人,保证加速材料的发现.然而,大多数现有的模型都挣扎着产生具有20多个原子的稳定,对称的结构,限制了潜在的搜索空间.我们提出了 MatterGen2,一种通过迭代微调来适应反向设计任务的高度对称结构的传播模型.和MatterGen相比,我们的模型在3.8倍的架构上得到训练,并且具有更具有表现力的架构,参数是10倍,然而生成",
+    "76ffc98b8009561dc04e3dad232e27b7043c29162f1f22d691c4e06ac2ac305f": "将最佳时间规划编码为强化学习(扩展版)",
+    "ad75c53826b33fea8818b3514ff6bda060acc7c08e0b17db725b4532a9fd6125": "最近的工作解决了利用强化学习进行自动时间规划的学习领域特定热力学的问题。核心思想是在一组培训实例上定义的 MDP 上学习一个值函数,然后将值函数转换为对从同一问题分布中抽取的实例进行规划的heuristic.在本文中,我们制定了关于培训实例的MDP小说,以在学习时密切捕捉基于排队搜索方法的行为.MDP状态是搜索边疆, 是一个任意大小的状态 可能在不同",
+    "ce143bba3ea05584d31f0a22207bba93386dfbdf068d650ffaba6b93031402d1": "代数极速场:结构化神经参数化,用于流量匹配",
+    "33020dc94233dfa461a993f0bf21ef8225c5e37f44bb1e9e48867d8b28e23986": "Real HDR: AIGC-合成现实降解和用于色彩历史文件修复的激进-智能DiT",
+    "d9ee93ab76b8fe685ba36619c5dfd11eef8e0b31b062dd517de7411072fea25c": "色彩历史文档修复旨在恢复可辨认的内容,同时保留旧手稿的原始外观.进展面临两个障碍。在数据方面,成对的清洁和退化的图像不存在,基于规则的合成不能复制真实文件的多样的颜色退化.在模式方面,现有方法未能利用复杂汉字的激进层次结构,因此其修复往往缺乏忠诚.为此,我们提出了RealHDR,这个框架使用AIGC模型来合成现实的退化,用于色彩历史",
+    "769b8e783051cd85ec1a63fe7870ed7a80bc7d7561dab436dd64de1434467e21": "膜智能 QQ和DIWER:通过决定性治理,证据理性,以及可审计的大语言模型来控制建筑层次的幻觉",
+    "2a11211590599946b7a013a4acb7aa8ee7926d36a9ae8b0ab53410ae4b556f09": "大语言模型仍然容易受到上下文瓶颈,幻觉,黑盒推理,以及不可复制的安全保障的影响,限制了它们在规范环境和高吸附环境下的可靠性.我们提出一个叫做 膜智能的新建筑本文介绍\"心QC\"(Heart QC),即嵌入膜智能中的多阶段质量控制机制,这一架构旨在规范被接纳,推迟,拒绝,弃权或隔离后进入主动内存的候选知识.心QC评价候选知识,如事实,r",
+    "36a25f9f986518f557d2d6953713d1a3d9131f84fa50b419d37f7105c49bd139": "寻找和阅读正确的证据:Choquet Fusion和问题证据",
+    "8b0ff1257ecf49ab41845e4a3ed8c0a023fbefc66228571d53a529267011ce34": "我们描述一下我们如何解决IEEE CIS针对特定域问题回答的挑战,每个团队在1小时内在一个GPU上使用相同的320亿参数语言模型.一旦检索将决定的段落放在上下文中,剩下的错误就是判断错误:混淆了长相相似的论文,从重点而不是回答的句子来回答,在算术上滑动.我们用三种可检查的机制来处理这些问题:一个Choquet组件,将模型本身的相关性判断与混合语法和语法的分数和先前的文件结合起来;一个问题式大门。",
+    "f3056f5de19f5b53b41e3dd091b04bcd4a11b68963c915613972bb0dcf7d102e": "从覆盖到检查:系统Verilog Testbench刺激和检查的训练后食谱",
+    "e72488f061edebc84837240d07d58b5c624e8dafeba582f025dce2f8aa5b9058": "设计核查是硬件开发的核心,在硬件开发中,创建足够的测试和关闭设计覆盖仍然是关键的挑战.现有的基于LLM的设计核查培训后方法主要将测试台生成作为优化覆盖范围的刺激生成任务,使功能检查基本上没有得到探讨。虽然刺激生成可以使用金色的设计和覆盖来监督,但功能检查还需要不同的错误设计变体群来区分正确和不正确的行为.这造成一个缩放挑战,因为每个测试",
+    "4a9be4bb74db7369be2b8053611bfb424838b7bd7d121a21f2171a1c2f28d4fd": "利用深层学习加强可伸缩性、可通用性和可转移的跨域互变网络分析和侵入探测系统",
+    "76e1aea2252dd7e84d4692262a54b3af88d8769bf88183219c8b2373e8881cb9": "网络域特异性侵入探测系统(IDS)已经多样化,可以针对每个域的特定域或特定攻击,形成大量的域.不同的特征、协议和数据尺度是朝这个方向发展的主要因素。在这项研究中,我们提出了一个跨域可扩展、可概括和可转移的框架,我们称之为SGT-CD-IDS-FI_V2,用于探测对三个网络域(一般、MQTT协议和工业IoT)的攻击,目的是集中这些IDS系统,并利用深层探测各网络类型中的不规则特征。",
+    "6b591a39fb94b007f941883f1a9a3f378846b780326805ad0e0c7fa69550075a": "ASSAY: 测试代理失败之处的策略编辑",
+    "c22755dd88c2ba8219458566711b43c44b2cc6347b2075c6cc69bdf88664f0bf": "自动调用进化通过围绕一个冷冻模型编辑提示,工具,内存,和控制逻辑来改进LLM代理.每回合都使用失败的轨迹来指导编辑和测试这些编辑是否有帮助,但轨迹结果既不能很好地发挥作用.一个结果没有说运行哪里出错,因为它只在剧集的结尾到达;一个传球也没有说编辑帮助了,因为重播可能会用原来的套路成功,或者沿着编辑从未启动的路径成功.我们介绍ASSAY, 它将每个候选人编辑当作一个假设,",
+    "c4e0f45bf0957cf7140ab859d1a3cdb8c6cd02722fa1e049c31498d4fa625602": "多变量预测中的预测影响、后期本地化和通道耦合的审计框架",
+    "48d8d57f566f4e41769301b409620e25c9d6be525f8db88f10805b8be544094a": "审计多变量预测器需要区分特定目标的预测影响、潜在本地化和潜在结合。我们提出了一个将这些问题分开的事后框架。预测雅各布和预测沙普利在每个预报地平线上排列辅助通道,同时保持目标被观测.通道层嵌入-过渡分数形成一个标量条件的累积深度通道分数,用于潜在本地化.矢量值的哈桑尼第二次差异量化了潜在的耦合.每个诊断都有一个匹配的测试:预测删除和捐赠者替换,离开...",
+    "fc1f81e48f75a03003403aab453cd8b6c47e1e7ddcb230532742a2c17901575d": "6.3阿斯特拉语",
+    "8d360c3f006cd6e29fa648ebfd71035d2b12c3d8da40d5cd9dcc12df636e6dc8": "我们介绍GPT6.3 Astra,",
+    "5251139bf44d19480895c86cc39d4242396753281ad2c3f0fcc269568f67e69b": "Mozilla如何使用GPT-6 Cyber 找到146个 Firefox 错误",
+    "6fe50c8ac3c995e58af4cd4140e34c3776f20d35024ddbfa74d71f4bf3d7dee9": "Mozilla报告说,在GPT-6 Cyber的大约三周测试中发现了146个Firefoxbug.其浏览器工程师在到达用户之前对结果进行评估并审查修正.",
+    "32c06a5ecc84b7a9691bdd2c174c39f86299a32429d07dbd544702143b7027c7": "从早期技术变化中汲取的教训,以及他们对AI下一步走向何方的建议。历经4次反复出现的技术波:01-新浪,02-超越,03-Shakeout,04-基础设施.图片来自作者.每隔几年,新技术的到来就会带来它会改变一切的希望.我看过这个故事好几次,我对新兴科技的喜爱之一是,很少有既定的公约 和令人难以置信的f感",
+    "ea351630c2dd633d1fb98b189a8382036f740580693ba71a9a144397f0f0faf5": "Ollama 的 MLX 运行时间正在交谈中,现在将闲置的谈话页到磁盘上, 并在您回来时恢复它们 。在模型卸下后返回长篇聊天,又使用了另一款模型,或者奥拉玛重启,从最后一个保存的检查点接起,而不是再处理提示.Page是自动的,并且有边框:未使用的对话在24小时后到期,可以使用多达10%的文件系统,而Ollama则至少保留5%的磁盘自由.更改大小、过期或位置,或关闭呼号,见FAQ。深度搜索 V4.1 闪光 深度搜索 V4.1 闪光是无"
   },
   "articles": {
     "https://blog.cloudflare.com/clef-decision-models/": {
@@ -33320,6 +33409,375 @@
       "image": "https://huggingface.co/blog/assets/hf-s3ream/thumbnail.png",
       "kind": "原文封面",
       "imageSourceUrl": "https://huggingface.co/blog/hf-s3ream"
+    },
+    "https://sspai.com/post/120297": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "从模型能力、订阅价格到用量额度，今年国内和海外大模型都在卷什么？",
+      "image": "https://rssfile.sspai.com/2026/12/09/15541679ff9f1657cebdd8f30d0b49ad.jpg?imageMogr2/auto-orient/ignore-error/1",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://sspai.com/post/120297"
+    },
+    "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.9": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "The agent engineering platform. Contribute to langchain-ai/langchain development by creating an account on GitHub.",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.9"
+    },
+    "https://w2solo.com/topics/8832": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "",
+      "image": "https://indiehackers-1251406926.cos.ap-chengdu.myqcloud.com/hackers/7cl3u.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://w2solo.com/topics/8832"
+    },
+    "https://www.eeo.com.cn/2026/1212/1123025.shtml": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/4DBE762ACF2BD03073E7CBAEF82521E0.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1212/1123025.shtml"
+    },
+    "https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.1": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "The agent engineering platform. Contribute to langchain-ai/langchain development by creating an account on GitHub.",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.1"
+    },
+    "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.1": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "The agent engineering platform. Contribute to langchain-ai/langchain development by creating an account on GitHub.",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.1"
+    },
+    "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "The Federal Reserve Board on Friday announced the execution of the following enforcement actions listed below: Consent prohibition order against Kurtis S. Wil",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm"
+    },
+    "https://github.com/huggingface/transformers/releases/tag/v5.27.1": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. - Release Patch release v5.27.1 · huggingface/transformers",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://github.com/huggingface/transformers/releases/tag/v5.27.1"
+    },
+    "https://github.com/langchain-ai/langchain/releases/tag/langchain-mistralai%3D%3D1.2.1": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "The agent engineering platform. Contribute to langchain-ai/langchain development by creating an account on GitHub.",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://github.com/langchain-ai/langchain/releases/tag/langchain-mistralai%3D%3D1.2.1"
+    },
+    "https://arxiv.org/abs/2612.17347": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.17347v1/introduction.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.17347"
+    },
+    "https://arxiv.org/abs/2612.17336": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.17336v1/motivation.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.17336"
+    },
+    "https://www.nngroup.com/articles/top-guides-2026/": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "The study guides and glossaries that were most popular in 2026",
+      "image": "https://media.nngroup.com/media/articles/opengraph_images/Glossaries_2026_sfPaCy6.png",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://www.nngroup.com/articles/top-guides-2026/"
+    },
+    "https://arxiv.org/abs/2612.17333": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.17333"
+    },
+    "https://www.nngroup.com/articles/ai-ux-getting-started/": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "Use generative-AI tools to support and enhance your UX skills — not to replace them. Start with small UX tasks and watch out for hallucinations and bad advice.",
+      "image": "https://media.nngroup.com/media/articles/opengraph_images/Ai-for-UX_Social.png",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://www.nngroup.com/articles/ai-ux-getting-started/"
+    },
+    "https://arxiv.org/abs/2612.17326": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.17326v1/assets/word-img1.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.17326"
+    },
+    "https://arxiv.org/abs/2612.17324": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.17324v1/pipeline.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.17324"
+    },
+    "https://arxiv.org/abs/2612.17322": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.17322v1/front-fig-pareto-steps.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.17322"
+    },
+    "https://arxiv.org/abs/2612.17319": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.17319v1/qwen3_fig3_v3.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.17319"
+    },
+    "https://arxiv.org/abs/2612.17312": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.17312v1/ScePA_BD.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.17312"
+    },
+    "https://arxiv.org/abs/2612.17306": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.17306"
+    },
+    "https://arxiv.org/abs/2612.17285": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.17285v1/fig_teaser.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.17285"
+    },
+    "https://arxiv.org/abs/2612.17284": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.17284v1/codec_teaser.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.17284"
+    },
+    "https://arxiv.org/abs/2612.17277": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.17277v1/teaser.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.17277"
+    },
+    "https://arxiv.org/abs/2612.17271": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.17271v1/F3_Intervenor.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.17271"
+    },
+    "https://arxiv.org/abs/2612.17263": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.17263v1/teaser.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.17263"
+    },
+    "https://arxiv.org/abs/2612.17253": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.17253"
+    },
+    "https://arxiv.org/abs/2612.17241": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "https://arxiv.org/abs/2612.17234": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.17234"
+    },
+    "https://arxiv.org/abs/2612.17231": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.17231"
+    },
+    "https://arxiv.org/abs/2612.17230": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.17230"
+    },
+    "https://arxiv.org/abs/2612.17228": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.17228v1/single-run-ui.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.17228"
+    },
+    "https://arxiv.org/abs/2612.17224": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.17224v1/methods_overview1.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.17224"
+    },
+    "https://arxiv.org/abs/2612.17213": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.17213"
+    },
+    "https://arxiv.org/abs/2612.17207": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "error": "Article HTML too large"
+    },
+    "https://arxiv.org/abs/2612.17201": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.17201v1/dataset_pipeline.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.17201"
+    },
+    "https://arxiv.org/abs/2612.17197": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.17197v1/Figure-1_HeartQC-Architecture.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.17197"
+    },
+    "https://arxiv.org/abs/2612.17191": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.17191"
+    },
+    "https://arxiv.org/abs/2612.17179": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.17179v1/figure.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.17179"
+    },
+    "https://arxiv.org/abs/2612.17175": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.17175v1/Figures_V2/Proposed_Architecture_V2.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.17175"
+    },
+    "https://arxiv.org/abs/2612.17171": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.17171v1/fig_rank_cases.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.17171"
+    },
+    "https://arxiv.org/abs/2612.17169": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "https://www.ithome.com/1/040/835.htm": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "《财富》杂志今天（12 月 12 日）发布博文，报道称在 GPT-6.3 Astra 旗舰 AI 模型发布后的记者会上，OpenAI 首席执行官萨姆 · 奥尔特曼（Sam Altman）明确公司未来发展路线：不再做“专才”模型，主打“一个模型包打天下”。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/040/835.htm"
+    },
+    "https://openai.com/index/introducing-gpt-6-3-astra": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra"
+    },
+    "https://www.qbitai.com/2026/12/516661.html": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "两款语音模型，一并放送",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-21.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/516661.html"
+    },
+    "https://www.qbitai.com/2026/12/516571.html": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "SenseNova Realita",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/c43c90d67fbc39556380b97c116b8a3e.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/516571.html"
+    },
+    "https://www.qbitai.com/2026/12/516558.html": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "“部分前沿研究能力超出预期”",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-20.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/516558.html"
+    },
+    "https://www.qbitai.com/2026/12/516554.html": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/74142bcaeb60688eb55351287b22db59.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/516554.html"
+    },
+    "https://www.qbitai.com/2026/12/516549.html": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "攻坚整机推理、端云协同与内生安全三道关",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/d69c309a01fb9fff000b743f273ba346.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/516549.html"
+    },
+    "https://www.qbitai.com/2026/12/516523.html": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "前脚还在冲击世纪猜想，后脚就传出「原地解散」，亏贼！",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/24e73f21f5c24f6cccadcca9e6f952a9.jpeg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/516523.html"
+    },
+    "https://www.qbitai.com/2026/12/516515.html": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "接入1.5万插件",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-5.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/516515.html"
+    },
+    "https://www.qbitai.com/2026/12/516501.html": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "超聚变正携手区域伙伴、政府机构与企业，持续将本地化生产带到更贴近市场的区域",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/7d0a313d584409795fe69721528ff075.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/516501.html"
+    },
+    "https://www.qbitai.com/2026/12/516470.html": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "全系标配3颗激光雷达+英伟达Thor",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/09235adf321e38e49ae439600a093db2.jpeg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/516470.html"
+    },
+    "https://www.qbitai.com/2026/12/516452.html": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "通用智能正在从屏幕走向物理世界",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/95eb043b839570950ad3fa730d1a6189.webp",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/516452.html"
+    },
+    "https://openai.com/business/customer-stories/mozilla-firefox-security": {
+      "checkedAt": "2026-12-12T08:11:01.273337+00:00",
+      "description": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5OH75rfTFeORS6gHNTNelA/4082d4baf7c39f79525de0e9857f0970/Mozilla_SEO.png?w=1600&h=900&fit=fill",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://openai.com/business/customer-stories/mozilla-firefox-security"
     }
   }
 }
