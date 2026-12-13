@@ -6419,7 +6419,69 @@
     "5251139bf44d19480895c86cc39d4242396753281ad2c3f0fcc269568f67e69b": "Mozilla如何使用GPT-6 Cyber 找到146个 Firefox 错误",
     "6fe50c8ac3c995e58af4cd4140e34c3776f20d35024ddbfa74d71f4bf3d7dee9": "Mozilla报告说,在GPT-6 Cyber的大约三周测试中发现了146个Firefoxbug.其浏览器工程师在到达用户之前对结果进行评估并审查修正.",
     "32c06a5ecc84b7a9691bdd2c174c39f86299a32429d07dbd544702143b7027c7": "从早期技术变化中汲取的教训,以及他们对AI下一步走向何方的建议。历经4次反复出现的技术波:01-新浪,02-超越,03-Shakeout,04-基础设施.图片来自作者.每隔几年,新技术的到来就会带来它会改变一切的希望.我看过这个故事好几次,我对新兴科技的喜爱之一是,很少有既定的公约 和令人难以置信的f感",
-    "ea351630c2dd633d1fb98b189a8382036f740580693ba71a9a144397f0f0faf5": "Ollama 的 MLX 运行时间正在交谈中,现在将闲置的谈话页到磁盘上, 并在您回来时恢复它们 。在模型卸下后返回长篇聊天,又使用了另一款模型,或者奥拉玛重启,从最后一个保存的检查点接起,而不是再处理提示.Page是自动的,并且有边框:未使用的对话在24小时后到期,可以使用多达10%的文件系统,而Ollama则至少保留5%的磁盘自由.更改大小、过期或位置,或关闭呼号,见FAQ。深度搜索 V4.1 闪光 深度搜索 V4.1 闪光是无"
+    "ea351630c2dd633d1fb98b189a8382036f740580693ba71a9a144397f0f0faf5": "Ollama 的 MLX 运行时间正在交谈中,现在将闲置的谈话页到磁盘上, 并在您回来时恢复它们 。在模型卸下后返回长篇聊天,又使用了另一款模型,或者奥拉玛重启,从最后一个保存的检查点接起,而不是再处理提示.Page是自动的,并且有边框:未使用的对话在24小时后到期,可以使用多达10%的文件系统,而Ollama则至少保留5%的磁盘自由.更改大小、过期或位置,或关闭呼号,见FAQ。深度搜索 V4.1 闪光 深度搜索 V4.1 闪光是无",
+    "7b521dfdae42f65bd4da5b16763cd19abf634678e33bf1e1ec8173303165973a": "社区智慧:晋升导演后感觉水下,",
+    "08bf7193407a65e2037b06ab5d446724a09970adf541d3b5a3d1fe126152822a": "社区智慧 309",
+    "2869dbce04174b6b0fee92b3c989aadd44632b4d3f3d0c0189d8c8057f890255": "IsoCal-TTA:测试-时间适应的无标签在线校准(学生摘要)",
+    "e8e4cfe49d6860c328cf41d87bb06ec93060e9581b9d349ec5e09aa2ca3c97f7": "测试时间适应(TTA)可以在分配转移中恢复精度,但最小化的肽可以改变置信度-正确性关系,使得固定的后热校准在置信度漂移下无效.我们提出IsoCal-TTA,这是一种严格因果无标签的校准方法,它使用一种从样式和内容扰动特征变体下的预测一致性中得出的实例级正确性代词,在每批次使用之前未加标签的样品后监督异位图的校准。在CIFAR-10-C(ResNet-18,15个腐败,5个断裂,3个种子)上,IsoCal-TTA减少了TENT的分数.",
+    "bc0dc7259b1f533bac4746bf4702a9de395ae129e8882b314b483bf8366c9907": "在预测期间, LLMs 是否注意到不可相信的表值 ?",
+    "898244dde0f8bf24ffd9b4f12a873da04eb76591626456bd27901fbab1bdc08c": "大型语言模型越来越多地用于保健等高考领域的决策支持,表中的投入可能含有错误的投入,显示为分配外值(OOD),可能导致错误诊断或其他有影响的决定。在这项工作中,我们研究:(1) LLMs如何标出OD投入,(2)这种投入如何影响预测。我们引入了一个可控扰动框架,用以衡量OD输入物的效果,并定义三种行为的衡量标准:明确标出OD值,忽略OD值(没有观察到的影响),以及",
+    "e238553c45ba46cab9c67ddd7c9289a6b005ee95ac53ac9d08ec09603c8fd2d1": "向普鲁纳学习:为自动时间规划而提高的每日生活津贴",
+    "872214e4a64f1baf28c7ba2e226a455a178dfe7aaf877cc14dfbc4fccb486dd5": "自动化规划是AI的一个基础领域,其目标是解决域独立的问题.这种笼统性是有代价的:可伸缩性是一个长期存在的问题.最近的一种趋势是利用机器学习来自动专门规划特定领域,一般是通过学习Heuristic或排名函数等搜索指导来解决的.在本文中,我们提出一个框架,从一套计划和“bad”痕迹的数据集中学习“Finite Automata(DFA)的定时规则”。我们介绍两个对象描述,让我们学习",
+    "d51b97233a61352a8fc1658db7fddae258a89c8da0dc09472d194c4228fe9bc1": "验证 LLM 恢复屏幕的决定基础",
+    "30ed32d747f144547763e031bab09ad4a3428f488874738998a36ee6083c3e39": "大型语言模型越来越多地用于筛选求职者,引起对其效率和公平性的关切。现有对LLM聘用的审计审查决定:各人口组别的结果是否不同,或是否总体上偏好更合格的候选人。这种审计不能显示一种模式如何权衡每一种资格,也不能说明它是否以同样的方式权衡不同的申请人,两者都涉及证明筛选程序是否与工作有关的法律要求。我们提出一个框架,以验证LLM的决定依据:",
+    "93a9884193693864fd233c613299005edfce53ab34ef2d3be42d4a39f82db64c": "具有世界模式展望的实时VLA",
+    "c6016669fb53dfaaf83e465a672a38184545df39d711b816cef08b164ccc6b12": "视觉语言行动(VLA)政策的高推论性仍然是实时机器人控制的一个主要障碍.同步动作块与机器人执行重叠VLA推论,但每个新块仍被计划从呆滞的视觉观察中产生,导致观察-执行错位.我们提出WM4VLA,这是一个实时的VLA推论框架,通过预测执行时间观察来减轻这种错位.WM4VLA遵循的是执行对齐的时间表,该时间表协调进行中的机器人执行与顺序世界模型预测和VLA推论.作为机器人",
+    "d901f70c9cabf81e05425e6ac73d4a30ab8f99f8b3fb5b23100800e5f686a7ac": "VLM残余流中自然出现的跨潮流特征",
+    "29c73acb675bd3e5ae4f6d50df9ac84d6da0c0c18ee33bfdcd7ca14281a6ffc0": "愿景语言模型在共享的剩余流中处理图像和文本符号,从而提出了多式联运概念是否也在两种模式的同一内部方向编码的问题。我们通过演示标准 Top-K 重建中仅有的稀疏自动编码器恢复了图像补丁和标题符号中同一对象类别的跨模式特性,来显示实际情况。为了确定和评估这些特征,我们采用了一种基于注释的方法,用人名说明的b来分别衡量视觉和文字类别的选择性。",
+    "19d2055cd65a5d4a5ee052412fdca995e27a3863b6b0e0babe03c126cbf4f130": "在LiDAR监管下推动驾驶世界模式",
+    "b8cf68d7ce3b5083f15ad821131a82ecee02054d8827f32e58bb53a1248bd8b5": "驱动世界模式在创造以自负车辆行动为条件的未来现实框架方面取得了重大进展。然而,有效的方法依靠图像产生的几何监督,忽略了许多自主驾驶环境中可用的准确的360美元Circ$ LiDAR测量。我们向大家介绍JOLI, 向大家介绍第一个开放的驱动世界模型,我们的双流架构使用基于射线的跨模式关注来利用LiDAR的测量来改进视频生成,而不需要LiDAR Observati",
+    "4682a078483f239f3764f35cdc748b5b7fe9982dde4b9f2352e35d71d8bafb2b": "RoMem:多代理系统协作追踪的角色自有内存",
+    "cdb7e47b7c43a7f52aee8b80022c1a2ee929d2d798e1693e5f53d7b593ea8aae": "基于LLM的多代理系统(MAS)通过角色的专业化和协作来解决复杂的任务,但持续的改进需要重新利用过去的合作经验.现有的MAS内存设计通常是共享的,角色意识的,或者分散的,然而许多仍然围绕着任务或插曲级的历史来组织内存.这造成了与MAS合作经验产生方式的结构性不匹配:它产生于代理拥有的结构化记录,这些记录通过通信,交割,反馈,和依赖关系相连.我们提议RoMem,一个角色自有的记忆框架,将记忆器官协调起来",
+    "31cd7c6c1b3bd56f7958891e2a8a563d4f40e8398da4d0c47bdc7b68a324e962": "当代理反应形状是什么:部署的AI队友的安全",
+    "afdcff304602bfb948787ee32e49efb624fb74d8f05f2a9ab682db1c4bc11f0d": "安全评价通常询问人工智能系统是否对有害的用户输入作出安全反应。对于在许多转弯上与用户互动的代理,一个响应也可以塑造接下来的交互.我们在一个基于语言模型,语音辅助的AI队友中研究这个问题,部署在商业多人游戏中.审计现场服务的韩语和英语互动,我们发现部署的安全规格的主要漏洞不是缺失的有害内容类别,而是代理参与互动的方式:它有时重复不安全的言论,接受的问题.",
+    "df96542876d187c3284bfebf86acc9f6dc2c3e5ee3b1c3ad5f5cf5a40e45b991": "\"一个医学期 \" 何时能代表另一个?",
+    "9e56c4e50ccd81db469e1918fe65aee22639f6ce82901e08485bc11316f1ac2f": "一个医学术语是否能够代表另一个术语,取决于读取一个段落的支持.我们正式确定特定读数的替换,区分本体学崩溃(缩合参考词)和资格消除(丢弃源条件),并显示一个精确的链接如何在术语图中扩展可达性.我们审计七个语言模式检查站,检查世界卫生组织传统中医药术语与医学主题标题之间的联系。在41个概念家庭的117个被搁置的对中,有18个标签由两位作者商定,99个保留",
+    "339fc450079388a99182490044735b67a54626df0470159c6afd47cbe22fb778": "CAFE:通过Stagnation-aware 早期停止对SAE特性的成本效益代理解释",
+    "b8548b26702743eec6b76095f80b11bd571a7508788f527941cea6cf89665b63": "Sparse自动编码器(SAEs)通过将密集的表示器分解为稀疏的特性,提高了大语言模型(LLMs)的可解释性,但解释这些特性仍然是一个重大挑战.最近的代理解释者通过迭代假说完善和基于激活的测试来解决这个问题.然而,即使额外的试验只产生微小的改进,导致大量的象征性消费,改进工作仍可继续进行。为了解决这种效率低下的问题,我们提议采用 \" 低效代理特性解释 \" ,它引入了一种停滞意识的交割方式。",
+    "a7fd16e13150b9f00b20028613fddf31531a29b1999cf088bf753419910356fe": "安全强化学习的预测双峰",
+    "5010526b6c16a344904713f9e67ddc20bcb6af97ef6f3d59e6b26813bcc791e2": "最初的二元方法被广泛用于安全强化学习(RL),但其反应性乘数更新只有在发生约束性违法行为后才会作出反应,产生振荡动力,安全回报权衡不佳.在本文中,我们通过\"变异不平等(VI)\"的镜头重新审视初等二元安全RL,并将这种行为追溯到一种结构变质,初等二元操作者雅各宾的对称部分有一个消失的乘积块,所以双向没有直接得到曲率.为了解决这个问题,我们建议采用 \" 预估双重指数 \" (PDA),低调",
+    "11b7b8ac198fed3827084ae33e632382a3ceb120f2cf753a83146d485662614a": "AI风险管理:保险视角",
+    "f626cc9e1a91cec23b429357ed6168a298793b1a8099cbfa9efc8e191b374f24": "由于人工智能系统越来越多地部署在高吸附环境中,了解如何管理和转移使用人工智能系统的风险已成为一项关键挑战。在本文中,我们提出了一个保险理论框架,通过保险人和被保险代理人之间的Stackelberg游戏来解决AI风险.两者都通过对流风险措施评估依赖AI的损失所承受的风险.我们为平等的存在规定了一般条件。然后,我们将我们的框架应用于一个明确的模式。对于这样的模型,我们明确的角色",
+    "71c2c6b28712665ff4d0d4cdc1a9bed4560edadf3493223a1defe7007dd19f64": "关于人工智能特工的巢穴控制和范围数据流动的精细政策",
+    "73eb99ee6eca7bf17142b4240a17370e7b2769899bcb32ebedeaf85433a34f48": "执行复杂的代理任务可以被看作是一棵树的巢状呼叫代理和工具.此类处决的安全政策可能会对电话在树上的相对位置和它们之间交流的数据造成限制。代理人在违反这些限制的情况下可以成功完成任务。限制嵌套控制流动和在处决代理人时范围化数据流动的安全政策仍然没有得到充分研究。我们研究代理人遵守这些政策的情况,以及是否在运行时执行这些政策的妥协任务效用。为此,我们应用Languag编程技术",
+    "6f4dcdf9d4add847447288c3c868ec205e05fa36f7d77f21503c9fa869852de4": "准确的电池健康估计和不确定的认识",
+    "46c7c7e233c7d57f537ae8519284d7cdde149f736c9f3160eae680eec82ce4a7": "锂离子电池是运输电气化的核心,使可靠的健康状态监测成为电动车辆电池管理系统的经济和安全需要。然而,由于对不同数据的验证有限,难以捕捉当地模式和长期退化的依赖性,以及缺乏可靠的不确定性估计,SOH估计仍然具有挑战性。我们提出BEM-SOH,一个双向证据Mamba网络,它结合了多尺度的集合,一个双向Mamba编码器,集中注意力,以及一个证明",
+    "f1aad6478a0b2d6f89b86f685b9998a25197c84c6c0624f3a3eae9b9a8b5034a": "Driverse:代际、模拟和评价世界示范",
+    "250df99e6b0ea921c1ac7b01f5a3f5301dd9b572e888b14c35687fe4c8f35774": "可控视频生成合成高真实度驾驶视角,为互动驾驶模拟提供了有希望的基础.然而,交通事件和参与者行为仍然以外部提供的布局和轨迹编码,而不是随着世界的发展而自主生成.我们引入了DriveVerse,一种推动性驱动世界模式,它自主构建安全关键情景,并支持与驱动政策的闭路互动。DriveVerse将基于 VLM 的子代理、交通执行层和可控m 集成",
+    "edd31e57ca9ef8d9f5b8d692f5e586189a4a5286537871010e224eaa63bce521": "共识 - 横向推动数学发现",
+    "c7ea314e43fa54f4f501971dd47691fee464434351ca62da22ef2552091d08e3": "Frontier LLMS可以执行深层次的数学推理,但通常却被困在熟悉的“理想盆地 ” 。我们提出了“共识”- Gated 横向提示(CG-Lateral ) ( CG-Lateral ) , 一种可复制的黑盒多代理协议,将两个互补的层分隔开来:(一) 核查-纪律化的管弦结合平行波,反实例化的审计,硬回答隔离 vs.附加条件的tabu内存,和-用于开放式猜想-一个累积的认证分类账,同时进行平行的跨家庭双重审计;和(二)被搁置的de Bono Provocation Operations(PO).在可公开查阅的情况下部署",
+    "8935d0f435ea80ccdc89413e8f27a0093cebd5f9e2d976410b40cddf4fe991ea": "从对比嵌入到基因变体:小语言模型词汇-自由输出头",
+    "456b6c01244705ba063413d5988ead7e08947315f9573b0a598c9493c04c455c": "小语言模型(SLMS)具有大词组的词组将50%-94%的参数花在已学习的嵌入和未嵌入矩阵(V x d)上,膨胀脚印和饥饿的稀有尾词上.我们介绍IsoLM(Isotropic Language Model),用从对比编码器(google/embeddinggemma-2)中提取的冷冻语义元件取代自由语义检索表。因为原始的对比矢量会崩溃成一个狭长的异同位素锥体,天真的余弦预测滞后; 浮点32 ZCA 白化与 L2 超光圈正常化, 学习对数温度,一个轻量级的剩余适配器和一个em",
+    "140877c9686a5d1dd9f242fe5637fbcc05bffd629f1d76dd223fd47f76261611": "以契约模型和大语文模型确定OTC药品",
+    "e31dab5cc012f5eb84a679df5e1fe51456ffaf272ea0d59fb8fae15549670825": "反药名称之上可以指几种具有不同活性成分的产品.因此,确定正确的配方既需要匹配产品细节,也需要确认现有证据不充分的情况。本研究比较了XGBoost,一个混合Set变形器,共881,513个可列车参数,一个未调谐的Gemma 4 31B模型,以及一个定型FDA和RxNorm解析器.根据官方的药物清单和标签确定了一个基于来源的基准。比较使用了153个医药家庭组的230个选定的鉴定案例。联合准确度为7",
+    "6dbcb84f06ed129c6c9237f72f9e7fbdfc959a2036c5b82d6ea10f8335844453": "AES中的LLM-人类协议:利用TOEFL11对研究进行的元分析",
+    "3f462e940a78509f305e3cc21503bfb977ac2b2368e2f17b4aa65398b4362a4c": "据报道,大语言模型(LLM)得分与人类在自动散文评分(AES)中的评分之间有很大差异,这些研究在教育背景,写作任务,数据集,评分数字,促动策略,模型类型,协议度量表等方面都有差异.为了提高可比性,本元分析侧重于使用TOEFL11仪和报告四元加权卡帕的研究。2022年1月至2026年8月对已发表和未发表的研究进行了系统搜索,确定了12项符合条件的研究,贡献了91个QWK估计数,其中89个为reta",
+    "4b75bfd32a978926332563453b6ffe865b68acc3117f21fddc20ccc49ebe3d6b": "分类学-强化合成培训改进了深思熟虑的考生-应聘者检索:由多法官进行LLM评价的ESCO精选研究",
+    "3359377615a11944818e40c10ea5cbc4eeb13db54ab4294a719a3e2570e4727d": "我们比较了ESCO升级的 Cached-MNRL 微调和源编码器从我们的同伴研究关于语义候选人与工作匹配。来源于该研究的迭代-3 MNRL EmbeddingGemma检查站,经过110,483次北美申请者跟踪阳性测试.我们附加了10万个由GPT-5-mini(温度0美元)产生的合成工作-恢复正数,这些正数来自所抽样的ESCO职业和技能属性,并经过6个基于规则的质量门的过滤,产生200 099对培训。从释放的EmbeddingGemma-300M重量开始,而不是从源头检查站开始,我们用同样的C进行训练.",
+    "d6fb140e4934aa2dfa921e6b930eca8de13d00c4bee391117eaff0728bbe7f67": "DoS-VLA:将优化的安全政策纳入愿景-语言-行动模式",
+    "516446081cd2e896a1c123ce826d054211010a48ebb72b9ec40e1917d6af3916": "远景-语言-行动(VLA)模型在机器人操纵方面表现出了强大的能力,但在确保安全的同时保持任务性能仍然具有挑战性.现有的运行时间安全过滤器通常通过尽量减少偏离名义行动的情况而强制实施几何限制,但当这些行动受到阻碍时,缺乏推进这项工作的明确指导。为了克服这一局限性,我们提议建立由任务指导的安全教师建设和事件意识政策提炼组成的两阶段框架。在第一阶段,教师将依赖阶段的ge",
+    "935fbb3dbc8364bc6f4d6d682fb5e59361362a5a3011257aa0b5713d9d265e41": "RSIGames-Play Bench: 版本的实时游戏评价数据,分数重新计算和证据边界",
+    "daa98c93a1199760ba8421f8c5807c7c9cb4aa3e4fb1569ad9003166a305b0c9": "游戏玩家的基准越来越多地询问一个模型是否能够从自己的游戏中学习.回答它需要数据,每个数字都可以被追踪到一个插曲,一个版本,和一个角色.我们提出RSIGames-Play Bench, 即实时游戏代理的开放数据发布, 并使用一个完全公开的批次来检查这些数据在多大程度上支持关于自学的说法.在其关于三个超级马里奥兄弟的Learner-as-Coach协议中.阶段,九个学习者模型播放一个基线,通过修订规则来指导一个共享的执行者,并冻结这些规则,以便执行者在同一开始时重新测试。我们重做",
+    "ddd9b24574140975b212dcbdbafa5bdc7db1c9ab7d6df512a4d37b81f68956d9": "FANE-TTA:增强试验时间增强的选择性协议-意识",
+    "9c5ca12db6efcbb030901d96391970c8a5aeeb637a0089e2da5de4a6c260625f": "测试时间增强(TTA)在测试图像的多个视图上运行一个分类器,如翻转和收成,并平均预测.这个平均值假设每个视图仍然显示标签对象,但有些视图没有.一个视图可以通过模糊,噪声或压缩而损坏,破坏在视图本身中显示出来.一个视图也可以显示错误的对象:一个想念对象的裁剪可以看起来不清晰,只有其他视图可以揭示错误.我们介绍的SFE-TTA,它让图像的视角在冷冻的骨干内互相检查.骨干阶段后的小搅拌器",
+    "a1aafd0973a46b9575a53cbc489b27b7a7c230b7b2b9591cba5f025bdde86920": "RSIGames-Play:跨集游戏学习、执行合同和可复制边界的收款框架",
+    "9713be42f015e96137268e8eb17b977b6749a4aeb82c0ed02cdf2df4aa925666": "一个玩实时游戏的语言模型代理可以犯两种错误.它可以选择一个不好的动作,或者它可以相信当游戏实际做了别的事情时,一个动作发生了.跨集的学习使得第二类更糟糕,因为从错误分配的结果中提炼出来的规则将错误带入以后的每一集.我们提出RSIGames-Play,这是一个开源框架,通过双功能适配器连接游戏,在游戏的收件中为每个动作声称做依据,并且只从收件支持,配对的证据中学习各集的规则.以收据为依据e",
+    "7fc76de9fc57fda59b6dbc7c54dd07e4b04af2bcd62059f3587c1eb036f80543": "根据一致性更新语义在DL-Lite(扩展版)中与 Horn 兼容规划",
+    "9977d8907d603f69f8d1763038fd0ca534f8e99735390046e402255c404d0e3a": "将自动规划与描述逻辑(DL)本体学相结合,有利于真实世界域的建模,但提出了在动作应用中更新本体学的问题.一致的明示输入知识和行动基础(ceKABs)通过将感官动作条件与一致性更新语义(CUS)配对来解决这个问题,确保自动处理更新的隐含后果.然而,这种方法仅限于DL-Lite本体学,无法容纳轴的左侧结合.在本文中,我们介绍了优先合作",
+    "4db2bcc5a070b48c40a019108836317b1112b5b0b7eda13567be8c3a5989079d": "从Vibe-Coding到校验-Coding:人体-Architected的案例研究,AI-Assisted,人体-校验的对纳米-vLLM中 MoE-Information支持的验证",
+    "1ea1939d6fedbf52a174e34666b2f938e9c8612f475383229551521b2cb83968": "AI4Code模型已经使\"vibe-coding\"成为例行公事,然而AI生成代码的正确性仍然依赖于测试,而不是验证.随着代理商越来越能够廉价地起草证明书,出现了分工:一个域专家设计了系统,并说明了每个子组件的属性,一个AI代理商起草证明书,一个人类专家根据一个组成定理对其进行审计,一个代理商将经过核实的组件进行端到端组装.我们通过一个棕色的场外案例研究来即时分析这个工作流程 将Qune3-30B-A3B Mixture-of-Experts(MoE)推论加入纳米-vLLM,一个教学性 vLLM 叉,它得到回报",
+    "784bb7e5da52ede998de60e7c622838d79f782f6942c201b7405c783fc641370": "我见过人们不相信的噪声: 以训练为主的四面体方法 检测人工智能图像",
+    "797e00e1c59acbdfef619a256c7b35120f4e6a778dc488d81e538d718ad3bc11": "基因模型的进步使得合成图像的外观越来越难以识别。可靠地探测生成的图像需要与不断发展的发电机保持同步,这可能需要频繁的探测器更新。在这方面,无培训方法提供了一种有希望的替代办法,但往往依赖于经过预先培训的大型网络。我们主张检测可以直接依靠图像的噪声残留,而不需要神经编码器.为此,我们提议采用ESPER(精确尺度和残余物的阶段证据)这一假设测试,以检查是否",
+    "338619364013faf9f5f0954abc8dd123e810b78a60feb8fe9eacf6ec483ce0de": "通过吸收 -- -- 原子因数化对目标设定条件的继任者 -- -- 计量估计",
+    "2db7e3a196aed77845a1c96881a2d7ab63e7138af4cb2e7b156f5d2ef548fd1a": "以目标为条件的后续措施是今后对长期目标的访问的折扣。在目标吸收下,它们分解成目标上的原子元件和前吸收元件.然而,单一的基因估计法并不能充分反映这种结构,因为一个模型必须共同代表目标原子质量和吸收前分布.我们提出吸收-原子因子化(AAF),它分别估计了标定的射门-原子质量,并学习了符合常态的预吸收措施,并用一个生存修正的目标.校正可以减轻",
+    "2bcc4b697d5f4e387c27fe179ee36329bc9b6ac15af52697a33391185eab1aa9": "持久记忆:长视视频世界模式的连续3D记忆",
+    "9c5a7f4703138f296b543c5e3832449c00fd534927bc0e13273d84807b3e237c": "视频世界模型通过以场景历史和互动控制为条件的视频生成来预测未来状态. 保持空间一致性在长视线上仍然具有挑战性,特别是在重新审视之前的既定场景时.内存机制最近的进步提高了生成的一致性,但其效力随着生成的延伸而降低。我们为长视视频世界模型提供持续3D内存机制。我们的方法通过几何校正来维持持续的RGB-D内存,并为后续的视频构建3D几何"
   },
   "articles": {
     "https://blog.cloudflare.com/clef-decision-models/": {
@@ -33778,6 +33840,291 @@
       "image": "https://images.ctfassets.net/kftzwdyauwt9/5OH75rfTFeORS6gHNTNelA/4082d4baf7c39f79525de0e9857f0970/Mozilla_SEO.png?w=1600&h=900&fit=fill",
       "kind": "原文封面",
       "imageSourceUrl": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+    },
+    "https://w2solo.com/topics/8837": {
+      "checkedAt": "2026-12-13T00:30:01.656285+00:00",
+      "description": "",
+      "image": "https://indiehackers-1251406926.cos.ap-chengdu.myqcloud.com/hackers/7cl3u.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://w2solo.com/topics/8837"
+    },
+    "https://w2solo.com/topics/8836": {
+      "checkedAt": "2026-12-13T00:30:01.656285+00:00",
+      "description": "",
+      "image": "https://indiehackers-1251406926.cos.ap-chengdu.myqcloud.com/hackers/7cl3u.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://w2solo.com/topics/8836"
+    },
+    "https://www.eeo.com.cn/2026/1212/1123726.shtml": {
+      "checkedAt": "2026-12-13T00:30:01.656285+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/F77C38421FA0DDC2400C4846C740D29C.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1212/1123726.shtml"
+    },
+    "https://w2solo.com/topics/8835": {
+      "checkedAt": "2026-12-13T00:30:01.656285+00:00",
+      "description": "",
+      "image": "https://indiehackers-1251406926.cos.ap-chengdu.myqcloud.com/hackers/7cl3u.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://w2solo.com/topics/8835"
+    },
+    "https://www.v2ex.com/t/1264146": {
+      "checkedAt": "2026-12-13T00:30:01.656285+00:00",
+      "description": "独立开发者 👨‍💻 - @zhangxun - 刚接入支付不久，之前都是零碎的体验单，今天也是终于收到了第一笔百元单，立马又有 1 个季度单，而且都是新注册的用户立马就下单了🥹比发工资还开心😄![支付原图 1](https://pi",
+      "image": "https://i.v2ex.co/wq2q97Krl.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.v2ex.com/t/1264146"
+    },
+    "https://decohack.com/producthunt-daily-2026-12-12/": {
+      "checkedAt": "2026-12-13T00:30:01.656285+00:00",
+      "description": "Altertable.ai：一个能让您的公司数据发挥作用的智能平台；Claude Duet：主动式人工智能助手用于工作；Nico：AI桌面助手。分享你的屏幕，随便聊聊。；Claude Explore：寻找、重新创作并分享人们使用Claude制作的作品。；Qwen-SVG：通过代码实现视觉、语言与音频的统一生成",
+      "image": "https://decohack.com/producthunt-daily-2026-12-12/opengraph-image?f8ffb0d666431a57",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://decohack.com/producthunt-daily-2026-12-12/"
+    },
+    "https://www.ithome.com/1/041/034.htm": {
+      "checkedAt": "2026-12-13T00:30:01.656285+00:00",
+      "description": "蚂蚁集团董事长井贤栋在 ATEC2026 科技精英赛总决赛上致辞表示，将围绕 AI 科研、应用等领域探索，参与香港人工智能产业生态建设，发挥香港区位优势助力科研成果走向全球。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/041/034.htm"
+    },
+    "https://www.ithome.com/1/041/022.htm": {
+      "checkedAt": "2026-12-13T00:30:01.656285+00:00",
+      "description": "曾在微软工作 15 年、并担任过 CEO 纳德拉顾问的马特 · 维洛索近日公开指责微软，称其正借“AI 安全计划”之名打压开放权重模型。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/041/022.htm"
+    },
+    "https://www.qbitai.com/2026/12/516721.html": {
+      "checkedAt": "2026-12-13T00:30:01.656285+00:00",
+      "description": "纯代码Coding出有声视频",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/0b5a8f1bce66ac48588ed5bc5c2f51ae.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/516721.html"
+    },
+    "https://arxiv.org/abs/2612.17154": {
+      "checkedAt": "2026-12-13T00:30:01.656285+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.17154"
+    },
+    "https://arxiv.org/abs/2612.17152": {
+      "checkedAt": "2026-12-13T00:30:01.656285+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.17152v1/abc_breakdown.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.17152"
+    },
+    "https://arxiv.org/abs/2612.17144": {
+      "checkedAt": "2026-12-13T00:30:01.656285+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.17144"
+    },
+    "https://arxiv.org/abs/2612.17139": {
+      "checkedAt": "2026-12-13T00:30:01.656285+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.17139v1/figures/intro_optA5_scores.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.17139"
+    },
+    "https://arxiv.org/abs/2612.17132": {
+      "checkedAt": "2026-12-13T00:30:01.656285+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.17132v1/teaser.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.17132"
+    },
+    "https://arxiv.org/abs/2612.17128": {
+      "checkedAt": "2026-12-13T00:30:01.656285+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.17128v1/motivation_v7.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.17128"
+    },
+    "https://arxiv.org/abs/2612.17126": {
+      "checkedAt": "2026-12-13T00:30:01.656285+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.17126v1/figures/teaser.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.17126"
+    },
+    "https://arxiv.org/abs/2612.17124": {
+      "checkedAt": "2026-12-13T00:30:01.656285+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.17124v1/intro.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.17124"
+    },
+    "https://arxiv.org/abs/2612.17122": {
+      "checkedAt": "2026-12-13T00:30:01.656285+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.17122"
+    },
+    "https://arxiv.org/abs/2612.17121": {
+      "checkedAt": "2026-12-13T00:30:01.656285+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.17121v1/attached-teaser.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.17121"
+    },
+    "https://arxiv.org/abs/2612.17119": {
+      "checkedAt": "2026-12-13T00:30:01.656285+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.17119v1/image_1.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.17119"
+    },
+    "https://arxiv.org/abs/2612.17100": {
+      "checkedAt": "2026-12-13T00:30:01.656285+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.17100v1/prediction_grid_raw_cost.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.17100"
+    },
+    "https://arxiv.org/abs/2612.17089": {
+      "checkedAt": "2026-12-13T00:30:01.656285+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.17089"
+    },
+    "https://arxiv.org/abs/2612.17087": {
+      "checkedAt": "2026-12-13T00:30:01.656285+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.17087"
+    },
+    "https://arxiv.org/abs/2612.17076": {
+      "checkedAt": "2026-12-13T00:30:01.656285+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.17076v1/results.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.17076"
+    },
+    "https://arxiv.org/abs/2612.17071": {
+      "checkedAt": "2026-12-13T00:30:01.656285+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.17071v1/driveverse_r49_rendering_comparison.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.17071"
+    },
+    "https://arxiv.org/abs/2612.17067": {
+      "checkedAt": "2026-12-13T00:30:01.656285+00:00",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "https://arxiv.org/abs/2612.17062": {
+      "checkedAt": "2026-12-13T00:30:01.656285+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.17062v1/figures/fig1_vocab_tax.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.17062"
+    },
+    "https://arxiv.org/abs/2612.17051": {
+      "checkedAt": "2026-12-13T00:30:01.656285+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.17051v1/source_eligibility.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.17051"
+    },
+    "https://arxiv.org/abs/2612.17029": {
+      "checkedAt": "2026-12-13T00:30:01.656285+00:00",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "https://arxiv.org/abs/2612.17026": {
+      "checkedAt": "2026-12-13T00:30:01.656285+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.17026"
+    },
+    "https://arxiv.org/abs/2612.17024": {
+      "checkedAt": "2026-12-13T00:30:01.656285+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.17024v1/qualitative_unsafe_aegis_teacher.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.17024"
+    },
+    "https://arxiv.org/abs/2612.17023": {
+      "checkedAt": "2026-12-13T00:30:01.656285+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.17023v1/fig-stage-heatmap.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.17023"
+    },
+    "https://arxiv.org/abs/2612.17013": {
+      "checkedAt": "2026-12-13T00:30:01.656285+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.17013v1/overview_complete.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.17013"
+    },
+    "https://arxiv.org/abs/2612.17004": {
+      "checkedAt": "2026-12-13T00:30:01.656285+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.17004v1/figs/play-illustration.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.17004"
+    },
+    "https://arxiv.org/abs/2612.17000": {
+      "checkedAt": "2026-12-13T00:30:01.656285+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.17000"
+    },
+    "https://arxiv.org/abs/2612.16993": {
+      "checkedAt": "2026-12-13T00:30:01.656285+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.16993"
+    },
+    "https://arxiv.org/abs/2612.16992": {
+      "checkedAt": "2026-12-13T00:30:01.656285+00:00",
+      "error": "Article HTML too large"
+    },
+    "https://arxiv.org/abs/2612.16991": {
+      "checkedAt": "2026-12-13T00:30:01.656285+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.16991v1/figures/method_concept.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.16991"
+    },
+    "https://arxiv.org/abs/2612.16990": {
+      "checkedAt": "2026-12-13T00:30:01.656285+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.16990v1/pipeline.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.16990"
+    },
+    "https://www.qbitai.com/2026/12/516713.html": {
+      "checkedAt": "2026-12-13T00:30:01.656285+00:00",
+      "description": "机器人必须及时应对变化",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-4.webp",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/516713.html"
+    },
+    "https://www.qbitai.com/2026/12/516705.html": {
+      "checkedAt": "2026-12-13T00:30:01.656285+00:00",
+      "description": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-3.webp",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/516705.html"
+    },
+    "https://www.qbitai.com/2026/12/516677.html": {
+      "checkedAt": "2026-12-13T00:30:01.656285+00:00",
+      "description": "把自家生态整闭环了…",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/377f14cf382d55ea818121a56e218ccc.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/516677.html"
     }
   }
 }
