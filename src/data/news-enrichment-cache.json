@@ -6493,7 +6493,8 @@
     "beadf357146598d408af96d9d5110a7892e9b844b96384bd5a954a84bacc5289": "更锋利的工具",
     "2a70a5b8d02a2eaadd30fe831a9d4f8a962fe8c442a418de9a759b517bbf1f4c": "当世界不再成为一份工作时,画家不能再说他所做的就是世界对他的期待,因为他不能再看世界了,它被拍得太多,他不得不说他做了别的事情.画家说自己画的当然不是他所见,格特鲁德·斯坦因,什么是主人公,为什么有如此少的他们?我画的这个是一个孩子。这是一张我床、桌子和椅子的自上而下的视图。我第一次搬上去的时候",
     "427a41b6646e431ee6c0b5347a9793964f997ef345acb6d887a7bfcc76bc00a3": "AI不会告诉你需要听到什么。你的想法烂透了",
-    "04d3cbff50030d8b9920a81463dae1524aa1e47492dd629d8422d37af18d0541": "TRearch可以揭示出一个自动化程序容易忽略的意想不到的真相.研究可以证实你的想法,所有这一切仍然需要一个真实的人,一个合成用户所忽略的一件事。一个叫做Listen Labs的公司用标签线“用户研究没有用户 ” 来销售用户研究。他们把用户从用户研究中拉出来,似乎没有人在意他们仍然要你进行“用户研究 ” 。虽然一个AI肯定可以进行采访,但它不能进行。"
+    "04d3cbff50030d8b9920a81463dae1524aa1e47492dd629d8422d37af18d0541": "TRearch可以揭示出一个自动化程序容易忽略的意想不到的真相.研究可以证实你的想法,所有这一切仍然需要一个真实的人,一个合成用户所忽略的一件事。一个叫做Listen Labs的公司用标签线“用户研究没有用户 ” 来销售用户研究。他们把用户从用户研究中拉出来,似乎没有人在意他们仍然要你进行“用户研究 ” 。虽然一个AI肯定可以进行采访,但它不能进行。",
+    "38a0e6c80cace46c5b7e9c7029358828184201a76e400353648a45c79a4142ed": "新年贺卡"
   },
   "articles": {
     "https://blog.cloudflare.com/clef-decision-models/": {
@@ -34165,6 +34166,90 @@
       "image": null,
       "kind": null,
       "imageSourceUrl": "https://www.ithome.com/1/041/182.htm"
+    },
+    "https://www.eeo.com.cn/2026/1214/1124938.shtml": {
+      "checkedAt": "2026-12-14T04:58:59.870901+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/F1DA593E6347CB38999ED955E9744206.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1214/1124938.shtml"
+    },
+    "https://w2solo.com/topics/8845": {
+      "checkedAt": "2026-12-14T04:58:59.870901+00:00",
+      "description": "",
+      "image": "https://indiehackers-1251406926.cos.ap-chengdu.myqcloud.com/hackers/7cl3u.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://w2solo.com/topics/8845"
+    },
+    "https://www.eeo.com.cn/2026/1214/1124899.shtml": {
+      "checkedAt": "2026-12-14T04:58:59.870901+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/ED74E1665C161B795A631C2759C2536B.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1214/1124899.shtml"
+    },
+    "https://w2solo.com/topics/8844": {
+      "checkedAt": "2026-12-14T04:58:59.870901+00:00",
+      "description": "",
+      "image": "https://indiehackers-1251406926.cos.ap-chengdu.myqcloud.com/hackers/7cl3u.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://w2solo.com/topics/8844"
+    },
+    "https://www.ithome.com/1/041/338.htm": {
+      "checkedAt": "2026-12-14T04:58:59.870901+00:00",
+      "description": "Anthropic CEO 达里奥・阿莫迪在《60 分钟》专访中提出，AI 研发更像制药而非造芯片，应设置安全刹车把控发展节奏，拒绝将核心决策权交给 AI，同时看好 AI 在罕见病研发领域的潜力。#AI安全#",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/041/338.htm"
+    },
+    "https://www.qbitai.com/2026/12/516918.html": {
+      "checkedAt": "2026-12-14T04:58:59.870901+00:00",
+      "description": "如何组织智能成为关键命题",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/2db1e6a58ad5c854e7f8cedca6a451f5.jpeg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/516918.html"
+    },
+    "https://www.qbitai.com/2026/12/516805.html": {
+      "checkedAt": "2026-12-14T04:58:59.870901+00:00",
+      "description": "量子计算将以“双指数规律”增长",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/6d6eeecea7e61e6a8101c4a06d110e58.webp",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/516805.html"
+    },
+    "https://www.qbitai.com/2026/12/516849.html": {
+      "checkedAt": "2026-12-14T04:58:59.870901+00:00",
+      "description": "大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-8.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/516849.html"
+    },
+    "https://www.qbitai.com/2026/12/516837.html": {
+      "checkedAt": "2026-12-14T04:58:59.870901+00:00",
+      "description": "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-7.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/516837.html"
+    },
+    "https://www.qbitai.com/2026/12/516815.html": {
+      "checkedAt": "2026-12-14T04:58:59.870901+00:00",
+      "description": "“AI时代的奈飞正在冉冉升起”",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/cea018f68ea33942edee351524afc754.jpeg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/516815.html"
+    },
+    "https://www.qbitai.com/2026/12/516751.html": {
+      "checkedAt": "2026-12-14T04:58:59.870901+00:00",
+      "description": "数学家已验证",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/26ca5095b3457292e2c468ba8a7848f7.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/516751.html"
+    },
+    "https://www.qbitai.com/2026/12/516739.html": {
+      "checkedAt": "2026-12-14T04:58:59.870901+00:00",
+      "description": "奥特曼：OpenAI彻底回来了",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/cd775fe20974ec3cd555e42900c2b343.jpeg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/516739.html"
     }
   }
 }

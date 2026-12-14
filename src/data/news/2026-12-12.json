@@ -304,7 +304,11 @@
       "sourceLanguage": "zh",
       "summaryTruncated": false,
       "author": "",
-      "contentLanguage": "zh"
+      "contentLanguage": "zh",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/4DBE762ACF2BD03073E7CBAEF82521E0.jpg",
+      "imageAlt": "原文配图：2026传感器大会在河南郑州开幕",
+      "imageKind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1212/1123025.shtml"
     },
     {
       "id": "feed-cf15bcedee2978f9ff06",
