@@ -6494,7 +6494,118 @@
     "2a70a5b8d02a2eaadd30fe831a9d4f8a962fe8c442a418de9a759b517bbf1f4c": "当世界不再成为一份工作时,画家不能再说他所做的就是世界对他的期待,因为他不能再看世界了,它被拍得太多,他不得不说他做了别的事情.画家说自己画的当然不是他所见,格特鲁德·斯坦因,什么是主人公,为什么有如此少的他们?我画的这个是一个孩子。这是一张我床、桌子和椅子的自上而下的视图。我第一次搬上去的时候",
     "427a41b6646e431ee6c0b5347a9793964f997ef345acb6d887a7bfcc76bc00a3": "AI不会告诉你需要听到什么。你的想法烂透了",
     "04d3cbff50030d8b9920a81463dae1524aa1e47492dd629d8422d37af18d0541": "TRearch可以揭示出一个自动化程序容易忽略的意想不到的真相.研究可以证实你的想法,所有这一切仍然需要一个真实的人,一个合成用户所忽略的一件事。一个叫做Listen Labs的公司用标签线“用户研究没有用户 ” 来销售用户研究。他们把用户从用户研究中拉出来,似乎没有人在意他们仍然要你进行“用户研究 ” 。虽然一个AI肯定可以进行采访,但它不能进行。",
-    "38a0e6c80cace46c5b7e9c7029358828184201a76e400353648a45c79a4142ed": "新年贺卡"
+    "38a0e6c80cace46c5b7e9c7029358828184201a76e400353648a45c79a4142ed": "新年贺卡",
+    "11dc6c7a1c214376ec3a3594cefc9b37502fec594db605dffbef89b09e9cad67": "自 langchain \\\\ 1.0 发布(langchain): 1.7.0 (# 42480) perf(langchain):跳过擦除省略的中件输入(# 42462) feat(langchain):去掉代理的v3事件流钩(# 42405) 固定(langchain):在它流出之前或持续(# 41580) 编辑 PIIMiddleware 输出(# 421580)",
+    "065d57b56a2ef61d991ed1ebb3452800789f8da3c5c133e5549a3513cd03d1ff": "我尝试过50+生产力工具,",
+    "317e7e129cebc1b33225bf7a0482cdb365411d779e9971d3f50564691170ab69": "去年我尝试了57种生产力工具.这些是我一直回来的",
+    "e7a7c5a851d6511d32bad4f78bc81bb47bf9c7418a6f2ba28a62a3700f30d16e": "在数字繁荣和AI时代, \" Analog \" 追随摄影师回归电影",
+    "cbed35afcfd9206032801d36866cd00b9d3bb2896f7322d51a9dee0d3467aa0f": "电影,亨利·忠说,是\"试图与一种较慢,更故意的生活方式重联\".",
+    "e78a8b406dee3de52ef5c784c4e6c254f7326247c736b31211e2382a5b444f36": "欧洲央行为新欧元纸币选择设计",
+    "7a3bdeffe8f7104f1ddb7acc62f4cf4614148925fb7ad7ceeebee1392ebc83c1": "长链-核心=1.9.5",
+    "f53f1002d512d173077c9252b09683c768430d0bc06a2b357a93eb31acb3d439": "自 langchain-core == 1.9.4 发布(core)以来的变化: 1.9.5 (# 42478) 返回(core):取消 v3 流_events在聊天模式上的贬低(# 42475) feat(core):在聊天模式上的贬低 v3 流_events (# 42404) 固定(core):在一个流_events v2 (# 41820)中以错误事件运行结束 。",
+    "e8d4a5f1cd261c7c31fc4917c05983280e5efd032d720dda0bf18a8514783a49": "2027年24个最佳AI营销工具:尝试+测试",
+    "a1f667af98af18c74013390634d946bc1e910e3046b96878731272a567af78e8": "我们测试了24个AI营销工具,用于写作,社交,设计,视频,SIO和广告.以上各有其宜,其费,其不足之处也.",
+    "28f5696248b3f08bd81fbcd7e38947175eef32eb6f78cf5ff2a2f2acdc0e9228": "Andrea Carlson 挑战历史故事和风景",
+    "c3ed14579feb8239390eba6fd470a839273e0ee33a0cbd5ce399a3b8876b9c2f": "卡尔森的外观是零碎的和虚幻的,从单个纸片之间的粗糙的空间到类似拼接的景观.",
+    "26be7234d3a998e256953b0da1f262622407f2e42a8e91c1301442974dee9571": "欧洲央行通过对其未来主席和两名执行局成员的任命的意见",
+    "00dae5eb5ce03a1f22f5b9197d69d79988b4ff1057577bbb924ef07bab5f49e7": "页:1",
+    "e3838a2f7c3ce29d24c707c4459fbadc8ea08715c9fb31d448e271aec8637da4": "更改后的 Docs :在#20368mlxrunner 中增加 5 个额外的错误并改进上下文 : 阶段 Quen4 和 3.8从主机文件从 MLX 线上闪出 下一行 PLE , 由#20343 docs :在 openapi.yaml 中增加 ChatStreamEvent 中缺少的字段 , 由#16218 docs 中增加 Teams 文档 由#20395 Docs 中添加 :在# 20369mlxrun 中增加 anra8571 中的音频能力页 : Quen MoE 路由-专家金属内核 由# 20369mlxrun 中增加 。@dhiltgen in#20340 gemma4:支持Nemotron Bolt, by@pdevine in#20464 表面失败的lama-server溪流 by@milennalim in#20107mlxrunner:QSA filed",
+    "538759cd62f2f4a943902f84aa04ac887a509161395647d0c5b0dd1da18095ba": "幕后:游戏透明度和AI的重要性",
+    "746e5f808e342f56c4cbe3f42b824f64f09cb76b57446c21848fde3a183d8c10": "如果人们无法理解你的系统是如何运作的,他们就无法相信它,也无法真正选择它。继续阅读 UX 集体",
+    "1db8dadc52835cb62b97b9da9c6e3c48539846543ad096355c422b5296cf70d2": "与该年的景观摄影师一起参观地球最震撼的地面",
+    "415ef8a606e2fbe699e005218df79a17b92039e477884340ebb6edf91198d9b7": "从3700个条目中,胜利的图像将我们传遍全球。",
+    "9ac370b6537d85f2ff1366fd88f12d3d4864f756d474b205cbddcc2a02192512": "工作场所伤害风险和性别工资差距",
+    "692ffd23d46e45129d1a32e42e9a24bf244326501d7dce6bcb62227b49ca713d": "男子在工作场所遭受的伤害比妇女多得多。性别工资差距补偿是否是这一风险的一部分?利用意大利工人、企业和工伤数据,我们估计了公司和广泛职业之间工资和工伤的双向固定效应模型,并将雇主职业工资分为工资表和分配部分。风险较大的工作报酬更高,对男女来说也是如此,工作场所安全几乎完全通过分配来解释雇主与职业工资差距的5%或整个性别工资差距的2%。",
+    "e05e154c20a38ae6b895827e92a4648276850fdcdd1d7e7de0267fcb012878bc": "朗链-开口语 = 1.8.10",
+    "43c7c337647fb56e41af6a71f4e42033ae6287e04b31555007272e0068c24f16": "自langchain-openai == 1.8.9 发布(openai): 1.8.10 (# 42470) feat(openai):增加 OpenAI PromptCachingMiddleware (# 42415) chore(模型-简介):刷新模型配置数据(# 42440)",
+    "07008b533a9c6a18d937ea30d15ad1e1bd38ea5273768fb1849455a27933c5aa": "设计与AI:我在设计事务东京2026所学到的东西",
+    "56b53cb8bd4f6d9bdb0e5d13db949499b13c00fd922a835b056c717221948cb8": "我参加了东京的国际设计会议。几乎每一次谈话都回到AI.继续阅读 UX 集体",
+    "c461e0413e1b88793c59e656c258932912ad540c11dc842dd84b1545e267645c": "生产网络最低工资",
+    "e3a8a6f02afef241d728464912f1775bba45aaf76691a8aa91a7bfcfb8a9f3c5": "最低工资的提高如何影响公司及其工人,当该公司、供应商或买方提高工资时?我们利用有关工人、公司资产负债表和公司对公司交易的相关行政数据,研究土耳其2016年最低工资增长情况。直接受到改革影响的低工资公司提高工资,但就业、销售、材料采购的增长较弱,而且面临较高的退出概率。低工资供应商或买方的公司在就业、销售和材料采购方面也面临增长较弱的问题,更可能退出。这些图案 ar",
+    "daf1bee9c99e03957cfed183479bab2bb924ef22ddf243d3adb6184447b05edb": "制作AI Playbook:在工作流程中扩展AI代理能力",
+    "db8948d5d9bd2c21e8bbe0e28cd20369cc4afab2a0efd04f9b003204534973c4": "一个没有工具的特工可以解释,但不能行动.此文章涵盖如何将代理连接到您堆中的工具, API, 模型, 和服务, 以及如何像您一样保持控制,",
+    "6d55f930ba315745145d32638168aec92b8d8e94818f770db20138894f1f8b0e": "别回答我示现我身.",
+    "1bc021b59170363da4f3eb717d377ebf85f760e57f8b2dce6aa30fb87a3d23ab": "为什么下一个人工智能接口不是一个更好的答案,继续阅读 UX 集体",
+    "1d12f77645068036d99d5a79dd79198d8af05b21373f61fa0ef0d3060966c2ad": "基于ICA的识别:不对称理论和估计的共性",
+    "b13f43db8f116b25b9e2e854c684bc26ddb9a9dfd1bb0795814669b10c314c0d": "我们为独立的组件分析(ICA)确定了距离共变指数的不对称性。我们首先在一般情况下得出其限制分布,然后将分析扩大到从矢量自递性(VAR)减式创新中估算独立组件的情况。我们的结果说明了减少形式的参数的估计不确定性,并提供了对当时的影响矩阵和相关冲动反应进行统计推断的依据。Monte Carlo模拟显示我们的模拟者表现的Fav",
+    "cb4d939610b119095c6020bb3a449939f9ad3bafaf96c17fd5363249a703cc6a": "n8n代理的新频道:微软团队,WhatsApp(商业平台),以及你自己的应用程序",
+    "9b69bf27c1bdde5bd76362bb4f3e1862872420638cca404d68c2a1d54884b64f": "您的 N8n 代理(在预览中)现在可以到达更多的您的同事和客户所在的地方 。我们增加了三个频道:微软团队用于工作聊天,WhatsApp用于客户,API频道用于您自己的应用程序和工具.N8n代理公司有三个新频道",
+    "2af82b24a59609a2c5ee84cfa8d810516d3c792271efd4f3ecb2a64f2e6431a3": "克劳德项目2.0",
+    "99f48c0e995a396e5e42edf539e1aeb2772d2ea585fcbc4306ad7a1a47678e46": "新项目将改变你与克劳德合作的方式,",
+    "522e11fb78e30d7272bc14582572ff8340546f5d63b1639b1e1c4a3c75ae9251": "供应方交付风险改变了欧洲电力车辆需求的灵活性和车辆对电网技术的价值",
+    "4dd05d3a2d9408b94c9b5c724978c876f3ed6f2ef19ef9bb9b5d8e7ccb0b8c3d": "欧洲的电力系统脱碳计划依赖于供方基础设施和技术,其交付量可能不足。我们利用一个部门相连的欧洲模式来考虑这如何影响需求灵活性的作用,评估电动车辆(EVs)和车辆对电网(V2G)的智能充电在限制传输扩展、氢燃料生成和碳清除技术的中央路径和情景下的作用。到2050年,智能充电使中央道路的系统成本降低3.7%,储蓄随着参与而增加,并且从避免的燃气流转过来。",
+    "5680cbd58aebb294aba40529ef91abbc285fa67bc18f98b8d9ac5f8e5777333b": "我测试了GPT-6.3 Astra",
+    "7c7aa80ae2daddc3df408480ee066099ae6e12cd2e3b36638de0497c2468a96e": "关于OpenAI的最新AI模型,",
+    "977c3d17c7eb9340f5cd2a85b3b4191063e9e93d7612cbfa91d87dff8adf945b": "基于内存的算法碰撞",
+    "f7926cbb9027bdc2c8915325ee545a1429392be9d3f07d3a02258fa45b9af345": "重复的囚犯困境中的两位玩家使用有限精度Q-学习来估计每对动作后合作和叛逃的回报.我们对报酬、折扣系数和学习率规定了条件,根据这些条件,随着实验的消失,相互合作的固定频率受到积极的限制。本文为\\cite{Calvano2020}对算法串通中价格历史的关注提供了理由。",
+    "7b92dc2c733d544593e53000814465be38fb7d8c0703b19cb432deacefe3243c": "叉车挑菊花, 形式跟随, 打破规则",
+    "b03e87eeff6b833a224ff36e99cfca56c6f7cd41cff251c7780debd4b214abff": "每周为设计者——思想家和制造者——提供资源。“我爱一种软件,它只做一项工作。开得很快明天和今天一样在一个星期后,你不再注意它,这是任何人都能说的关于工具的最好的事情。 “叉车选择菊花—— 由Jon Sabutis设计师的按钮指南—— 这本书将设计带回了设计者。通过探索它们从Xerox Alto到Vision Pro的进化,学习建立可靠的界面.180个应用软件的500多个插图和设计系统指南.伟大的圣诞",
+    "f0a10f6bc29afeedb05e6a9c446ede7c688c64f33b3d88012853d4f114410f18": "在未计量的混乱状态下施托克特干预的直接和间接影响",
+    "2afb155b69afc55a6e8e574fbb44359f533e803f29562b0739db5b8262bf93e4": "结构性干预为评价持续治疗任务的变化提供了一个灵活的框架,但无法衡量的混淆使确定这些变化的全面、直接和间接影响变得复杂。我们制定了人口干预效果及其调解分解的近似框架,这些政策可能取决于自然治疗和基线共变。这一政策类别包括确定性修改的治疗政策、随机修改和统一剂量分配,目标是剂量-反应曲线的平均值,高于预先规格。",
+    "d455ebdae9b88c685247aeefcfc0c5c3efe63bacffac1105ff106b4243c0283d": "流行病阈值以上的竞合层地域",
+    "93d54ad4a3d73517bb199bad83e653bbef4adcd9c19d0e1dd36378ce34280d43": "两个政党将相互竞争的信息作为竞争的独立级联传播到一个稀少的板块模型上。在流行病阈值之上,所产生的种子游戏首先是针对一个巨大的组件的彩票比赛,其中种子的重量是后代基质的Perron矢量。我们把种子地域的特性 超越了这个第一顺序当其他每个eigenvalue位于单位盘内时,领地是彩票股份加上一个明确的外围术语.一般来说,单位盘片外的每个元值都增加了一个可预见顺序的对数周期修正,所以彩票",
+    "a887156af16f003457910c708e56cbe6d1bd0a093103224441d09e401ae7a648": "在不确定的情况下安排长途电车营运的司机活动",
+    "89a642f4bd1a9f479d07360ff3d4b1a33897894ae5164b6ca05bf4213eabe2b2": "强制驾驶员休息时充电可减少电池电动卡车在长途运输中所需的额外路线时间.然而,在旅行时间不确定的情况下,与这些间歇时间保持一致就变得具有挑战性。我们研究根据欧盟的驾驶时间规定和有条不紊的旅行时间,安排一辆多日多客户的电动卡车的司机活动。我们把这一问题发展成一个相继的决策模型,并模拟各种政策,从简单的驱动力激发的heuristic到对正在作出的决定进行修订的优化政策。附表 o",
+    "6d5d4ceeecc98aa64a5d41dfeeda99f26bc407122904d4daff120ad788b7db7a": "程序推论: 将请求汇编到自我验证的方案中",
+    "c2332fc7ec66e3a055dba34251c6c50f6785e6629b1b3d258a26865212b285cd": "从扫描的中国古典建筑家庭树的自动管道",
+    "f383513365aeef3f90da82eec45f70675349212a973c6413fd5bb8bcf2d18459": "中国的家族谱系是任何历史人口拥有的最长的家族连续记录之一.虽然这些书中有数万本幸存下来,许多书涉及15或20代,但在定量研究中只使用了一小部分.挑战不仅仅是抄录。基因通常在页面布局中以空间形式表达个人之间的亲属关系,近亲的传记条目可能跨越页面,有时在书卷的不同部分,要求从参考文献中识别个人。",
+    "043f8acf70169816926ea4f5a2629980a5ee4e0a239c94c112c74d7471308b64": "OpenAI 和 NORAD 给“NORADTracks Santa”带来更多的节日魔法。",
+    "5397a29b26aa857b4761762f03413265102988d509b2d08cf5bea5af21018aef": "探索OpenAI和NORAD在假日研讨会上的三项节日活动.穿上精灵的衣服 设计自己的玩具 或把自己的旋转 在一个经典的节日故事。",
+    "19fd3876202441c14b53803c27efcddf5d5028a4b41554a4428fae210c171723": "FinBERT-FOMC-Spects:针对中央银行增长-就业-通货膨胀困境的有预兆感模型",
+    "9790ccbe3ae4aca8ce03c8b52e4ba896fe22df1f6939783f0e6e4032d450c3ea": "适用于FOMC分钟的感官模型每句返回一个极性,然而同一个句子可以携带增长,就业和通货膨胀的相反信号.由于FOMC关于实际活动的语言占据主导地位,单产出模式主要与增长保持一致,对双重任务中的通货膨胀方面几乎没有任何意见.因此,测量问题是目标规格,而不仅仅是模型准确性。我们的目标是使每种情绪的政策目标得到明确和可衡量的评价。为此,我们重新制定任务,作为附带条件的分类:一个单一的精细FinBERT模型r",
+    "81a8b0571b0b833388fef1950e9fbdd12a0c28d864f0022956a3a9f9599bcc21": "见Skydive",
+    "3674fd6828d449acfd13b13e294d7322524c7171f9a20a3bf01c0238ab7cda4a": "Skydive让ChatGPT看到并实时操作您的Mac.给它打字或语音指示,并在工作时引导它.",
+    "880b4e18b290587802e3fc8589fd3e6dad423976765f46b312bfc79728fc3f9e": "通往有效性的两条路线:非标准标准错误比我们想象的更有力",
+    "2e596ae5d3a513154ce2aa2a16c376bf8261d91031e59509bbf020f5d8177b1c": "非标准标准错误是Angrist和Pischke(2009年)发明的一个术语,旨在适应回归错误中的异步性与依赖性,然而许多著作表明,当对利益退步者施加其他限制时,它们继续提供有效的推论,而无需这些假设,这在基于设计推论中是常见的。这些孤立的惊喜是来自于一般原则吗?我们对这一稳健性作了简单的统一解释。将基于模型和基于设计的推论置于一个不需要观测结果的共同框架中t",
+    "28703be74fa74750d1633c3c8ecb8573e4ba6590b8e8fd1cf14db05f393fdb78": "保险是答案吗?",
+    "89c0ddc501492b534288612b47ba571f837f5f5badd141e49313f97c6c8dc139": "Dean Ball探索了保险商如何利用独立评估来为研究实验室内部失去对前沿AI代理的控制的风险定价.",
+    "2e3f3ad3d571e80b6e5bb2ed9abc3eb14dea5be7e30cbde5fa465ce0596b7905": "在联系的可能性有限时依次参加选举竞争",
+    "d7c709eb7218221a1ac7a41796e9662ed1d600d19e5dba4b7c1f3e20f87818d1": "以职务为动机的有限政治人物的成员依次选择是否成为选举竞争的候选人。每个候选人从一组X中选择一个位置,这个X是一组所有职位中的一个(可能严格)子集.我显示,如果X是真线的一个子集,那么只有选择相同职位的候选人才可能取得平分,只有候选人的得票份额至少比任何其他候选人的得票份额大,而且X包含的得分接近,且都小于和大于市民最喜爱职位的中位数,然后在每个子游戏中获胜.",
+    "c425b311a16a3f35202f59f856b8341b47f69062e51c05b9ea861b0ba72e2585": "机器能学会弱信号吗?",
+    "0e28499fdca9c4d9fba4ea11179237fd572412d3f9a10bdfe847528ed5c292da": "在信号弱的高维回归中,适当调谐Ridge相对零预测器减少预期的预测错误,而最佳调谐拉索的不对称匹配.在随机化实验中,共变调整将这种优势转化为处理效果精度和局部功率的更高顺序收益.在模拟中,随机的森林表现优于增强的树木,使用$\\ell_2美元规范化的神经网络优于使用$\\ell_1美元的神经网络.这些比较说明合适的收缩方式如何帮助甚至复杂的模型学习弱信号.我们的经验",
+    "2cd1f9bc8ef9f005180aa2178a5e45da44b11f551f98614dea4f213dd5d5363c": "在超级情报时代保持人类的理解",
+    "7f5f5c8a64a0c7f439c834df49008d0932f433016299bfdef5670d32b16c4dd3": "OpenAI概述了它计划如何将AI研究置于人类指导之下,以及为什么它不会追求完全的递归自我改进.",
+    "1133705b1190a0561f7d2a1f973553cbd1439386ca23d45bf5c0d35879262227": "被谁的能力破坏?当一家公司在另一家公司的AI模型上建立时,标签信用是什么?",
+    "d7e2e002c0b5d91edf467f7cc9608855d9fd56280af217568d635f6b6e133598": "一个用户找到Cursor的模型建立在另一家公司的模型Kimi上,并称它\"只是\"Kimi有强化的学习;Kimi的制造者确认了基数,并称赞Cursor的训练.命名基地打开了真正的问题:Cursor何时被称为破坏性,标签的功劳是谁的?这份概念文章以一个新的类型、能力地点和两个测试来回答:公司的能力、供应商的能力还是两者兼有,收益是否在另一个模型上重复?在市场效应得到固定的情况下,一个新的供应商没有留下市场效应标签;",
+    "c457c9871a886e51a79887a6ce57eaa576943232cbc0c85fe4cc10e6c009bab2": "代理任务生态系统:代理自动化的供应-系统记录",
+    "465aa600779d023e3ebd3c88df4ceab1e97d2efb1590e94b1356ace252fcfb10": "大型语言模型越来越多地使用外部工具来对数字系统采取行动,但是对于哪些类型的工作开发者提供给他们的系统证据却很少.我们介绍Agentic Task Economy(ATE),这是一个有标记的开放数据集,由123 069个公共MCP服务器列表的694 411个破译工具组成。作为一种供方措施,ATE是早期的信号,既在AI接触和使用数据的证据之前发出,又是对证据的补充.为了建立ATE,我们把自上而下匹配O*NET任务与全元的自下而上的分类法结合起来,研究代理工具的嵌入点",
+    "ae4752abef59787d7c085f9922017224620816dbbead889b57d3c24fcb89ee15": "从快速到组合:基因化AI和零售投资",
+    "a6822cf1fbefdfb6a2c4a2ae3eeb2b572184cd52c2d8b919dc49cae59f864781": "基因人工智能已成为最迅速采用的技术之一,这种采用也延及财务咨询.个人是否根据这项建议采取行动?我研究零售投资者错开采用基因AI作为财务建议的情况及其对投资决定和组合分配的影响。AI建议将新投资从单个股票转向低成本指数基金,投资组合持有量也随之发生变化。利用将投资者的提示和AI与其交易和持有的投资组合联系起来的数据,我发现执行建议的比率很高。",
+    "ab5df3831f125d36b305f95aa0103deeb2141812968108d916579b8342e8fda7": "建构融资:中介制约、中介能力和内生市场结构",
+    "70f45e292e11e0a0b867d099a6322a5faeb0c20136975e30ef31c71c99bce1f8": "持续的中间制约可以重新塑造由谁代理贸易以及如何分配稀缺的能力。本文将建筑融资发展为有限中介资源下的结构性适应理论。重新分配定理可以识别摩擦调整方向,最迅速地降低最低执行成本.预测的能力动态使得执行成本为利亚普诺夫函数.一个结构选择定理显示,当成本驱动的市场结构变化改善或恶化执行条件并产生歇斯底里时.一个美国。财务处专业化联系更加紧密",
+    "749cda1f4c20c8614b835c35f462f7229e96ef6af149790fc9219f6c635ff16a": "通过多学科模型比较对美国气候迁移所作的有力预测",
+    "54f4c43690cae1e35bb5847e8bf4cc8f01af39604143df0f9d675e51ebeec134": "气候变化如何改变移徙模式?不同的学科以不同的建模假设来回答这个问题,并经常达到不同的结果.在此,我们提出一种系统化的相互比较方法,用于模拟气候迁移的四种主要方法:因果推论、基于物剂的推论、重力和一般平衡。我们引入了一个概念框架,将四种方法作为共同目标的衡量器,并用它来产生第一个多方法的全美温度驱动的内部迁移预测.建于100多个模型",
+    "7350bd7a77933963e958ef2a006892444bd0b72ac36136f26ea75ac97cf10423": "沃尔拉斯大道的隐形手定理",
+    "0ff87e7a46951fa5f350621cc15c0334c304056cab5fa96741819b12049cda16": "L\\eon Walras 描述t\\ ononment 是在无意识地向平衡方向走去的在繁忙和繁忙的野马中, 在那里价格是Cri\\'es au hasard(随意叫出)。弗里德里希·哈耶克发展了信息层面,他的论文被解释为:价格传递的是有关总体相对稀缺的信息,不再有,不断变化的经济不能随意评价或再现.建模瓦拉斯的探险和哈耶克在古典一般均衡理论的概括性层面的隐形性基本上仍未解决.",
+    "6913eb8d09edaaf9e63cd75005c894bb23fbca0871d6bccfe120738b20f35fd3": "消费对利率的反应与借款限制:分析方法",
+    "5f793194a6c30701fc66b30bfee547bc7dbc6bc6165dd2a67929d4ada7434cda": "我从初始资产、收入和实际利率到消费的清晰分布图中可以清楚地看出一个收入波动问题,即借款限制和CARA的效用。我表明,初步财富有一个门槛,根据最近的经验证据,消费对实际利率长期上升的反应是积极的。我进一步表明,小的过渡性正收入冲击增加了对高初始资产的这种反应,只要具有弹性,积极反应的可能性就扩大到CRRA的公用功能。",
+    "a6b8317cc4184ed49e6ff79e529b82d2917fae0424e9fa7bd8e0f17b685e3a31": "零和游戏中的无限创新臂力赛",
+    "4f763a3dafc15e9b9b31dcf7525399e727d1919012a470ca7206097d9c829163": "我们用开放式创新来讨论零和游戏,每个玩家可以据此引入新的策略.创新过程的模式化是从分配中抽取的新战略。有人说,当创新的成本消失得很小时,这种环境会导致一种持久的创新。特别是更先进的玩家引进新技术,使得落后玩家反过来进行创新更有利可图,而落后玩家的创新则让更先进的玩家不愿意进行创新.",
+    "edfeb930a47eaf7248f37ae8b4a38f27131d174b8a48ac6abc4a076b12ca7e0e": "关于可学习纳什均衡的说明",
+    "addc156e06664c465d7100c6c1f0e8d282ec42b84904b6ceb64aa636b0e107aa": "纳什平衡如果有微弱的调整动力,那么它是可以学习的,对于这种动力,它是不对称稳定的。本文显示,在通用的对称双玩家游戏中,纳什均衡只有在有指数+1的情况下才能学习.",
+    "a3579faa11502776e16b4b32b8dec7a9e0e0c2b50b7c88aaf9f3eff1435e1179": "SCHetch:为可验证的多氯联苯从图像中重建设定基准",
+    "9a9bbba910695b3795726230cf5decb165d41bd649d6127fc498c2245cab03a2": "视觉语言模型(VLMs)在视觉理解方面取得了可喜的进展,但是它仍然没有得到充分的探讨,它们能在多大程度上理解复杂的视觉文物和构建实用的工程设计.我们引入了SCHetch,这是从图像中可核查的印刷电路板(PCB)示意图重建的基准,它包含来自真实硬件设计的2171个样本.从图像中重新构建多氯联苯图案工艺品需要多种能力。该模型必须首先识别参考图像中的数百个视觉元素,包括电路符号,网标签",
+    "27ae4a8236655139971aeb0a8a683c894e052afd2045f4f99ec234979830b5c1": "非线性仪器变量估计值的量化",
+    "0d823ca140fb4db397c8881aa6edbaa9f93d6caff4d00582d099b1eec484ea41": "我们开发了一个框架,以量化工具变量(IV)所识别的因果参数中遗漏的可变偏差(OVB),包括局部平均处理效应(LATE),局部平均处理效应(LATT),部分线性IV模型(PLIVM)中的因果参数.将敏感性分析扩展至线性IV设置之外,我们得出偏差分解,建立部分识别界限,并构建OVB调整的置信间隔.我们利用双/失偏的机器学习(DML)来估计界限和行为推论,从而允许灵活的协同",
+    "5b13c8aa914d4cc7fbc547943697ee42a08cba543d196bc4b28da38682c8239b": "PLAMI: 长视操纵的高效机器人代理",
+    "de51370b4f2f8c48314b050e4a012bb39b7bbab3ff31240fec3f4b89f6f3db69": "愿景语言-行动模式(VLAs)提供高效的行动执行,但在长距离推理和故障恢复方面仍然有限.通用物剂提供互补的推理和适应能力,但直接的机器人控制需要大量的推论费。综合这些办法需要有效的接口来协调执行、反馈和恢复。我们引入了PLAMI,一个代理框架,PLAs,Monitors,和Intervenes 与冻结的VLA政策。它代表了政策任务,构建了结构化的执行报告和紧凑的视觉。",
+    "0e40fee63459a40dcd83db0fb14da8bdfba2e514e34d7d100daa380c5a0f2e74": "算术碰撞的界限;美元学习、渐进学习和民俗定理",
+    "3a80f09858938be6e184407eccce3a656de90b02857f1f437a6f11fefc82fac4": "战略决策越来越多地被委托给通过相互互动学习如何行动的算法.因此,了解这种互动所产生的结果在经济上越来越重要,而算法串通的可能性使这一问题变得特别紧迫。我们研究独立强化学习者在一次重复游戏中的长期行为,为包括美元学习和美元复制者家庭在内的广泛动态阶层,后者包括梯度上升、复制和日志障碍动态。超越人们更了解的潜力",
+    "2a172579525f3fe9c0d39d8c7dfb57638e588319e08514fbad27505b49321a21": "超越遵守:多代理系统中的规范内化",
+    "b4604a16fc93955ccaadf36af8b94795d9d4de7636e479302b9fab23df52a39d": "多种代理制度中的社会规范规定了预期行为,制裁促进遵守这些规范。然而,强制执行下的遵守并不意味着内部化。当代理人在执法停止后继续跟踪时,将一项规范内部化。我们询问,在何种制裁制度下,学习人员是否能够将规范内部化。我们比较了集中式个人制裁、集中式团体制裁、分散式同伴制裁及其混合制裁。在中央监测有限的情况下,混合执法会改善遵守情况。但是,当代理继续学习没有sa",
+    "539701bb4b19969cb2fdad6f58a694d064dc636959e99e2ab3c30a49da41d36c": "神圣生态",
+    "dd088ce878f3eb9a8087266d62d74dd104b92c36215dd7542521d9d24e521e0a": "宗教信仰能否维持生态系统?我们研究贝宁,它是Vodun的摇篮,非洲传统宗教,它亵渎森林,其坚持率急剧下降。我们通过靠近殖民时代前的Adja移民走廊以及五旬节广播的全国性扩展,来证明遵守。我们发现,ATR加入率的下降减少了森林-草原覆盖,并在下一年增加了毁林。家庭数据表明,信徒们没有在应对生计冲击时清除森林。一个模式在w",
+    "0d6dafc34aaf7e3a97881f6200fd68528982d651ac31346a921fd4e05cc80636": "EigenMark:强力和无法检测的图像水标记",
+    "cde0cb0e938d88e737ca9a3016e349c1831f9450bb0cfc6a836388173c7a65b5": "我们研究强力和计算 无法检测的图像水标记 用于扩散模型。诸如裁剪尺寸等编辑可以保留可见的图像内容,同时对回收的潜伏物进行实质性的扰动,使水印检测变得困难.我们引入了艾根马克(EigenMark), 一种水标记方案,它借鉴了密码学,信号处理,扩散理论,以及高维度的统计.我们的主要贡献是确定一个稳定的子空间,用于嵌入水印,在编辑和传播反演后显示小的恢复错误。由不同编辑影响diff的观察所激发",
+    "b90c575178ccac56b9a591f33bdef070168d9734daf766d918b893c4491ea3ed": "用短面板数据估计反事实矩阵手段",
+    "58fd60d4f74f0e4190e5ac032c85ceeb51e34357931812026e6c0d99a632b18a": "我们开发一种光谱方法,在低级系数模型下确定和估计平均反事实结果,并附有小组数据和一般结果缺失模式。应用包括活动研究以及对两类制剂之间\"匹配\"结果的研究,例如.通常采用不太灵活的 \" 双向固定效果 \" 模式。鉴于每个单位观测到的有限结果,我们表明我们的方法确定了所有反事实结果手段,包括那些没有被现有方法识别出来的手段,如果特定的图表算法震慑",
+    "e202c71ccf92da2e81c9e23690a75244c91a69ccae95c2923f7cfcab4571ff0e": "Ollive AI 保持代理与决定 API 和 Codex 的核对",
+    "c9903dc3bf8dbe4d2c3e95eb3cfa3f5c94a39a46d0c251d67e39b76af41bffca": "Ollive AI正在建立一个AI责任的保险层,使用\"决定API\"来标注潜在的违法行为,以及Codex测试修复.",
+    "13c29274659f1212b487364190ee3f6ea0b5820e874cf7d0724ed2259326d79d": "跨 MIXI 团队如何使用 Codex 构建软件",
+    "bc7890074205d976e62544eb11e7658b1ee4638668511c451fa8687f079abbd3": "MIXI使用Codex测试移动游戏,并构建跨团队的工具.一位从未编码过机器人的员工在大约一周内将机器人连接到传感器进行测试.",
+    "fb1214b56049611ebe6eb7d48ce72fc3818672e6d30c4e5caeef3f2a866820f4": "在 CodeRabbit 中,一个设计师将想法转换为带有 Codex 的软件",
+    "ef1dbd8f56c144140c47f4eca55b51a04080251418afde3ff9b1617dc98b9591": "从她的第一个拉拉请求到顾客喜爱的动画,伊莎贝拉·王使用Codex将她的设计一路带到制作.",
+    "421f83b5d97d4d8fa16e9b22fe73e5e717ccda92773425238cf2dc77a9bf9a9b": "视频世界模型通过以场景历史和互动控制为条件的视频生成预测未来状态.保持空间一致性对于长期范围来说仍然是挑战,特别是在重新审视以前确定的场景时。内存机制最近的进步提高了生成的一致性,但其效力随着生成的延伸而下降。我们为长视视频世界模型提供持续3D记忆机制。我们的方法通过几何对齐来维持一个持续的RGB-D内存,并构建3D几何来进行后续的维度"
   },
   "articles": {
     "https://blog.cloudflare.com/clef-decision-models/": {
@@ -34250,6 +34361,425 @@
       "image": "https://i.qbitai.com/wp-content/uploads/2026/12/cd775fe20974ec3cd555e42900c2b343.jpeg",
       "kind": "原文配图",
       "imageSourceUrl": "https://www.qbitai.com/2026/12/516739.html"
+    },
+    "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.0": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "The agent engineering platform. Contribute to langchain-ai/langchain development by creating an account on GitHub.",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.0"
+    },
+    "https://www.ithome.com/1/041/857.htm": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "甲骨文试图打消投资者对其巨额 AI 基础设施投资的担忧，强调公司不仅能够控制建设投入，而且 2027 至 2030 财年的投资资金也已全部落实。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/041/857.htm"
+    },
+    "https://w2solo.com/topics/8853": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "",
+      "image": "https://indiehackers-1251406926.cos.ap-chengdu.myqcloud.com/hackers/7cl3u.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://w2solo.com/topics/8853"
+    },
+    "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+      "image": "https://www.ecb.europa.eu/paym/financial-stability/html/index/fsr_1000x750.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html"
+    },
+    "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.5": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "The agent engineering platform. Contribute to langchain-ai/langchain development by creating an account on GitHub.",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.5"
+    },
+    "https://w2solo.com/topics/8852": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "",
+      "image": "https://indiehackers-1251406926.cos.ap-chengdu.myqcloud.com/hackers/7cl3u.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://w2solo.com/topics/8852"
+    },
+    "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+      "image": "https://www.ecb.europa.eu/paym/financial-stability/html/index/fsr_1000x750.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html"
+    },
+    "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. - Release v0.40.23 · ollama/ollama",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0"
+    },
+    "https://w2solo.com/topics/8851": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "",
+      "image": "https://indiehackers-1251406926.cos.ap-chengdu.myqcloud.com/hackers/7cl3u.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://w2solo.com/topics/8851"
+    },
+    "https://arxiv.org/abs/2612.18808": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.18808"
+    },
+    "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.10": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "The agent engineering platform. Contribute to langchain-ai/langchain development by creating an account on GitHub.",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.10"
+    },
+    "https://solo.xin/topic/6447": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "很多独立开发者卡在同一个地方：产品做完了，也攒到了第一批用户，然后就不知道该不该继续投钱。我的经验是，这个阶段别看下载量，也别看注册数，那些太容易做假。就看两个东西：次留，和用户在没有奖励的情况下会不会自己回来。 具体点说，我一般拿很小一笔预算，找个够垂直的渠道按注册或激活结算，几百块钱先跑一波。跑完不看花了多少、来…",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://solo.xin/topic/6447"
+    },
+    "https://arxiv.org/abs/2612.18796": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.18796v1/figures/mw_combined_changes_2010_2020.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.18796"
+    },
+    "https://www.v2ex.com/t/1264554": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "独立开发者 👨‍💻 - @vulgur - # 2026，1207～1213去理发店剪了个头，十年来的第一次。这十年来我一直用几十块的理发器剃圆寸，这回让托尼总监改成了毛寸，确实好看不少。# 本周工作## 极简时钟 iO",
+      "image": "https://i.v2ex.co/wq2q97Krl.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.v2ex.com/t/1264554"
+    },
+    "https://arxiv.org/abs/2612.18562": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "error": "Article HTML too large"
+    },
+    "https://www.ithome.com/1/041/828.htm": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "此次入侵事件的严重程度暂时还无法确定。黑客利用的是微软互联网信息服务（IIS）软件近期曝光的一个漏洞，而微软 IIS 广泛用于运行网站及其他在线服务。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/041/828.htm"
+    },
+    "https://decohack.com/producthunt-daily-2026-12-13/": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "Weaver：您主动的人工智能助手，用于处理电子邮件和消息。；GPT-6.3 Astra：OpenAI的新旗舰产品，能够看、听，并且长时间工作。；Tabifai：人工智能可以构建和修复你的网页抓取工具。；Pocket Clear：5秒钟的开支追踪器；horin：一款简约、快速的本地日历应用，适用于macOS。",
+      "image": "https://decohack.com/producthunt-daily-2026-12-13/opengraph-image?f8ffb0d666431a57",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://decohack.com/producthunt-daily-2026-12-13/"
+    },
+    "https://arxiv.org/abs/2612.18443": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.18443v1/EV_scarcity_response_summary.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.18443"
+    },
+    "https://arxiv.org/abs/2612.18408": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.18408"
+    },
+    "https://arxiv.org/abs/2612.18353": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.18353v1/simulation_residual_boxplots.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.18353"
+    },
+    "https://arxiv.org/abs/2612.18328": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.18328"
+    },
+    "https://arxiv.org/abs/2612.18310": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.18310v1/figures/solution2.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.18310"
+    },
+    "https://huggingface.co/blog/ibm-research/programmatic-inference": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "A Blog post by IBM Research on Hugging Face",
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/607a8623921db717010c7cae/e-Fg8AtOzE899JCL8V6EK.gif",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://huggingface.co/blog/ibm-research/programmatic-inference"
+    },
+    "https://arxiv.org/abs/2612.18159": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.18159v1/fig_designs.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.18159"
+    },
+    "https://openai.com/index/norad-tracks-santa-2026": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/3qAK7ydYzWLqLz2V7SA735/25c75cfd76c2c2ea4ace4556296e4e97/norad-tracks-santa-2026-social.jpg?w=1600&h=900&fit=fill",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://openai.com/index/norad-tracks-santa-2026"
+    },
+    "https://arxiv.org/abs/2612.18072": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.18072"
+    },
+    "https://openai.com/index/meet-skydive": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://openai.com/index/meet-skydive"
+    },
+    "https://arxiv.org/abs/2612.17969": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.17969"
+    },
+    "https://openai.com/index/is-insurance-the-answer": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/2Mgkb9Q7cC8HCLQEnRuBu4/65a5d38010ff739865088900e33b24dc/is-insurance-the-answer-social.png?w=1600&h=900&fit=fill",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://openai.com/index/is-insurance-the-answer"
+    },
+    "https://arxiv.org/abs/2612.17834": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.17834"
+    },
+    "https://arxiv.org/abs/2612.17677": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.17677"
+    },
+    "https://openai.com/index/preserving-human-understanding": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5hNEV9qo2B6yt59RS3AYGq/1d0ce408f0ac9c8bab9de60362c1344b/preserving-human-understanding-social.png?w=1600&h=900&fit=fill",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://openai.com/index/preserving-human-understanding"
+    },
+    "https://arxiv.org/abs/2612.17512": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "https://www.qbitai.com/2026/12/517230.html": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "调库侠的尽头是手搓算子",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/46276fcf2c88716ac4c6f925e83cdced.jpeg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/517230.html"
+    },
+    "https://arxiv.org/abs/2612.17438": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.17438"
+    },
+    "https://www.qbitai.com/2026/12/517224.html": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "12月14日，B站「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜。",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/8e1a10456bf842fea36c0ec008b3912a.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/517224.html"
+    },
+    "https://arxiv.org/abs/2612.17424": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.17424v1/paper_style_portfolio_accumulation.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.17424"
+    },
+    "https://www.qbitai.com/2026/12/517194.html": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "“智效比”是模型落地的关键",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-5.webp",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/517194.html"
+    },
+    "https://arxiv.org/abs/2612.17411": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.17411"
+    },
+    "https://www.qbitai.com/2026/12/517193.html": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "2026 年 12 月 14 日，百曜科技宣布完成连续两轮融资",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/541e91281695b5fb0729b4786d05b6a5.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/517193.html"
+    },
+    "https://arxiv.org/abs/2612.15701": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.15701v2/figs/fig1_compact.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.15701"
+    },
+    "https://www.qbitai.com/2026/12/517161.html": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "12 月 11 日，全球领先的消费级 AR 品牌雷鸟创新举办「雷鸟 iO 系列技术发布会」，正式发布第四代彩色光学系统。",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/c5f8138ae1e88550c0165c58ad9a437b.jpeg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/517161.html"
+    },
+    "https://arxiv.org/abs/2612.12276": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "https://www.qbitai.com/2026/12/517135.html": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "Infra要从GPU Maxxing转向Token Maxxing",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/603c2f1fd477b617351c352dcdd9d00c.webp",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/517135.html"
+    },
+    "https://arxiv.org/abs/2609.09888": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2609.09888"
+    },
+    "https://www.qbitai.com/2026/12/517110.html": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "告别Session牢笼",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-23.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/517110.html"
+    },
+    "https://arxiv.org/abs/2607.25677": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "https://www.qbitai.com/2026/12/517059.html": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "新车国内直接挂“尊界”标",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/d0a19d97bea8f391e375c5a2ba4dd816.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/517059.html"
+    },
+    "https://arxiv.org/abs/2606.22701": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2606.22701"
+    },
+    "https://arxiv.org/abs/2612.19037": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.19037v1/overview.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.19037"
+    },
+    "https://arxiv.org/abs/2604.03544": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2604.03544v2/men_LATE_med_ITT.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2604.03544"
+    },
+    "https://arxiv.org/abs/2612.19034": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.19034v1/main_figure_garnishpancake.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.19034"
+    },
+    "https://arxiv.org/abs/2411.12725": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2411.12725"
+    },
+    "https://arxiv.org/abs/2612.19031": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.19031v1/coverage_compliance_overlay.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.19031"
+    },
+    "https://arxiv.org/abs/2401.13673": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2401.13673v4/fig_atr_otherc_maps.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2401.13673"
+    },
+    "https://arxiv.org/abs/2612.19030": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.19030v1/covariance_structure.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.19030"
+    },
+    "https://arxiv.org/abs/2312.07520": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "error": "Article HTML too large"
+    },
+    "https://www.qbitai.com/2026/12/517036.html": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "让Agent主动适应人的习惯",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/facf77f4ecfb3ab28dacd363b4cddfea.webp",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/517036.html"
+    },
+    "https://www.qbitai.com/2026/12/517024.html": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "短剧与影像创作，持续拓展新的表达空间。创作者期待更顺畅的工作方式，把重心更多留给故事与画面本身。",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/2ebcdd3a202a027e70eb7f769f06890d.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/517024.html"
+    },
+    "https://openai.com/business/customer-stories/ollive-ai-decisions-api": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/tOrPMx3iF4DzejSEW2A98/c3a4f860afa1ab3a2adb6ff846f5fd66/Ollive-AI-SEO.png?w=1600&h=900&fit=fill",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
+    },
+    "https://openai.com/business/customer-stories/mixi-codex": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/7MwRMqOYBAQlhPCLOS5lIQ/d5a1ee8a10dfb6b4d9b6431a4312fc11/MIXI-Codex-SEO.png?w=1600&h=900&fit=fill",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://openai.com/business/customer-stories/mixi-codex"
+    },
+    "https://openai.com/business/customer-stories/coderabbit-design-production-codex": {
+      "checkedAt": "2026-12-15T01:24:03.270600+00:00",
+      "description": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5D7ibX3F3SfydZv2nlxRtG/bfeb6bcb73c0e33a5b644601e5bb025a/CodeRabbit-Apricot-SEO.png?w=1600&h=900&fit=fill",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://openai.com/business/customer-stories/coderabbit-design-production-codex"
     }
   }
 }

@@ -1665,7 +1665,7 @@
       "category": "AI 资讯",
       "kind": "论文预印本",
       "title": "PersistentMem: Continual 3D Memory for Long-Horizon Video World Models",
-      "summary": "Video world models predict future states through video generation conditioned on scene history and interactive controls.Maintaining spatial consistency remains challenging over long-horizons, particularly when revisiting previously established scenes. Recent advances in memory mechanisms have improved generation consistency, yet their effectiveness degrades as generation extends. We present PersistentMem, a continual 3D memory mechanism for long-horizon video world models. Our method maintains a persistent RGB-D memory through geometric alignment and constructs 3D geometry for subsequent video",
+      "summary": "Video world models predict future states through video generation conditioned on scene history and interactive controls. Maintaining spatial consistency remains challenging over long-horizons, particularly when revisiting previously established scenes. Recent advances in memory mechanisms have improved generation consistency, yet their effectiveness degrades as generation extends. We present PersistentMem, a continual 3D memory mechanism for long-horizon video world models. Our method maintains a persistent RGB-D memory through geometric alignment and constructs 3D geometry for subsequent vide",
       "why": "本条由公开订阅源自动收录，未作事实背书或人工解读。",
       "action": "打开发布者原文，核对完整背景与适用条件。",
       "sourceName": "arXiv · AI",
@@ -1686,7 +1686,7 @@
       "imageKind": "原文配图",
       "imageSourceUrl": "https://arxiv.org/html/2612.16990",
       "titleZh": "持久记忆:长视视频世界模式的连续3D记忆",
-      "summaryZh": "视频世界模型通过以场景历史和互动控制为条件的视频生成来预测未来状态. 保持空间一致性在长视线上仍然具有挑战性,特别是在重新审视之前的既定场景时.内存机制最近的进步提高了生成的一致性,但其效力随着生成的延伸而降低。我们为长视视频世界模型提供持续3D内存机制。我们的方法通过几何校正来维持持续的RGB-D内存,并为后续的视频构建3D几何",
+      "summaryZh": "视频世界模型通过以场景历史和互动控制为条件的视频生成预测未来状态.保持空间一致性对于长期范围来说仍然是挑战,特别是在重新审视以前确定的场景时。内存机制最近的进步提高了生成的一致性,但其效力随着生成的延伸而下降。我们为长视视频世界模型提供持续3D记忆机制。我们的方法通过几何对齐来维持一个持续的RGB-D内存,并构建3D几何来进行后续的维度",
       "translationStatus": "ready",
       "translationProvider": "Argos 英中离线模型",
       "translationModel": "argos-en-zh-1.9-ct2-v1"
