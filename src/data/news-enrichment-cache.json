@@ -6798,7 +6798,20 @@
     "19d2e1e8d69e9d41acd68bb109a06b3607ae11976adf4a6efc5679998df3f3e1": "发现德铁Telekom如何使用OpenAI模型和Codex构建实时AI翻译为电话,突破语言障碍,加速创新.",
     "7ff92575320c316d1207671e8aa9bcf2571d0197f1ff7f635b51e2e5c6c5d796": "Brex如何测试\"黎明\"以加快安全审查",
     "a585deecc46f0fe3350757131505397415249efd0b09469c6c723e0056b204f7": "Brex正在测试Daybreak在应用安全。它的信托主管分享了工程师在早期审查中了解的关于优先发出警报的内容。",
-    "5c2455f3f48abf223ffed930b3da0007d92124b3846a472a1f25f5fa359d88b0": "标致器 v1.0.0:更快.没错到处都是"
+    "5c2455f3f48abf223ffed930b3da0007d92124b3846a472a1f25f5fa359d88b0": "标致器 v1.0.0:更快.没错到处都是",
+    "8cba714579435a197e86788755fd0abc4532a56de284436ccbcdcd54f077b7f9": "我们提出$\\matt{FormalEcon}$,这是一个围绕Lean验证助理构建的多代理AI系统,用于验证公布的经济理论,解决没有答案的开放式理论问题.与为有教义定义的固定报表数学而设计的精益验证器不同,经济理论依赖于造型基础模型的道具常规,在论文中修改定义,并经常提出开放式的问题.在严格区分角色的指导下,$\\matht{FormalEcon}美元将报表的编写、证明和独立的利恩支持审计除以专业的lian",
+    "6b63eb3861725ed5bb742f7c55e9970f99cbedd732de61608357dd01f1a30cf6": "我们如何建立一个符合公司价值的AI SDR",
+    "c487b174d5292004194f458231b826342fd62ae56691efb5087a4181aae2c292": "把特工放在顾客面前会有风险的n8n自动化工程师Josef Hlava和GTM领袖Walid Sharif解释他们如何在建立用户信任的同时建立一个创造实际收入结果的销售代理商",
+    "2b1e460abe6384f4e80fa41b6d65a75711339d5fe418a6b1b9c4814424e798ef": "Nemotron 3.5第8B NVIDIA号决定的Nemotron-3.5-决定目前在奥利亚马当地得到支持。它是荷兰国际开发协会的第一个公开决定模式。它需要文本和返回的选择,是/否概率,以及您提供的问题的分数。这是7.2GB的下载。Ollama 运行 Nemotron -3.5 -决定 \"我们的退房了。\" - 任务\"这是紧急的吗?\" Clef 2 Cloudflare的clef-2现在支持在Ollama的本地。它是以Qunn4-35B-A3B为基础的多式联运决定模式。它读取文本,JSON和图像,并返回你允许的答案的概率.默认标记是35GB下载.Ollama 运行 Clef-2 \"我",
+    "8e06dab35df1ba541bb02a01680d929e053662ba08a6f226d0075fa6cc44d572": "v0.40.23- rc4:mlxrunner:为近容量金属负载绕过文件缓存(# 20593)",
+    "2e52f48c950e1ee63fc6b961518a4fa8e01e48c378d0e21ebfbd1aef8ab242f6": "装入权重可以在文件系统缓存和MLX缓冲中保留相同的数据.接近容量后,额外副本可以在推论开始前将macOS驱动入内存压缩.使用 Metal 工作设置限制和主机内存头室来选择对齐的未被标记的读取大重量blobs.使用缓冲读取,当估计预算可以涵盖两份。",
+    "ecf42afef62faa88f2d9d8bb572ec88222fc056c6fb7ce51e92748638f3ee7ca": "v0.40.23-rc3:mlx: 添加 GLM 5.3 和 5.3 闪光支持 (# 20439)",
+    "237ac3c905b2b7ec15fe5d41685beb9ba0f3bc9ae742f7095070721c301ab3ff": "api:当工具参数被解码,编辑,并重放在历史中时,保存被嵌入的工具参数命令 Preserve crouped JSON 对象命令.在测试Inkling-2-mini时发现,订单会影响出版商兼容的提示.保留可变值和已存在的平面/刻度语义.加入 SDK 重放, lama- server, parser/resters, 并模糊覆盖.Nested解码现在需要第二次转录;端到端测试发现没有TTFT,完成时间,或TPS回归.(cherry picked from controduction 7ca2994) 固定工具调用渲染整数参数作为十进制 JSON 工具参数,如 1可 b",
+    "878f274a9cc36ce3723fbbad48c6b996cee64b6c894e34ae05740201e3acb0cd": "老实说话",
+    "194a1fe8d8b1f00e80bdddf5bb978d3f7328a4c3765390dc8f576a82397fabed": "我建立了一个AI来纪念耶鲁大学的座谈会.最难的就是阻止它编造事情四座平面图.第1小组:一个小组录音的单一音频波形。第2小组:模型将其分为4个匿名声音,A至D,显示为时间线上有色块.第3小组:一名戴耳机的人播放每个声音的片段.第4小组:每个声音被分配到一个角色(主持人,小组成员,当天增加的人)或被标为观众成员.说明:机器将声音组合在一起;一个听取他们名字的人.作者的相片 座谈会是一件奇怪的事情",
+    "17c05a538e70f3becb6b99de83d6174d314ead4d81be824ccee264ccefd53a51": "AI让我们的原型机在有人决定之前 看上去完蛋",
+    "499a36699b030f636a59a09349aa25f3b2c3da30438ffa72e182e1474d9a731a": "为何我停止测试我们的规则,在 UX 集体上继续读取",
+    "2da74ce1fcad7fed262b9713f0df5207c47fdc51bcfbb9deb4a9d929f0a16cf7": "ci:从跑道临时 dir Windows 安装 Windows 的依赖性,拒绝删除一个被遗留下来的安装器子仍然打开的文件,这个文件将 Windows 在其清理步骤上所建的分解.下载到 $env: RUNNER_TEMP 代替, 将文件留给跑者丢弃 。ci:与焦油出口商出口有效载荷 当地出口商在大树上陷入僵局(暴走/builtkit#2950,tonistiigi/fsutil#282):amd64存档摊位在\"复制文件\"上,没有进展,也没有出错.焦油出口商是一流的,因此输出出焦油并把它拆开成dinet/."
   },
   "articles": {
     "https://blog.cloudflare.com/clef-decision-models/": {
@@ -35804,6 +35817,55 @@
       "image": "https://huggingface.co/blog/assets/tokenizers-v1-release/thumbnail.gif",
       "kind": "原文封面",
       "imageSourceUrl": "https://huggingface.co/blog/tokenizers-v1-release"
+    },
+    "https://sspai.com/post/120090": {
+      "checkedAt": "2026-12-17T08:19:42.315496+00:00",
+      "description": "夫妻兼职开店的第三年，我们不仅对经营有了更成熟的理解，也开始借助 AI 更从容地应对各种困难。",
+      "image": "https://rssfile.sspai.com/2026/12/06/9c2bf917311101093fbec1c5de074587.png?imageMogr2/auto-orient/format/webp/ignore-error/1",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://sspai.com/post/120090"
+    },
+    "https://github.com/ollama/ollama/releases/tag/v0.40.23": {
+      "checkedAt": "2026-12-17T08:19:42.315496+00:00",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. - Release v0.40.23 · ollama/ollama",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://github.com/ollama/ollama/releases/tag/v0.40.23"
+    },
+    "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc4": {
+      "checkedAt": "2026-12-17T08:19:42.315496+00:00",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. - Release v0.40.23-rc4: mlxrunner: bypass the file cache for near-capacity Metal loads (#20593) · ollama/ollama",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc4"
+    },
+    "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc3": {
+      "checkedAt": "2026-12-17T08:19:42.315496+00:00",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. - Release v0.40.23-rc3: mlx: add GLM 5.3 and 5.3 Flash support (#20439) · ollama/ollama",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc3"
+    },
+    "https://www.eeo.com.cn/2026/1217/1129493.shtml": {
+      "checkedAt": "2026-12-17T08:19:42.315496+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/547FCFBD6DDB9F199DFEB7676B40BD21.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1217/1129493.shtml"
+    },
+    "https://www.ithome.com/1/043/510.htm": {
+      "checkedAt": "2026-12-17T08:19:42.315496+00:00",
+      "description": "路透社昨日（12 月 16 日）发布博文，报道称在 Character.AI 破产拍卖中，孙宇晨支持的 Blackrand 公司竞购失败。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/043/510.htm"
+    },
+    "https://www.ithome.com/1/043/506.htm": {
+      "checkedAt": "2026-12-17T08:19:42.315496+00:00",
+      "description": "据报道，从 OpenAI 前研究员斥 15 万美元购废弃矿井改造避难所，到 Anthropic 员工囤资购枪，硅谷 AI 从业者正广泛筹备应对 AI 失控或大规模失业引发的社会动荡。#人工智能#",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/043/506.htm"
     }
   }
 }
