@@ -6811,7 +6811,23 @@
     "194a1fe8d8b1f00e80bdddf5bb978d3f7328a4c3765390dc8f576a82397fabed": "我建立了一个AI来纪念耶鲁大学的座谈会.最难的就是阻止它编造事情四座平面图.第1小组:一个小组录音的单一音频波形。第2小组:模型将其分为4个匿名声音,A至D,显示为时间线上有色块.第3小组:一名戴耳机的人播放每个声音的片段.第4小组:每个声音被分配到一个角色(主持人,小组成员,当天增加的人)或被标为观众成员.说明:机器将声音组合在一起;一个听取他们名字的人.作者的相片 座谈会是一件奇怪的事情",
     "17c05a538e70f3becb6b99de83d6174d314ead4d81be824ccee264ccefd53a51": "AI让我们的原型机在有人决定之前 看上去完蛋",
     "499a36699b030f636a59a09349aa25f3b2c3da30438ffa72e182e1474d9a731a": "为何我停止测试我们的规则,在 UX 集体上继续读取",
-    "2da74ce1fcad7fed262b9713f0df5207c47fdc51bcfbb9deb4a9d929f0a16cf7": "ci:从跑道临时 dir Windows 安装 Windows 的依赖性,拒绝删除一个被遗留下来的安装器子仍然打开的文件,这个文件将 Windows 在其清理步骤上所建的分解.下载到 $env: RUNNER_TEMP 代替, 将文件留给跑者丢弃 。ci:与焦油出口商出口有效载荷 当地出口商在大树上陷入僵局(暴走/builtkit#2950,tonistiigi/fsutil#282):amd64存档摊位在\"复制文件\"上,没有进展,也没有出错.焦油出口商是一流的,因此输出出焦油并把它拆开成dinet/."
+    "2da74ce1fcad7fed262b9713f0df5207c47fdc51bcfbb9deb4a9d929f0a16cf7": "ci:从跑道临时 dir Windows 安装 Windows 的依赖性,拒绝删除一个被遗留下来的安装器子仍然打开的文件,这个文件将 Windows 在其清理步骤上所建的分解.下载到 $env: RUNNER_TEMP 代替, 将文件留给跑者丢弃 。ci:与焦油出口商出口有效载荷 当地出口商在大树上陷入僵局(暴走/builtkit#2950,tonistiigi/fsutil#282):amd64存档摊位在\"复制文件\"上,没有进展,也没有出错.焦油出口商是一流的,因此输出出焦油并把它拆开成dinet/.",
+    "46d2d22fa0f4373fd23855d9817935b8f21f589aff179814683fe90add778b4e": "7 逆向工程师任何公司的营销方法(Traffic Explorer using cases)",
+    "c93cd5a7d34146b18de773249a51929ac1e0d9b12048c4283cf8578876f852cf": "现在您可以超越有机搜索, 估计几乎所有网站在其它关键在线频道上的绩效:AI、社交、付费广告、显示、电子邮件、通讯、转介和直接。寻找竞争对手最热门的社会内容,",
+    "a54848dd6fbf0401358834fb349d08fcea49c524144236ea30cddc38c12bb52c": "你能安排Tweets吗?是的,这是如何(网络、移动和线索)",
+    "91f8e4031d7d73c12bf443bd2e4ae7e256a426ffe511264839d4ac2b994c596b": "是的,你可以在X的网站上和应用程序上安排微博.以下是如何安排帖子和线程,找到或删除.",
+    "a7c1a0d5bf5e29650deeca6c766a32a870faa5b6ab9d4f862d40065629c35b62": "Sunlit在Leh Gardner 的《令人发指的绘画》中阅读和放松饮料",
+    "e89f266c51c6331b474929f2f057e8c011bf93792b211d90566c4eea62dd25cf": "放下一切,泡杯茶,拿起好书来.",
+    "1bc5c59fff797e5b86da5ee7e54a6538327bc8386cc2607f9ae3fc8787f0c3be": "2026年,合作伙伴选择n8n作为AI管弦乐层.",
+    "54a5b28b007f942c6a9f24e9a2b8c97d2b7c443a1b5ab18ce4a5e571ad3fcd2a": "企业不单独采用AI.让AI代理退出飞行员并进入核心业务运营,需要一个连接每个系统的平台,以及那些知道如何大规模设计,管理和运行工作流程的人.这就是为什么我们在过去18个月里 建造了一个",
+    "484c37266c15ec44c800f12a0e75e80417da0d857f3da4ebbd2dfcfef92dccc5": "退出 UX 游戏本",
+    "8d1c315bd8a51eb7e25df213a35004af0ae862b800f2c995e83dff06533af108": "使用可操作的 UX 标准获取我们的UX 游戏本 来改善您的退出体验 。",
+    "bfe06f218f1eefcceee3a7024edc640ce8aab384afe3fc0311cfcc67495c224c": "如何避免与克劳德一起建造时的 Vibe-coded 设计",
+    "cbeb2562ea8ac6315daff62ae0de98f60b38ba1fe02e87a09ffab0c8e0c61f5f": "Claude 代码最佳UI库 继续在 UX Planet 上读取",
+    "4419e2513c4541cd1685cf03861a11734f1849b48595939d1631ce23bcbec814": "虚拟编码的无障碍债务",
+    "a475d0314f3be53381ea962fb83f58f9935b17ec2ceaae08cad6f2edc487fbd1": "随着氛围编码加速发展,无障碍债务可以迅速堆积起来.了解AI工具为何复制无法访问的设计模式,",
+    "12f06e17c2c3a9d5c86272940a9a67958fbe56bbd8963f52661ce4d7c9199bb4": "PerfectTed让AI成为每个人的优势",
+    "bcf7b0d5988dce83f77c12c991580de2dd769a0956fb52d640812828a5b86428": "发现PerfectTed如何使用ChatGPT,Codex和OpenAI API来解锁创造力,实现工作流程自动化,并赋予其团队能力以规模化全球火柴品牌."
   },
   "articles": {
     "https://blog.cloudflare.com/clef-decision-models/": {
@@ -35866,6 +35882,55 @@
       "image": null,
       "kind": null,
       "imageSourceUrl": "https://www.ithome.com/1/043/506.htm"
+    },
+    "https://ahrefs.com/blog/traffic-explorer-use-cases/": {
+      "checkedAt": "2026-12-17T15:21:14.120323+00:00",
+      "description": "Now you can go beyond organic search, and estimate almost any website’s performance across other crucial online channels: AI, social, paid ads, display,",
+      "image": "https://ahrefs.com/blog/wp-content/uploads/2026/12/7-ways-to-reverse-engineer-any-by-ryan-law-marketing.jpg",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://ahrefs.com/blog/traffic-explorer-use-cases/"
+    },
+    "https://decohack.com/producthunt-daily-2026-12-17/": {
+      "checkedAt": "2026-12-17T15:21:14.120323+00:00",
+      "description": "G-MOS：从你的产品信息中创建自我更新的广告创意。；Kea by Heard Labs：在你通话时加入的助手，能够一边与你交流一边处理工作。；Willow Notetaker：无需邀请机器人即可记录会议笔记。；SparrowCRM：统一的上下文人工智能客户关系管理系统，旨在研究、接触和留住客户。；Paradev Cloud：在云工作区运行你的编程代理",
+      "image": "https://decohack.com/producthunt-daily-2026-12-17/opengraph-image?f8ffb0d666431a57",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://decohack.com/producthunt-daily-2026-12-17/"
+    },
+    "https://baymard.com/lp/checkout-ux-playbook": {
+      "checkedAt": "2026-12-17T15:21:14.120323+00:00",
+      "description": "Get our comprehensive checkout UX playbook with actionable UX Standards to improve your checkout experience.",
+      "image": "https://cdn.sanity.io/images/eu2al0fk/prd/66af6e98c5f37c6739c37ce36371342dac3c5056-1357x1383.png?fit=max&auto=format&w=3840&q=85",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://baymard.com/lp/checkout-ux-playbook"
+    },
+    "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html": {
+      "checkedAt": "2026-12-17T15:21:14.120323+00:00",
+      "description": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+      "image": "https://www.ecb.europa.eu/paym/financial-stability/html/index/fsr_1000x750.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html"
+    },
+    "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html": {
+      "checkedAt": "2026-12-17T15:21:14.120323+00:00",
+      "description": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+      "image": "https://www.ecb.europa.eu/paym/financial-stability/html/index/fsr_1000x750.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+    },
+    "https://www.ithome.com/1/043/776.htm": {
+      "checkedAt": "2026-12-17T15:21:14.120323+00:00",
+      "description": "张家界法院对 AI 造谣玻璃桥坍塌案宣判，马某某用 AI 编造虚假险情视频播放超 700 万，严重扰乱社会秩序，因认罪认罚获刑八个月。#AI造谣入刑#",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/043/776.htm"
+    },
+    "https://openai.com/business/customer-stories/perfectted": {
+      "checkedAt": "2026-12-17T15:21:14.120323+00:00",
+      "description": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/3kRSpMssDsj2roQwcMpnCp/6398dae8b98033ed84cfaf6a7ec747de/PerfectTed-SEO.png?w=1600&h=900&fit=fill",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://openai.com/business/customer-stories/perfectted"
     }
   }
 }
