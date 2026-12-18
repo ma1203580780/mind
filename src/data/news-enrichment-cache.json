@@ -6908,7 +6908,19 @@
     "b891dcba8ed71aeccb2dd50a14b99b169e2cbf50bd2c775ef807cd8892a99002": "谁退出,谁提取,谁获得: 管理公域的分布几何",
     "5a1eeeff6e457126e1351d0110796d1eb922e4101415555051193148e8c00295": "资源丰度不仅取决于开采能力,还取决于随着种群减少,谁继续采伐。我们建立了一个社会生态总框架,正式将行为者的异质性、资源动态和收入不平等结合起来。每个演员都有退出门槛,低于门槛的收获不再值得,还有影响潜力,是演员相对于生态更新的最大提取压力.按门槛对行为者进行排序可产生两个曲线:由收获奖励驱动的参与和平衡更新所需的参与。他们的形状将分解编码",
     "2bb37e628b858cb78950dca259de34d783f695431e837919858330eb7bbb2aba": "SmolSwarm:通过自我消化学习协作",
-    "dc418c6e83afbc404d311b5f59708da5298f1ce97091b56bd502524143e8a77c": "绘制AI评价生态系统图:专门知识、获取和开放性"
+    "dc418c6e83afbc404d311b5f59708da5298f1ce97091b56bd502524143e8a77c": "绘制AI评价生态系统图:专门知识、获取和开放性",
+    "cc76f79e5ae8310d34212b8d19084fb93a7c14992a29cc337f3f5db8f724ea58": "Render MolmoWeb2 提示思维被禁用并保留了浏览器动作作为助理文本,这样代理可以逐字重放.在打入的文字中保持文字标记并避免从Quen3.5中继承的广告通用工具或思维.",
+    "ae0b03a960ab1c8ee93877156af7565b8421b947e9d9ef41e9b38fc4fb616561": "变异自编码器(VAE)是潜在扩散模型的核心组成部分,被广泛认为是受到重建-可扩散性困境的困扰.最近的工作表明,使其清白的潜想与事先训练有素的表述相一致会缓解这种紧张。我们进一步认为,改善噪音潜伏物的表述是推进重建与可扩散边界的关键。以这种洞察力为指导,我们设计了吵闹的语义学,它使用一个语义化的去声来将吵闹的潜入与被预先训练的表达相配合.我们查明并克服了四个障碍(信息:",
+    "ee4ada1d5b6240bea7d7932d54adfc01d5a7c7992c93f53216c4e1fafa30417b": "v0.40.24-rc2 (中文(简体) ).",
+    "114861a5db67fbbe1d80d937270bd800cfb8eafdcc9c542bc7376f02ef010fc0": "lama.cpp:版本起伏b13448 (#20648)",
+    "88a6a37673066ba927712849232bcd4b7ccbcb0456e6daf6b7ab4670379be79d": "v0.40.24-rc1: 服务器: 中止在金刚回收后中断的云响应(# 20566)",
+    "d1ea433b7f9b71125f258a7a9104b5823a5445d6eba6d4f6bfe0ad74484b35f9": "服务器:在Gin恢复服务器后中止云响应中断:合并早期云响应故障测试 联合作者:illennalim 6766266+milennalim@uses.noreply.github.com",
+    "e729082d5dffdf3221669b11d9cf84b9ccf0ef90a28d72b2a874734be7f0d7e5": "朗链-开口: 1.8.11",
+    "1fcd277bdd0f2524dbbcdf5671cbbb46ff6958366c372ad2826f62dbca2043ce": "自 langchain-openai \\\\ 1.8.10 发布(openai): 1.8.11 (# 42522) feat(openai):流响应 API自定义工具调用输入 deltas (# 42388) feat(openai): 支持持续推理输出项(# 42490)chore(模型-简介): 更新模型剖面数据(# 42479) 固定(模型-简介,openai, 慈善,消防):从模型中移除的模型的滴出剖面. dev (# 42467) 固定(模型-简介):从模型中保留推理努力水平.dev (# 42476) 固定(openai):为GPT-6.3 Astra和GPT-6.1 Sol(Sol)添加推理努力水平。#42473 (英语).",
+    "dc05157c2c1eceb4f71767422fbf2e71f3d2a7a834578135188271919ef8d256": "欧洲央行工资追踪器,2027年为2.7%",
+    "f355d7544a41190e66cb32586c2a51069970449441ffb411eae24746c8ab7876": "清算银行理事会主席法比奥·帕内塔关于确认巴勃罗·埃尔南德斯·德科斯为欧洲中央银行行长的声明",
+    "b4aa266e951c408b883449b895b2be40948897b7c91c8a409c8b108d3d71272e": "欧洲理事会已确认任命巴勃罗·埃尔南德斯·德·科斯为下任欧洲中央银行行长.",
+    "c1fe38725b5ed8249058485afcc8d1a8995d7e4804813b6b72b49dad0da2f211": "阿拉伯语 ASR 与 NVIDIA Nemotron 3.5 转写:为什么快速语言关系"
   },
   "articles": {
     "https://blog.cloudflare.com/clef-decision-models/": {
@@ -36408,6 +36420,83 @@
       "image": "https://huggingface.co/blog/assets/mapping-evaluation-ecosystem/thumbnail.png",
       "kind": "原文封面",
       "imageSourceUrl": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
+    },
+    "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc2": {
+      "checkedAt": "2026-12-18T12:31:28.969127+00:00",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. - Release v0.40.24-rc2 · ollama/ollama",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc2"
+    },
+    "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc1": {
+      "checkedAt": "2026-12-18T12:31:28.969127+00:00",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. - Release v0.40.24-rc1: server: abort interrupted cloud responses after gin recovery (#20566) · ollama/ollama",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc1"
+    },
+    "https://www.v2ex.com/t/1265686": {
+      "checkedAt": "2026-12-18T12:31:28.969127+00:00",
+      "description": "独立开发者 👨‍💻 - @blackantt - 客单价本来就小，credits 也便宜。 但是 waffo/Paddle 每单的手续费最少要 4 元($0.5), 怎么把赔了夫人又折手续费 这种情况降到最低呢？",
+      "image": "https://i.v2ex.co/wq2q97Krl.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.v2ex.com/t/1265686"
+    },
+    "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.11": {
+      "checkedAt": "2026-12-18T12:31:28.969127+00:00",
+      "description": "The agent engineering platform. Contribute to langchain-ai/langchain development by creating an account on GitHub.",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.11"
+    },
+    "https://www.v2ex.com/t/1265393": {
+      "checkedAt": "2026-12-18T12:31:28.969127+00:00",
+      "description": "独立开发者 👨‍💻 - @blackantt - 如题，哪里有详细的比较方案stripe ...",
+      "image": "https://i.v2ex.co/wq2q97Krl.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.v2ex.com/t/1265393"
+    },
+    "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html": {
+      "checkedAt": "2026-12-18T12:31:28.969127+00:00",
+      "description": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+      "image": "https://www.ecb.europa.eu/press/pr/date/2026/html/pr261218/ecb.pr261218.en_img0.png?d9582e8657878ef7978fd0f9698dfdc4",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html"
+    },
+    "https://www.bis.org/media-releases/20261218-statement-fabio-panetta-chair-bis-board-confirmation-pablo-hernandez-de-cos-european-central": {
+      "checkedAt": "2026-12-18T12:31:28.969127+00:00",
+      "description": "The European Council has confirmed the appointment of Pablo Hernández de Cos as the next President of the European Central Bank (ECB).",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.bis.org/media-releases/20261218-statement-fabio-panetta-chair-bis-board-confirmation-pablo-hernandez-de-cos-european-central"
+    },
+    "https://www.ithome.com/1/044/190.htm": {
+      "checkedAt": "2026-12-18T12:31:28.969127+00:00",
+      "description": "在完成必要程序后，铠侠计划于 2027 年 11 月完成股份收购，将该新设公司纳入铠侠的全资子公司，收购金额并未披露。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/044/190.htm"
+    },
+    "https://www.ithome.com/1/044/157.htm": {
+      "checkedAt": "2026-12-18T12:31:28.969127+00:00",
+      "description": "科技媒体 NeoWin 昨日（12 月 17 日）发布博文，报道称微软计划拓展 Microsoft 365 Copilot 的访问范围，让其以可选方式，读取用户在 Edge 浏览器中的浏览历史记录。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/044/157.htm"
+    },
+    "https://www.ithome.com/1/044/148.htm": {
+      "checkedAt": "2026-12-18T12:31:28.969127+00:00",
+      "description": "Anthropic 内部曾假设性讨论：若 Claude 未来具备意识，是否应赋予其权利与福利，包括支付薪酬、开设银行账户。公司声明称仅为推测，不代表立场。 ##Anthropic## #AI意识#",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/044/148.htm"
+    },
+    "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts": {
+      "checkedAt": "2026-12-18T12:31:28.969127+00:00",
+      "description": "A Blog post by NVIDIA on Hugging Face",
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/69d3b8f1ff3dcb003329920a/b7s-be0ljn8ThuMAeMc-f.jpeg",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
     }
   }
 }
