@@ -7009,7 +7009,15 @@
     "59bf22a6dc39978947ca6d458ef8191da53e14a4931abd05d371169537d6f937": "人类-机器组合的长期目标是一支表现优于其最佳成员的团队.然而,对106项实验的元分析发现,人类-AI团队的平均表现优于人类本身(Hedges' g = 0.64),同时表现不佳的人类和AI(g = -0.23).我们提出一个人类-机器组合的新数学框架,其中共同适应本身可以使组合变得硬.我们把一个团队作为两个合作伙伴,通过另一个的心理模型来适应另一个。我们从多源学习的研究中 来分析游戏动态",
     "f345a54445042933434a1fd342f8a3f61ded86f540457f84dde903e68434747f": "市场超出你的能力",
     "f88d7544b8903c8e0617565113d9a836aca3718e9044b68f42c3c7c43762effe": "使用ChatGPT进行营销,将客户研究转化为运动简报,在品牌上发布电子邮件,广告,以及使用新营销插件的视频.",
-    "3c464019fb4b392469fcf0c4b95030c1ea71c566d1cba4a1645dba147f7422f3": "最佳的 Quen4 调用适配器: 单个 LoRA 适配器, 用于在每个推理层面的有效代理编码"
+    "3c464019fb4b392469fcf0c4b95030c1ea71c566d1cba4a1645dba147f7422f3": "最佳的 Quen4 调用适配器: 单个 LoRA 适配器, 用于在每个推理层面的有效代理编码",
+    "34f5b64ff9baac43ee4ae18191f131b4a96f61221e89ced185fe3bd9f4f11d96": "页:1",
+    "c5953537384aeb7e4fc43cd4c23caa0b4ea789c686de6efdfa00d84270e47fd6": "弹出到v1.0.1",
+    "cac82917c8a6f63ed766877199385ce7fdd3cc3a61d580d30a3fc81267e033f9": "从更好的模型到更快的推论",
+    "00d8874a0a679c5a6a48f05f42d3c02d30c0aa4e494ecf67930c28835a87b5e4": "OpenAI模型加速了对Etched芯片的推论.在28小时内,他们建造并优化了基米-K3内核,达到其估计性能上限的97%.",
+    "d4bd43d6448aa9436bc5f77757517d0f1976e408ac6b46bacfa747bcf498ac60": "Qodo 快速审查代码 1. 5x , 减少50% 的令牌",
+    "b6f4924ea2c10a69e3531035ced4d3c76c50735bc15bec9b2e83a98822c22b78": "GPT-5.6与GPT-5.5相比加快了审查速度并削减了象征性的使用,而GPT-6则将错误发现用户的占比提高了20%.",
+    "19d5a6a0b5ce1f333909e960ee60b326ca7d0f32fd4758844ca0c6e4d9831063": "一个小财富公司如何让ChatGPT, Codex, 和点工作",
+    "623b77528030a2e148e7b48557c50686392e13c75efac9fb25309a21c4f5216f": "丰富的财富顾问利用AI实现文件自动化,建立定制工具,并在问题成为前抓住问题."
   },
   "articles": {
     "https://blog.cloudflare.com/clef-decision-models/": {
@@ -36966,6 +36974,62 @@
       "image": "https://huggingface.co/blog/assets/qwen4-harness-adapters/thumbnail.png",
       "kind": "原文封面",
       "imageSourceUrl": "https://huggingface.co/blog/qwen4-harness-adapters"
+    },
+    "https://github.com/sgl-project/sglang/releases/tag/v1.0.1": {
+      "checkedAt": "2026-12-19T07:47:16.165327+00:00",
+      "description": "SGLang is a high-performance serving framework for large language models and multimodal models. - Release v1.0.1 · sgl-project/sglang",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://github.com/sgl-project/sglang/releases/tag/v1.0.1"
+    },
+    "https://www.eeo.com.cn/2026/1219/1132113.shtml": {
+      "checkedAt": "2026-12-19T07:47:16.165327+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/8A8AE44B0EDC9B8C60A5EF4C335BF1F6.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1219/1132113.shtml"
+    },
+    "https://www.ithome.com/1/044/412.htm": {
+      "checkedAt": "2026-12-19T07:47:16.165327+00:00",
+      "description": "卑诗大学尚德商学院最新研究显示，记者使用 ChatGPT、Claude 等大语言模型辅助写稿，虽然能提高发稿速度，却会减少文章的信息来源，并降低读者的互动热度。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/044/412.htm"
+    },
+    "https://www.ithome.com/1/044/408.htm": {
+      "checkedAt": "2026-12-19T07:47:16.165327+00:00",
+      "description": "Anthropic 昨日（12 月 18 日）发布博文，宣布在 AI 研究领域扩大对 Claude 的安全限制：从下一代 Opus 模型起，将屏蔽大语言模型预训练相关研究。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/044/408.htm"
+    },
+    "https://www.ithome.com/1/044/394.htm": {
+      "checkedAt": "2026-12-19T07:47:16.165327+00:00",
+      "description": "根据 Anthropic 状态页面显示，Claude Mythos 5.2 和 Claude Fable 5.2 两款模型昨日出现错误率上升问题，持续约 51 分钟，目前已经修复。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/044/394.htm"
+    },
+    "https://openai.com/index/faster-inference-with-etched": {
+      "checkedAt": "2026-12-19T07:47:16.165327+00:00",
+      "description": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://openai.com/index/faster-inference-with-etched"
+    },
+    "https://openai.com/business/customer-stories/qodo": {
+      "checkedAt": "2026-12-19T07:47:16.165327+00:00",
+      "description": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/2Hz4amuk028jg4cnFhNZuP/efe6eeeac598935cbcb1abbf765078bd/Qodo-Halftone-Social.png?w=1600&h=900&fit=fill",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://openai.com/business/customer-stories/qodo"
+    },
+    "https://openai.com/business/customer-stories/abundance-wealth-counselors": {
+      "checkedAt": "2026-12-19T07:47:16.165327+00:00",
+      "description": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/1U7bMVn916hsPSjDZG1Ia7/60d0ebcd583362b6212ce63671e5729d/abundance-wealth-counselors-social.png?w=1600&h=900&fit=fill",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
     }
   }
 }
