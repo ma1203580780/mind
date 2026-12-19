@@ -7017,7 +7017,9 @@
     "d4bd43d6448aa9436bc5f77757517d0f1976e408ac6b46bacfa747bcf498ac60": "Qodo 快速审查代码 1. 5x , 减少50% 的令牌",
     "b6f4924ea2c10a69e3531035ced4d3c76c50735bc15bec9b2e83a98822c22b78": "GPT-5.6与GPT-5.5相比加快了审查速度并削减了象征性的使用,而GPT-6则将错误发现用户的占比提高了20%.",
     "19d5a6a0b5ce1f333909e960ee60b326ca7d0f32fd4758844ca0c6e4d9831063": "一个小财富公司如何让ChatGPT, Codex, 和点工作",
-    "623b77528030a2e148e7b48557c50686392e13c75efac9fb25309a21c4f5216f": "丰富的财富顾问利用AI实现文件自动化,建立定制工具,并在问题成为前抓住问题."
+    "623b77528030a2e148e7b48557c50686392e13c75efac9fb25309a21c4f5216f": "丰富的财富顾问利用AI实现文件自动化,建立定制工具,并在问题成为前抓住问题.",
+    "52e73084b2368879af505f73cd858f1758fd275e1e4b889c2a8b7e43c9035d18": "v.40.25 (中文(简体) ).",
+    "ea259ac4a56b1718ede76d69feedb411efb36b2adea8fa17d0fd5b2b4ec644d1": "改变的mlxrunner:由@jaingaurav在#20590mlxrunner中起草一个单独验证后的下一个块:在#20649 cmd中添加由@jaingaurav导入的NemoChonk(Mistral 5):在#20662mlxrunner中跳过打开一个浏览器以在无头的Linux上签名:由@BruceMacD在#20662mlxrunner:在#20661 llama.cpp中将一个控制符号拼写为文本的信息标定文本:由@jaingaurav在#20661 lama.cpp中翻出版本 b13494由@pdevine在#20676中添加muse-glimmer-1.5 由@pdevine在其中#20680 Full Changelog : v0.40.24.v0.40.25-rc0."
   },
   "articles": {
     "https://blog.cloudflare.com/clef-decision-models/": {
@@ -37030,6 +37032,41 @@
       "image": "https://images.ctfassets.net/kftzwdyauwt9/1U7bMVn916hsPSjDZG1Ia7/60d0ebcd583362b6212ce63671e5729d/abundance-wealth-counselors-social.png?w=1600&h=900&fit=fill",
       "kind": "原文封面",
       "imageSourceUrl": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
+    },
+    "https://decohack.com/producthunt-daily-2026-12-19/": {
+      "checkedAt": "2026-12-19T14:02:41.505327+00:00",
+      "description": "Agentcall：您的AI助手可以参加会议，并使用90多种语言进行交流。；Revolte 2.0：您始终在线的软件工厂。您决定哪些产品发布。；Inflow AI：将人工智能应用于每一个文本领域，以实现上下文感知的输出。；Wandeo：为产品视频提供全流程的人工智能导演；OpenQodex：使用自己的AI订阅进行开源AI代码审查",
+      "image": "https://decohack.com/producthunt-daily-2026-12-19/opengraph-image?f8ffb0d666431a57",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://decohack.com/producthunt-daily-2026-12-19/"
+    },
+    "https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0": {
+      "checkedAt": "2026-12-19T14:02:41.505327+00:00",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. - Release v0.40.25 · ollama/ollama",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0"
+    },
+    "https://www.ithome.com/1/044/591.htm": {
+      "checkedAt": "2026-12-19T14:02:41.505327+00:00",
+      "description": "12 月 19 日，世界人工智能合作组织理事会全体会议在上海举行，标志其进入实体化运行新阶段，总部设于中国上海，截至今年 11 月已有 38 国加入。#人工智能#",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/044/591.htm"
+    },
+    "https://www.ithome.com/1/044/548.htm": {
+      "checkedAt": "2026-12-19T14:02:41.505327+00:00",
+      "description": "米哈游公共事务总监高明静表示，前些年 AI 更多停留在概念层面与单点工具属性，如今已经深度融入内容生产的全流程管线。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/044/548.htm"
+    },
+    "https://www.ithome.com/1/044/536.htm": {
+      "checkedAt": "2026-12-19T14:02:41.505327+00:00",
+      "description": "韩国政府联合三大财团推出的公共 AI 服务“AI for All”上线三天下载量破 120 万，日均用户超 200 万，1700 亿韩元 GPU 补贴将按使用数据分配。#韩国公共AI#",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/044/536.htm"
     }
   }
 }
