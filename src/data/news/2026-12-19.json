@@ -760,7 +760,11 @@
       "summaryZh": "欧洲中央银行是采用欧元的欧洲联盟国家的中央银行。我们的主要任务是维持欧元区的价格稳定,从而保持单一货币的购买力。",
       "translationStatus": "ready",
       "translationProvider": "Argos 英中离线模型",
-      "translationModel": "argos-en-zh-1.9-ct2-v1"
+      "translationModel": "argos-en-zh-1.9-ct2-v1",
+      "image": "https://www.ecb.europa.eu/paym/financial-stability/html/index/fsr_1000x750.jpg",
+      "imageAlt": "原文配图：Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates",
+      "imageKind": "原文配图",
+      "imageSourceUrl": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html"
     },
     {
       "id": "feed-48eb9704d67b3868950b",
@@ -2791,7 +2795,7 @@
       "category": "AI 协作",
       "kind": "版本发布",
       "title": "v0.40.25",
-      "summary": "What's Changed mlxrunner: draft the next block behind a lone verification by @jaingaurav in #20590 mlxrunner: add NemoChonk (Mistral 5) with quantized trunk import by @jaingaurav in #20649 cmd: skip opening a browser for signin on headless Linux by @BruceMacD in #20662 mlxrunner: tokenize message text that spells a control token as text by @jaingaurav in #20661 llama.cpp: version bump b13494 by @pdevine in #20676 Add muse-glimmer-1.5 by @pdevine in #20680 Full Changelog : v0.40.24...v0.40.25-rc0",
+      "summary": "mlxrunner: support Muse Glimmer 1.5 Normalize Hugging Face embeddings after lookup and use split-half RoPE for text and vision. Respect the vision position indexing flag while retaining the original flat checkpoint layout. Select the Glimmer 1.5 renderer for numeric reasoning budgets and tool history. Cover both layouts and compare rendered prompts with the publisher template.",
       "why": "本条由公开订阅源自动收录，未作事实背书或人工解读。",
       "action": "打开发布者原文，核对完整背景与适用条件。",
       "sourceName": "ollama/ollama",
@@ -2805,10 +2809,10 @@
       "automated": true,
       "sourceLanguage": "en",
       "summaryTruncated": false,
-      "author": "github-actions[bot]",
+      "author": "pdevine",
       "contentLanguage": "en",
       "titleZh": "ollama 版本更新 · v0.40.25",
-      "summaryZh": "改变的mlxrunner:由@jaingaurav在#20590mlxrunner中起草一个单独验证后的下一个块:在#20649 cmd中添加由@jaingaurav导入的NemoChonk(Mistral 5):在#20662mlxrunner中跳过打开一个浏览器以在无头的Linux上签名:由@BruceMacD在#20662mlxrunner:在#20661 llama.cpp中将一个控制符号拼写为文本的信息标定文本:由@jaingaurav在#20661 lama.cpp中翻出版本 b13494由@pdevine在#20676中添加muse-glimmer-1.5 由@pdevine在其中#20680 Full Changelog : v0.40.24.v0.40.25-rc0.",
+      "summaryZh": "mlxrunner:支持Muse Glimmer 1.5 正常地将外观后嵌入到外观上,并使用分出半分的RoPE来进行文字和视觉.尊重视野位置索引旗,同时保留原有的平面检查站布局.为数字推理预算和工具历史选择 Glimmer 1.5 渲染器。覆盖布局,并将制成的提示与出版商模板进行比较。",
       "translationStatus": "ready",
       "translationProvider": "Argos 英中离线模型",
       "translationModel": "argos-en-zh-1.9-ct2-v1"

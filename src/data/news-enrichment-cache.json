@@ -7019,7 +7019,8 @@
     "19d5a6a0b5ce1f333909e960ee60b326ca7d0f32fd4758844ca0c6e4d9831063": "一个小财富公司如何让ChatGPT, Codex, 和点工作",
     "623b77528030a2e148e7b48557c50686392e13c75efac9fb25309a21c4f5216f": "丰富的财富顾问利用AI实现文件自动化,建立定制工具,并在问题成为前抓住问题.",
     "52e73084b2368879af505f73cd858f1758fd275e1e4b889c2a8b7e43c9035d18": "v.40.25 (中文(简体) ).",
-    "ea259ac4a56b1718ede76d69feedb411efb36b2adea8fa17d0fd5b2b4ec644d1": "改变的mlxrunner:由@jaingaurav在#20590mlxrunner中起草一个单独验证后的下一个块:在#20649 cmd中添加由@jaingaurav导入的NemoChonk(Mistral 5):在#20662mlxrunner中跳过打开一个浏览器以在无头的Linux上签名:由@BruceMacD在#20662mlxrunner:在#20661 llama.cpp中将一个控制符号拼写为文本的信息标定文本:由@jaingaurav在#20661 lama.cpp中翻出版本 b13494由@pdevine在#20676中添加muse-glimmer-1.5 由@pdevine在其中#20680 Full Changelog : v0.40.24.v0.40.25-rc0."
+    "ea259ac4a56b1718ede76d69feedb411efb36b2adea8fa17d0fd5b2b4ec644d1": "改变的mlxrunner:由@jaingaurav在#20590mlxrunner中起草一个单独验证后的下一个块:在#20649 cmd中添加由@jaingaurav导入的NemoChonk(Mistral 5):在#20662mlxrunner中跳过打开一个浏览器以在无头的Linux上签名:由@BruceMacD在#20662mlxrunner:在#20661 llama.cpp中将一个控制符号拼写为文本的信息标定文本:由@jaingaurav在#20661 lama.cpp中翻出版本 b13494由@pdevine在#20676中添加muse-glimmer-1.5 由@pdevine在其中#20680 Full Changelog : v0.40.24.v0.40.25-rc0.",
+    "92108dbf8486ee92646afa1c07bca5a7ddfd96d5a182dfc615066add9e071450": "mlxrunner:支持Muse Glimmer 1.5 正常地将外观后嵌入到外观上,并使用分出半分的RoPE来进行文字和视觉.尊重视野位置索引旗,同时保留原有的平面检查站布局.为数字推理预算和工具历史选择 Glimmer 1.5 渲染器。覆盖布局,并将制成的提示与出版商模板进行比较。"
   },
   "articles": {
     "https://blog.cloudflare.com/clef-decision-models/": {
@@ -37067,6 +37068,76 @@
       "image": null,
       "kind": null,
       "imageSourceUrl": "https://www.ithome.com/1/044/536.htm"
+    },
+    "https://github.com/ollama/ollama/releases/tag/v0.40.25": {
+      "checkedAt": "2026-12-19T21:39:11.034219+00:00",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. - Release v0.40.25 · ollama/ollama",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://github.com/ollama/ollama/releases/tag/v0.40.25"
+    },
+    "https://www.qbitai.com/2026/12/518011.html": {
+      "checkedAt": "2026-12-19T21:39:11.034219+00:00",
+      "description": "想成为死前发财的游戏界梵高。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/518011.html"
+    },
+    "https://w2solo.com/topics/8896": {
+      "checkedAt": "2026-12-19T21:39:11.034219+00:00",
+      "description": "",
+      "image": "https://indiehackers-1251406926.cos.ap-chengdu.myqcloud.com/hackers/7cl3u.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://w2solo.com/topics/8896"
+    },
+    "https://www.qbitai.com/2026/12/518009.html": {
+      "checkedAt": "2026-12-19T21:39:11.034219+00:00",
+      "description": "没拍到的东西，也能被AI猜出来了！",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/518009.html"
+    },
+    "https://w2solo.com/topics/8895": {
+      "checkedAt": "2026-12-19T21:39:11.034219+00:00",
+      "description": "",
+      "image": "https://indiehackers-1251406926.cos.ap-chengdu.myqcloud.com/hackers/7cl3u.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://w2solo.com/topics/8895"
+    },
+    "https://w2solo.com/topics/8894": {
+      "checkedAt": "2026-12-19T21:39:11.034219+00:00",
+      "description": "",
+      "image": "https://indiehackers-1251406926.cos.ap-chengdu.myqcloud.com/hackers/7cl3u.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://w2solo.com/topics/8894"
+    },
+    "https://www.qbitai.com/2026/12/517999.html": {
+      "checkedAt": "2026-12-19T21:39:11.034219+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/517999.html"
+    },
+    "https://www.qbitai.com/2026/12/517993.html": {
+      "checkedAt": "2026-12-19T21:39:11.034219+00:00",
+      "description": "从预测结构到设计功能，生命科学迎来关键跃迁",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/09/f271b289c8100662ddd379f906528fff.webp",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/517993.html"
+    },
+    "https://www.qbitai.com/2026/12/517995.html": {
+      "checkedAt": "2026-12-19T21:39:11.034219+00:00",
+      "description": "未来数学论文的价值更多体现在叙事上",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/517995.html"
+    },
+    "https://www.qbitai.com/2026/12/517989.html": {
+      "checkedAt": "2026-12-19T21:39:11.034219+00:00",
+      "description": "编程成本暴降30%",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/517989.html"
     }
   }
 }
