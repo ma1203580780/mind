@@ -7022,7 +7022,9 @@
     "ea259ac4a56b1718ede76d69feedb411efb36b2adea8fa17d0fd5b2b4ec644d1": "改变的mlxrunner:由@jaingaurav在#20590mlxrunner中起草一个单独验证后的下一个块:在#20649 cmd中添加由@jaingaurav导入的NemoChonk(Mistral 5):在#20662mlxrunner中跳过打开一个浏览器以在无头的Linux上签名:由@BruceMacD在#20662mlxrunner:在#20661 llama.cpp中将一个控制符号拼写为文本的信息标定文本:由@jaingaurav在#20661 lama.cpp中翻出版本 b13494由@pdevine在#20676中添加muse-glimmer-1.5 由@pdevine在其中#20680 Full Changelog : v0.40.24.v0.40.25-rc0.",
     "92108dbf8486ee92646afa1c07bca5a7ddfd96d5a182dfc615066add9e071450": "mlxrunner:支持Muse Glimmer 1.5 正常地将外观后嵌入到外观上,并使用分出半分的RoPE来进行文字和视觉.尊重视野位置索引旗,同时保留原有的平面检查站布局.为数字推理预算和工具历史选择 Glimmer 1.5 渲染器。覆盖布局,并将制成的提示与出版商模板进行比较。",
     "5becbda3712a18d92a5450c3a058e08ceb53bf5b0b77e70c2fe613c74d0ce587": "过程奖励模式往往用级级AUROC来评价,按单位计算,或按公司平均计算。吸收标签公约标志着第一个不正确的步骤,以后的每一步都是错误的,根据该公约,这个数字可以奖励一个不读推理但知道一步在哪个地方才是解决办法的核查者。在几只蝎子身上聚集了起来 也值得知道哪个生物体是从哪一步来的由于AUROC是一对步数的平均值,所以两个捷径都可以精确测量.在吸收标签下被搁置时,93.84%的对子比较了不同蝎子的步数,以及",
-    "b75ff4eb99af2967f569c0e46cf3e7ac67209a526cb6fbf76f6d6602926d9f2e": "论文提出旅行者选择网络流作为扰动的效用最大化问题.这个问题有马尔科维安代表,包括递归逻辑和NGEV模型作为特例.模型的其他变体可以容纳内生的溅射,其中不太有吸引力的链接得到完全零流,不需要选择设定的规格.估计最小化Fenchel-Young损失,在抽筋性下可以得到,产量一致和不对称的正常估计.马可夫结构使溶液和估计可扩展到大型网络.我们恶魔"
+    "b75ff4eb99af2967f569c0e46cf3e7ac67209a526cb6fbf76f6d6602926d9f2e": "论文提出旅行者选择网络流作为扰动的效用最大化问题.这个问题有马尔科维安代表,包括递归逻辑和NGEV模型作为特例.模型的其他变体可以容纳内生的溅射,其中不太有吸引力的链接得到完全零流,不需要选择设定的规格.估计最小化Fenchel-Young损失,在抽筋性下可以得到,产量一致和不对称的正常估计.马可夫结构使溶液和估计可扩展到大型网络.我们恶魔",
+    "05a0e2db332474f68816a6afd8fcecd9b4fb158e80ab2b1d7543d0b769dc69c2": "我们引用但从未读过的规则",
+    "36bfe44b5b18428944edcea9dfbf787539190cad87ce769e2f3a7b8e1e633ac2": "七项三击一出1948年果蝇实验:当设计规则被引用但从未被检查时会发生什么.在 UX 集体上继续读取"
   },
   "articles": {
     "https://blog.cloudflare.com/clef-decision-models/": {
@@ -37165,6 +37167,41 @@
     "https://www.eeo.com.cn/2026/1220/1133220.shtml": {
       "checkedAt": "2026-12-20T07:57:38.478142+00:00",
       "error": "<urlopen error [Errno 104] Connection reset by peer>"
+    },
+    "https://decohack.com/producthunt-daily-2026-12-20/": {
+      "checkedAt": "2026-12-20T14:24:15.214241+00:00",
+      "description": "polystatus.dev：几秒钟即可为您的网站创建一个免费的状态页面。；Botato：带上你的人工智能助手（比如Instinct、Hermes等）参加会议。；Agentrail：人工智能助手用户的分析、评估与入口；Helix GTM：每个GTM任务都可以看作是一种AI工具。；Muse Realtime Voice：Meta推出的实时语音模型，拥有200多种预设声音。",
+      "image": "https://decohack.com/producthunt-daily-2026-12-20/opengraph-image?f8ffb0d666431a57",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://decohack.com/producthunt-daily-2026-12-20/"
+    },
+    "https://www.eeo.com.cn/2026/1220/1133881.shtml": {
+      "checkedAt": "2026-12-20T14:24:15.214241+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/png/6174F224A41644306C78C33DB6676324.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1220/1133881.shtml"
+    },
+    "https://www.eeo.com.cn/2026/1220/1133841.shtml": {
+      "checkedAt": "2026-12-20T14:24:15.214241+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/5C9F17871FA247F6C37B1F5C45761812.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1220/1133841.shtml"
+    },
+    "https://www.ithome.com/1/044/824.htm": {
+      "checkedAt": "2026-12-20T14:24:15.214241+00:00",
+      "description": "华硕董事长施崇棠表示，尽管 PC 市场处于下行期，公司仍以创新与扩张策略应对，重点布局物理 AI，近期已成立机器人事业群，将推出人形机器人，同时推出 AI 智能体 PC、扩展 ROG 电竞品牌布局。 #华硕人形机器人#",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/044/824.htm"
+    },
+    "https://www.ithome.com/1/044/808.htm": {
+      "checkedAt": "2026-12-20T14:24:15.214241+00:00",
+      "description": "由于亏损和支出不断膨胀，OpenAI 正面临更严苛的融资条件。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/044/808.htm"
     }
   }
 }
