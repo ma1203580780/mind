@@ -1818,7 +1818,10 @@
       "author": "Subrata Ashe, Thomas Rochman, Naren Nallapareddy, Adhithya Ravichandran",
       "contentLanguage": "en",
       "titleZh": "科普斯的诅咒:模型是否超越计数和构成的理由?",
-      "translationStatus": "partial"
+      "translationStatus": "ready",
+      "summaryZh": "过程奖励模式往往用级级AUROC来评价,按单位计算,或按公司平均计算。吸收标签公约标志着第一个不正确的步骤,以后的每一步都是错误的,根据该公约,这个数字可以奖励一个不读推理但知道一步在哪个地方才是解决办法的核查者。在几只蝎子身上聚集了起来 也值得知道哪个生物体是从哪一步来的由于AUROC是一对步数的平均值,所以两个捷径都可以精确测量.在吸收标签下被搁置时,93.84%的对子比较了不同蝎子的步数,以及",
+      "translationProvider": "Argos 英中离线模型",
+      "translationModel": "argos-en-zh-1.9-ct2-v1"
     },
     {
       "id": "feed-402677455a3c3923229d",
@@ -1847,7 +1850,10 @@
       "imageKind": "原文配图",
       "imageSourceUrl": "https://arxiv.org/html/2612.28124",
       "titleZh": "Markov 扰动的公用事业路线选择",
-      "translationStatus": "partial"
+      "translationStatus": "ready",
+      "summaryZh": "论文提出旅行者选择网络流作为扰动的效用最大化问题.这个问题有马尔科维安代表,包括递归逻辑和NGEV模型作为特例.模型的其他变体可以容纳内生的溅射,其中不太有吸引力的链接得到完全零流,不需要选择设定的规格.估计最小化Fenchel-Young损失,在抽筋性下可以得到,产量一致和不对称的正常估计.马可夫结构使溶液和估计可扩展到大型网络.我们恶魔",
+      "translationProvider": "Argos 英中离线模型",
+      "translationModel": "argos-en-zh-1.9-ct2-v1"
     },
     {
       "id": "feed-fc9bdc8c1c0f06a776d7",
