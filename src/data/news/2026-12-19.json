@@ -760,11 +760,7 @@
       "summaryZh": "欧洲中央银行是采用欧元的欧洲联盟国家的中央银行。我们的主要任务是维持欧元区的价格稳定,从而保持单一货币的购买力。",
       "translationStatus": "ready",
       "translationProvider": "Argos 英中离线模型",
-      "translationModel": "argos-en-zh-1.9-ct2-v1",
-      "image": "https://www.ecb.europa.eu/paym/financial-stability/html/index/fsr_1000x750.jpg",
-      "imageAlt": "原文配图：Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates",
-      "imageKind": "原文配图",
-      "imageSourceUrl": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html"
+      "translationModel": "argos-en-zh-1.9-ct2-v1"
     },
     {
       "id": "feed-48eb9704d67b3868950b",
@@ -840,7 +836,7 @@
       "automated": true,
       "sourceLanguage": "en",
       "summaryTruncated": true,
-      "author": "Jos\\'e Ignacio Hern\\'andez",
+      "author": "Jos\\'e Ignacio Hern\\'andez (Universidad Cat\\'olica de la Sant\\'isima Concepci\\'on)",
       "contentLanguage": "en",
       "titleZh": "断裂-连续选择神经网络(DCC-NN):一个神经网络-辅助库恩-塔克需求模型",
       "summaryZh": "Kuhn-Tucker需求模型,如多离散连续极端值(MDCEV)模型,要求分析师先行固定基线效用,错误的特异性随即传递到预测的需求,角,弹性和福利.本文提出了离散连续选择神经网络(DCC-NN),该神经网络在MDCEV的基准用途中增加了一个跨商品共享的神经网络,并保持了它的可能性,误差术语和预算限制,因此其角概率和补偿性变异性,从而可以嵌入MDCEV.与MDCEV相比,",
