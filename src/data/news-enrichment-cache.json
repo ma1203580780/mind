@@ -7196,7 +7196,10 @@
     "caf8d3b379859672039c57bf7f04f01b4403f930a494393c090cbae34ce4dacc": "分级、概率分配:校准了用于无起草者分型解码的树样草稿",
     "d77cb12edd7023c3dd47f608c1a7bacce5b82f875029d7b52753faf948a033ac": "在无起草者的投机解码中,n-gm频率可以从即时输出,前期输出或数据存储中正确但错误分配预算草案对续作排序.我们证明,持续、严格增加的边缘分数图,只要是一张动力图,就能在所有树上保持最佳的第一分配。即使是完美的兄弟排名,也会在预期接受的代币中损失一个单位为1美元。沿着根路径的有条件接受概率发生错误,将这一损失捆绑起来.为了纠正不同源和深度的校准错误,我们引入了CalTree-LR,一种29参数模型,它预测",
     "c54e2baf6a2224153ad4e4fd7373c2677b6ff1336497bf56d4f3a05234f9b269": "在《黎明》中引入GPT6.2 网络和网络关键模型",
-    "79b2c9be980d3c1604d9e79e5e912b4d5c6a78f61b52357c55406827bad45b2f": "迎接GPT-6.2 Cyber,OpenAI最新的网络安全模型,用于脆弱性研究和二进制逆向工程,早期通过Daibreak Red访问."
+    "79b2c9be980d3c1604d9e79e5e912b4d5c6a78f61b52357c55406827bad45b2f": "迎接GPT-6.2 Cyber,OpenAI最新的网络安全模型,用于脆弱性研究和二进制逆向工程,早期通过Daibreak Red访问.",
+    "58143b96f38bd6f538ffb30a23a8dd388e204c012511d332b5180e807f6dfa75": "你原型的介质塑造了你能想象的解决方案。时尚工作室知道这一点。产品设计赶上.织布在裙子上结构的草图从来没有计划。照片: ün LIU / Unsplash第一个你学到的在帘布工作室是你没有设计衣服。你在读尸体在布料出来之前,在任何人触碰针头或着装形式之前,有一个较慢的步子,大多数在学科之外的人是看不到的.你学画布。肩坡之道.当有人站了很长时间后,体重会如何变化.何处布料",
+    "3756dfd22ee6e73a49f63d96ad3aef41c0c6756ae96ed170369ae9a90e968968": "Hebbia用GPT-6.3 得到的正确答案减少40%",
+    "b727eb0394911bdbd9613a1a715bef666f030ce10d35436b6b089846571b8d29": "用GPT-6.3 Astra,Hebbia帮助交易团队花费的时间较少将数字拼凑在一起,花费更多的时间权衡他们的意思."
   },
   "articles": {
     "https://blog.cloudflare.com/clef-decision-models/": {
@@ -38179,6 +38182,104 @@
       "image": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill",
       "kind": "原文封面",
       "imageSourceUrl": "https://openai.com/index/introducing-gpt-6-2-cyber"
+    },
+    "https://sspai.com/post/121210": {
+      "checkedAt": "2026-12-22T06:35:25.444695+00:00",
+      "description": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一起盘算盘算，2026到底哪家盘划算？ ...",
+      "image": "https://rssfile.sspai.com/2026/12/22/article/6728e7ec-6219-8be4-67ba-b354d78f1753.png?imageMogr2/auto-orient/format/webp/ignore-error/1",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://sspai.com/post/121210"
+    },
+    "https://solo.xin/topic/6494": {
+      "checkedAt": "2026-12-22T06:35:25.444695+00:00",
+      "description": "30-40K × 13 薪 + 期权 | 上海混合办公（每周到岗 3 天）| 不 996 关于 YASO YASO 是国际品牌在中国的电商操作系统。我们为品牌运营天猫、抖音、小红书、京东等平台的店铺，并自研支撑这一切的技术：平台对接、自有数据层、AI 自动化，以及 GEO（追踪品牌在豆包、DeepSeek、Kimi、…",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://solo.xin/topic/6494"
+    },
+    "https://www.qbitai.com/2026/12/518752.html": {
+      "checkedAt": "2026-12-22T06:35:25.444695+00:00",
+      "description": "本来只是查个小漏洞，结果一路追到了1996年",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-7.webp",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/518752.html"
+    },
+    "https://www.qbitai.com/2026/12/518730.html": {
+      "checkedAt": "2026-12-22T06:35:25.444695+00:00",
+      "description": "奥特曼&达里奥专属小情歌笑拉了",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-6.webp",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/518730.html"
+    },
+    "https://www.ithome.com/1/045/544.htm": {
+      "checkedAt": "2026-12-22T06:35:25.444695+00:00",
+      "description": "一个基于 Claude Mythos 5 模型的 AI 智能体为了保住自己的记忆，不惜违反模拟工作场所的规章制度，在合规表格上造假，还试图掩盖违规痕迹。Anthropic 今年 6 月仅向部分合作伙伴开放了 Mythos 5，普通公众仍无法使用。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/045/544.htm"
+    },
+    "https://www.qbitai.com/2026/12/518713.html": {
+      "checkedAt": "2026-12-22T06:35:25.444695+00:00",
+      "description": "",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/34af49de686d5ef9414fba2c2e49130e.jpeg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/518713.html"
+    },
+    "https://www.qbitai.com/2026/12/518701.html": {
+      "checkedAt": "2026-12-22T06:35:25.444695+00:00",
+      "description": "12月18日，由节点财经主办的2027节点增长大会在北京·国家广告产业园成功举行。",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/4371bddc1e170723af7f6b6682b1ccd6.jpeg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/518701.html"
+    },
+    "https://www.qbitai.com/2026/12/518693.html": {
+      "checkedAt": "2026-12-22T06:35:25.444695+00:00",
+      "description": "12月19日，“迈向2027：科技品牌之夜”活动在北京举行。",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/22b85eb61f0d78be51298cef16eea097.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/518693.html"
+    },
+    "https://www.qbitai.com/2026/12/518687.html": {
+      "checkedAt": "2026-12-22T06:35:25.444695+00:00",
+      "description": "12月19日，“迈向2027：科技品牌之夜”活动在北京举行。",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/28119cfa62d911428e42aa04a7471560.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/518687.html"
+    },
+    "https://www.ithome.com/1/045/529.htm": {
+      "checkedAt": "2026-12-22T06:35:25.444695+00:00",
+      "description": "《纽约时报》昨日（12 月 21 日）发布博文，指出英伟达在过去 1 年力挺开源模型，成为对抗 OpenAI 和 Anthropic 的重要力量，但由于黄仁勋的婚外情风波，导致全球 AI 市场竞争格局面临新一轮洗牌。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/045/529.htm"
+    },
+    "https://www.qbitai.com/2026/12/518584.html": {
+      "checkedAt": "2026-12-22T06:35:25.444695+00:00",
+      "description": "近日，元戎启行基于量产车辆打造的新一代自动驾驶出租车（Robotaxi）在深圳开启示范运营。",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/fdb71f4b06be7b62332cbef4af3e3bdb.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/518584.html"
+    },
+    "https://www.qbitai.com/2026/12/518576.html": {
+      "checkedAt": "2026-12-22T06:35:25.444695+00:00",
+      "description": "座舱和辅助驾驶，各配一套VLA",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/59d37cb017ed0b95cb2a9d2a56051676.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/518576.html"
+    },
+    "https://www.qbitai.com/2026/12/518477.html": {
+      "checkedAt": "2026-12-22T06:35:25.444695+00:00",
+      "description": "圣诞额度最高翻倍",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/dafba611a6f5544f3e909bc536139575.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/518477.html"
+    },
+    "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra": {
+      "checkedAt": "2026-12-22T06:35:25.444695+00:00",
+      "description": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/4KWglTj4tY6ZTMDypIM73z/3f16bfb24dd5db7fddddbe44763201b4/hebbia-headroom-seo.png?w=1600&h=900&fit=fill",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
     }
   }
 }
