@@ -7294,7 +7294,77 @@
     "ac9dafa66e5f811a93e4d2a32222af611051dfc61183fb5bcf509661dfcef51a": "多代理谈判:将基于角色的社会偏见从LLMS的奖励中分离出来",
     "d6b6e4f7403b4d8900c0726ecdbe5a3c492092dc3f841a80fe194d15648ae4db": "大型语言模型(LLM)剂被越来越多地用于模拟社会互动.然而,他们的行为可能反映与指定角色相关的社会事由(即偏差),而不仅仅反映模拟指定的激励因素.我们在多代理谈判中通过操纵角色框架来研究这一现象,同时固定游戏的基本结构和激励.特别是,推理能力较强的模型在不损害谈判业绩的情况下改变其互动战略,以应对角色命名,而较小的模型则更敏感",
     "8f3f7dd6e9c8f2fd7982a928e460d50f932dfd30778c167e561ebb2e77edc767": "在加拿大开设OpenAI办事处",
-    "4445c86fdb2b9569ab789c02c7f47063a8eedfd9ede6913c600629ff43896205": "OpenAI正在多伦多开设一个办公室并在当地招聘.参见加拿大公司如何使用AI管理库存并审查财务文件."
+    "4445c86fdb2b9569ab789c02c7f47063a8eedfd9ede6913c600629ff43896205": "OpenAI正在多伦多开设一个办公室并在当地招聘.参见加拿大公司如何使用AI管理库存并审查财务文件.",
+    "ede8c54a9e0979a3938c1a4ffe3e38311e394505c65863dcc6a1be969e0924de": "如何在生产中驱动工作流程自动化工程",
+    "180a7b4f0a814e67243aa09ccd00429c304941838f7f694cbebd67e26fa186d3": "事件驱动的工作流程自动化对当前事件的反应.学习如何运作,哪种模式能保持可靠性,如何建设生产.",
+    "72c4498eadeda6f222b71c712e9f72b588ef9861c68beba33360c97f7a87b224": "我测试了Opus 5.6。你该知道的",
+    "81103bff45ef49be1c2ee72362cb6fffe7e5f41f1c77cb6ac5bfebe4d63c34d2": "新Claude AI型号,Opus 5.6,在产品空间中创造了大量的蜂鸣.在 UX 星球上继续读取 。“",
+    "5109d513dfe1981dd19e100088a93b13fcda77b513298e11553ba2de15bce610": "我们最喜爱的2026年故事",
+    "d88218368e043e4fee574b370663e458cfc6c0217e5d2c9284bc6a74247491cb": "在2026年翻版前,我们分享了一些年度最佳故事.",
+    "57ecc0c1578c2226aaea0b9e89e6f5514552a3c90ac939c294cadd56ff2570a7": "肾脏与外部选项交换",
+    "01bf84cc2e6abe3543f88167bb4d026761ade3c33bdd915d549d08d26037c2a3": "肾脏交换程序在得知谁能在交换之外接受移植之前,能否承诺匹配?我们比较联合分配与一个程序,这个程序首先选择优先交换,然后将外部选择分配给剩余的病人.有了固定的优先权顺序,这一程序保证了最多移植数量的三分之二.统一随机的顺序将尖锐的保证提升到预期中的九分之七.当患者喜欢交换而不是外移植时,这些保障在分别决定性规则和随机规则之间是最佳的,这些规则是弱小的。",
+    "f40e66768417adfab452c275514c3cde3a0f75014e3a80768de3602f0b26c5a6": "罗马尼亚",
+    "60b0f949c712bd623b95d0989460bba490831e8475a96a93b138cc92cf5d843c": "选择模式中有条件分布平等的非参数测试",
+    "ad5319919efa111bf517ca29ee579c9962722c8ba18c09e87c49012745a2befc": "选拔模式在经济学中非常流行.在许多设置中,选择通过不规则或不连续来可见,支持一些随机变量.从这个意义上讲,我们可以通过测试变量支持的不同点(或地区)之间的分布平等来检测选择.有鉴于此,本文开发了一个非参数框架,用于测试选择模型中有条件分布的平等性.拟议假设是完全分布的,涵盖外源性、连续性和模式验证等特殊情况的影响。该方法基于",
+    "1da9a158ee789edef6c373e94f4f0fe5d843d675f25887f2e8dcec080c22269b": "两个陌生人党",
+    "10edb067fd3c2ffea48c6d28c7b959524085f360a6a06da93005ccc502bc108b": "用语义联系衡量破坏性创新",
+    "76ffb78ff5292fc3f36515a1b1dce710f98a59327d403f704312385c745b4f0e": "有影响力的研究发现,小型和合用同一地点的研究团队会产生更多的破坏性发明.这一证据以综合-中断指数为依据,该指数是根据引用数字计算的。然而,引用也反映了与发明无关的做法,而这些做法可能偏向索引。例如,我们发现,专利审查者往往会增加更多的引用,尽管申请几乎是随机分配给审查者的,但引用率较低的CD。为了避免这种扭曲,我们提议使用以tex为基础的链接取代引用链接的语义CD。",
+    "2e0f441fa41a0bdc99e072bce2abfd1f64b6d7ca3a1889a5b82bf072fb930da0": "谁控制全球生产?电子部门的生产和所有权网络",
+    "61cc5f6040aec9b82f5fa91d0b8dd7fdac7368cc66f1dc68b649e1c8a6bebb6a": "最近的地缘政治冲击暴露了全球生产体系的脆弱性,以及经济学家如何代表这些体系的概念限制:生产地全球价值链图的投入-产出重建,但并未揭示生产控制所在。我们利用经合组织的AMNE分析数据库,为80个经济体建立了由电子产品最终需求启动的两个国家一级的生产需求网络,并在2000-2023年期间建立了世界其余的网络。这些网络涵盖直接或间接促成这一最终需求的所有行业,a",
+    "482a952808cf997a6346531b358a08616ece92ae5786ec3e65dac98f60747672": "通过平稳过渡后退模型预测电价",
+    "1b1ebd503c15ccd7c941bf7f82fcaaa846fed7699d351715a59d729d270217d6": "可再生能源的渗透率不断上升,使得日头电价非线性地依赖于剩余负荷和燃料成本。线性模型错过了这些效果,而灵活的机器学习模型则几乎没有经济透明度.我们提出一个用于德国日前价格的逻辑平稳过渡回归模型,将竞争性预测准确性与结构可解释性结合起来。该模型仅使用市场基本要素,其系数随可观测状态变量的功能而变化,从而产生依赖制度的价格形成。使用顺序线性t",
+    "74a0da7fdbed77236c35ec4e59d7e0e6c993512d0d41b5fb76be26a73264b059": "Beyond the Price at the Pump: Energy News and Development Expections (英语). 水泵价格之外:能源新闻与通胀预期",
+    "0ab230ce60f52ac730aea8fbfbd88b70189813d782d128af687e7ca4fd128b22": "能源市场的新闻报道如何影响家庭和企业的期望?我利用近50年来超过10万篇报纸文章, 构建了一个能源通胀信号,当能源新闻显示物价上升压力更大时,能源和核心通货膨胀都随之增加。家庭通货膨胀预期和公司单位成本预期也上升,两者的答复都远比价格变量达到高峰。对于通货膨胀信号的可比增加,S的峰值响应",
+    "34c5e358e7b43eb6da6924fd365f9d2baedc023117e6ebf003e5f2f01251654e": "排序最薄弱环节:需求排序和Jlagg AI能力的市场价值",
+    "29eba3a7ec569ef0f0ade2632f0b996612e68e9d46de0b9f5e34ee0abfac9e5e": "当生产中属性互补时,市场是否惩罚不均匀的产品?AI模型提供了一个自然的测试:它们的能力被扭曲,代理工作被广泛认为是组件技能中的O环,行业按照领导板平均值排名模型.我们表明,当需求与按任务划分的模型任务相匹配时,通过路由或专门购买者,市场估价不必继承生产的互补性,购买者的路由和销售者的专业化相辅相成。经验是,对于2026年1月发布的模型,市场不将能力作为价值",
+    "71ef58a00eaa29911e679b3217681e760a243c8e605cfdf509f5ea960a110b3f": "通过Leximin实现与负面外部性匹配的稳定性",
+    "17fa957bd5a131835b5a3aba18335f14f95e8f6b22fa13d3b35355b3b82ae955": "我们确定存在一种双向稳定的配对,在两种多对一的配对问题和消极的外差因素(同龄人效应)中承认没有正当的羡慕。在这些情况下,一个机构对稀缺资源的竞争产生负面的外差因素,确定存在双向稳定匹配的已知办法不适用。反之,为了证明,我们改用关于拥堵游戏的文献中的一种Leximin技术。除了存在之外,这种方法还产生一个自动证明,即在我们其中一种环境中,稳定的匹配可以重新进行。",
+    "a808a31d7bf856f545d71bce63cbef68251ca39ea9eee3b3757a8866fda5bb94": "文字到图像生成中的人口偏见:职业定型观念和缓解战略的跨模式评估",
+    "696917a3cb2de4409aa4b7c17f9665f6acecdb70507dd521e15c2aa75e590252": "文本到图像(T2I)基因模型越来越多地用于教育、广告和数字通信,引起人们对人口代表性的关切。这些模式通过性别、年龄和种族的不平衡表现,可以复制职业定型观念,强化传统的社会角色。虽然以往的研究审查了人口偏差和缓解问题,但跨模型结构、人口分类器和促动环境的综合评价仍然有限。这项研究提出了使用84个人口偏差评估和缓解的统一框架。",
+    "0c7518717b6a0a867af39998e3b35f5d29e2bfa8594275b890dd45d9379a6cba": "有资源依赖性重量和重量级支付函数的游戏",
+    "3eb0fd82454daea7c21d7ee3b7eb60761c18f1e4a67095e59ae006a717361508": "我们考虑在一组加权拥堵游戏中纯平衡存在的问题,其中每个玩家的回报量以她的体重为尺度,这种重量可能依赖于资源.这种游戏的一个突出例子是比例资源分配游戏.首先,我们表明,凭借两种资源和任何数量的玩家,尽管有可能改进周期,但在适当的单一性假设下存在纯战略的纳什均衡(PNE).第二,我们提供了一个例子,表明一般来说,即使在(单曲)资源分配游戏中,PNE也不需要存在,th",
+    "cbd0cb85bede264b246223998fbea151dc23d586600be797562329c3782d850b": "FARM: 成本- 有效编译器 Bug通过代理原因检测和CPU 共同定位",
+    "fd4babc9d3ec098dabb13625d394f37d4c155b1bd052f06908b49c6d5b4742e8": "LLM 编码代理在编译器错误代码测试中表现优异,其中一个没有未定义行为的程序在 -O0 和 -O3 上打印不同的输出.然而缩放这些代理却暴露了一个尖锐的吞吐量悖论:天真的CPU卸载剪切符号的成本很大,并且提高了候选量3.6x,然而发现的明显有效的bug比独立Claude代码要少,因为有效性从68%下降到22%.我们显示,这个悖论之所以出现,是因为昂贵的LLMS在CPU执行时动态地写出新的生成器,而CPU执行仍然是基本的物理检查,其反馈是稀少的,延迟的,并且很吵.",
+    "bec6bbd5d7bf8fc2316439f345b77abc5fe7d35079ce55557d4e8e08661f7120": "具有现状游戏的机制设计",
+    "abb5aeb68398aafb8dd6c505ba923a7290ed5e0bce2ab661b8a8d0b3e433fb7e": "我研究了一个机制设计问题 拒绝校长的提议 会导致一个维持现状的游戏 其回报取决于对代理商的信仰主评价一种机制的是诱导的接受-拒绝游戏的最差平衡,没有启示原则.然而,我表明,她的问题往往比奖励相容的分配得到最大程度的缓解,而这种分配受制于新的个人理性限制,这取决于所有信仰的现状。例如,如果维持现状游戏被延迟,则减少将保持不变。",
+    "89af0b8c36a1ce86b9583b3c227d9b2d5243e9b0a61d4e80c256e6036ecee363": "Holm是否在修正新的\"Delve\"?追踪AI对ICLR文件研究设计的影响",
+    "e28b930cfba820e03f719189e77cecaed598e2380a86ed2d8132940c31caf970": "法学硕士现在协助AI研究的每一个阶段,从思想和执行到文献的搜索和写作,完全自动化的AI科学家似乎可以到达.但LLMS已经在多大程度上决定了人类研究者的选择?我们从2017年到2027年向ICLR提交的所有100K论文中提取了研究想法(问题,方法,评价),并跟踪工具包研究者如何用以解决技术挑战随时间演变.令人惊讶的是,2027年霍尔姆校正等数十年的统计技术猛增,与近期的突破如代理机一样。ưμ㼯A",
+    "ebc3dbadd803adc4634c61d9866e4886ca2f744e8a93d4019d486d4a958a8e22": "光谱残余的移动共享工具",
+    "74075952cb5c3713ee02e80d16df4a7d049eb9bbc6c98cb0b4b66770a30cf437": "Shift-share工具变量(SSIV)在经验经济学中被广泛使用.基于标准冲击的识别和推断方法允许内源性接触份额,但依赖外部冲击和在各种冲击中充分分散的总暴露。我们建议采用光谱残留方法,通过利用接触份额系统变化的大约低级结构,放宽这两项要求。该方法将仪器投射到共享矩阵中主要左单数空间的正向补充上.在适当条件下,包括",
+    "75daffcb6e535f71631141d3be86044a71067c452b60dc7a4d1aac986aacd479": "VoxWM:一个自演的Voxel世界模型",
+    "18614545c7087c1c6f96798a099d616ee9b89739288ab657575b2af483b114be": "互动世界模型努力将无限制的空间持久性、忠实编辑、自主动态和无漂流观测结合起来,因为现有的视频和组合的3D状态管道缠绕着记忆、物理和在有限制的展开内出现。我们介绍了VoxWM(自演Voxel World Model),这是一个以无约束,清晰的Global Voxel Map为唯一跨模块和跨框架状态界面为核心的脱钩范式.外部存储的定点处理 空间地址和用户交互,而独立的神经操作员 - 严格通过 di 通信",
+    "3ebadc03a64175cfd24dc8cc17a00067cc14b1032c0e2f568e5d3df6dfac5fac": "网络高效贸易自筹资金",
+    "92a28d3aab860722bfede6e12a52c38a476254e70f73ee28dc0d799b1cd52b66": "我从外部获得最低预算,用于在主要战略激励和事后参与下高效率地进行买方-卖方网络贸易。每个商人最多可以一次交易。如果交易条件已知,以其他方式是私人的,则交易是公开的。通过一个私人交易,每个伙伴的最低租金最多是盈余收益,而不是最佳公共匹配。因此,只要仅公开交易就可产生至少一半的可实现的最大盈余,总盈余就涵盖这两种租金。在几个私人交易中,不同的对子可以要求同样的收益.我证明一半的担保是自筹资金",
+    "eb4d898691e3a99af5b5719c1900127d7e4ff17b077d138a3b93eaec86805423": "关于责任的争论:在有缺陷信息的概率多剂系统中负责任",
+    "ca6cb03583ae9fd103868f0b95d1d35a032ccf118902faf18427959f70b412c5": "概率多代理系统中的责任归属并非纯粹是因果关系:两个代理人可能同样助长不良结果,但因拥有不同的信息而值得作出不同的责任判决。我们用不完善的信息来研究在同时发生的花言巧语游戏中的责任,并用代理者的感知记录来补充责任.我们把因果贡献从外部裁决者所认定的可责责性中分离开来,以适用于政策和已实现的个别行为的沙普利式反事实措施来衡量。裁决者 obs",
+    "7e1dbf27e3f534556e7d970165df0abaa1cb32d142a6d26269cf56c7df2a4ea6": "异步性和序列依赖性下的交互式固定效应模型的靴子推论",
+    "d05ff49d1f78041cdf611c819be470ea3b2926d48b07677767364ebaa64fb7fb": "我们研究线性面板模型中的靴子圈推论, 具有相互作用的固定效果在异步性和序列依赖性下。估计各种因素和装载量可导致最低方位估计器的不对称偏差。我们建立了高级别条件,在这种条件下,一个基于残余的靴子复制了最小方形估计器的有限分布,包括其可能的非零平均值。由于装配的残余物与估计因素呈正对角,因此,每个个体的单一野靴倍数不能复制非零时间偏差。我们提议个人内部b",
+    "6afdcb57c46e32652992449120bf52bc56e0bcf56d9dc1049d37c83c5c64691e": "通过扩散后检测实现轻量级联邦化",
+    "644510a576f7c5b949af16fa6d60d852c5db646103d5a4ea8715b9684672e45e": "联邦蒸馏通过在共享的代理数据集上交换软标签,使不同客户模式之间的协作学习成为可能。先进的方法使用密度-比例估计器来学习每个客户的数据分布并过滤出分配(OO)代理样本,增加了一个分配学习阶段,其成本随着样本数量从线性增长到立方,使资源紧张的边缘平台超载.我们提议Fed-OOD(Fed-OOD),将Hoc OOD后检测应用于代理数据,去除分配学习阶段,并通过重新使用每个数据来减少过滤费。",
+    "3ce5879383c701ff4821ab028af2ce293ad2d81ea23d2bb39419e97dc92e02de": "在共同域上量化识别权力",
+    "40633e51fc4e79451a572164c64885ba7b6fb4d2bdb3a9d66376a73171a4651f": "我们为量化假设的识别力提供了一个总体框架。特别是,我们确定两个模型共同领域所确定一组利益参数的宽度的缩小范围,即可观测变量的分布范围,无论有无假设都可以合理调整。如果且只有在假设严格减少公域中某些分布的已识别集时,最大减少量才严格为正数.如果而且只有在每家企业都这样做时,最低削减额才完全为正数。",
+    "27882981c3937476902cd409070bf1f6ff5c58698276440280f0c3747fa53da1": "当然合理?LLM 不确定的量化可以在战略游戏中揭示",
+    "03bccf4181dfcf5efddf9e20a76e8d09d387045e55fe30f8323ffc6146536c6d": "大型语言模型(LLMs)越来越多地在最佳行动取决于其他决策者行为的环境下做出战略决策.虽然以前的工作研究了法学硕士的战略合理性,但对于其不确定性在战略游戏中揭示的个人决定和集体结果的了解却少得多。我们评价基于自我一致性的不确定性量化方法、反射评估和9个古典游戏家庭和5个开放重量的LLMs的象征性概率。战略空间的自足性预测对光谱的最佳反应",
+    "3765303b53c74fc3b6300b4d858002ba2755530a812c5ef7a79567c3ac97130b": "混合融资:从第一原则到实践",
+    "7cd5b3291729637b870512e60a6766d25015fe5238a2ec43222c6fafd4babdf1": "混合融资利用公共或慈善资本改善促进可持续发展的投资的风险回报状况,并调动更多的商业融资。该专著制定了第一原则框架,用以决定何时干预是合理的,以及如何设计、定价、管理、监测和退出。它将项目和公司融资基础与发展额外性、最低减让性、资本仓设计、担保、风险分担设施、当地货币融资、调动会计和影响挂钩。",
+    "c2b3f1ec79a9eec91733767b28575ded284cd2129e6320b2c739335ce2309f87": "采购代理:将安全理由纳入编码代理",
+    "cb4b1677f4a02d0f4b1180f232bad2ab7c542638ec9c15f0a4cc7733da6a49ab": "大型语言模型(LLM)代理越来越自动化软件开发,然而功能正确的执行仍然可以引入安全漏洞.将安全审查纳入这些代理人需要反馈,支持在有限的执行预算范围内成功修复。在本文中,我们介绍了PurpAgent Harness,这是第一个将安全推理无缝地整合到编码代理中的脚手架.其主要想法是将储存库的证据转化为明确的安全义务,指导原始编码轨迹中的核查和维修。我们进一步发展",
+    "f873dc48bd82c502456ff664982801ddcae62e23e005934397fc901a0b8b7d96": "学科间分数隐藏:破坏Rao-Stirling多样性及其引用协会",
+    "b6e9cc75ed07966726b2d4a5b48d652a34b1f66f1b20161fec343424ef884b36": "一种跨学科的衡量标准能否掩盖它本意在抓住的差别?我们证明它可以。我们从Rao-Stirling多样性指数中得出一个精确的添加剂分解,用于将两种类型的知识库分为专题多样性、方法多样性、方法-领域多样性、分布相互作用术语和跨边缘多样性术语。因为这些成分与总数完全相加,仅使用常规指数就对其有结果的关联施加了平等限制,这种限制可以测试.我们把分解法应用到245,66",
+    "df411c96dd734c24ff65994bde069d0da5a4253b196c052600e8aff879c23310": "关于他们,没有他们:了解基于LLM的对话代理人中的第三方隐私",
+    "ae200cb42493fd863e573e065aaa9c2babc4acd66957ddbcbc3a1e15594675b2": "与基于大语言模型的对话代理(CAS)的互动经常参考没有提交请求,可能不知道互动发生的人.我们称这些人为对话第三方。为了能够系统地研究现金转拨方案在信息中如何和为什么被引用给现金转拨方案,我们引入了DRIP这一分类法,将现金转拨方案的相关信息按四个方面分类:域(请求的社会背景,例如法律或财务),参考(所讨论的现金转拨方案的类型,例如,命名的其他),可识别性(如何容易地确定现金转拨方案,例如,",
+    "9137c3178c60ffa9226cfedca7978003ad218a66cabe39400169f8992135a9f0": "更正:递归优惠、相对厌恶和不确定性的暂时解决",
+    "657aa614eaf884c399a4511085e76b9de83ea0ef7ea0a6d4aecab169558bea54": "Stanca(2026年)认为,递归偏好意味着,当它们表现出对及早解决不确定性的统一偏好时,它们就具有相对规避风险的倾向,而它们的风险调整并没有减少。我们用Epstein-Zin的偏好和彩票提供一个反例,有三种可能的消费水平.从i. d.彩票,我们采用两个互相关增的转换方式,在每个期间保持消费的边际分布.前者降低效用,而后者提高效用,这违反了相关性的厌恶。同样的彩票还有sh",
+    "ceb006f75a90f1ffea9c5415448d3d1b60fb863cd7aa7cd23c3b6a2a25794917": "ReSyst:模型-不可知的系统编码推论与通用的Reed-Solomon解码",
+    "aa9e5ab8d0da5b06c22eb1a0ee228ef98dcf0d6578e3c6a06e7469388cdba733": "预测服务系统必须及时返回准确的预测,尽管工人可能会从硬件故障或恶意行为中疏导或返回错误的预测.复制品可以容忍S$stragglers和Byzantine这样的工人,每次查询的复制品为$S+2E+1美元.编码推论通过发送查询组合来节省工人,但对于非线性模型,组合上的预测可以与相同的组合预测有所不同.两种方法解决这种编码不匹配.学习到的对等模式(ParM)大约是这些组合,但必须每个部署的单位接受培训",
+    "e5fc7f2c090a4f32a0d8c7096d599bc9b64c50ad843ead68b5cf9f68a2f08b2f": "改进双边贸易储备的买方-经营者福利准则",
+    "b56a50c977b92ab653613f02749d36cc5492dc69f9080749307f4f94260f9a9f": "在双边贸易中,最好的固定价格保证了最佳社会福利的0.738左右,任何固定价格都不能做得更好.Dobzinski和Shaulker(2026年)表明,另一种简单的机制战胜了这一障碍:买方提出取用或放行报价,但不能低于储备价格;有些储备总是保证0.746的最佳福利.买主要付多少押金?我们显示,答案在0.784至0.8016之间;以前已知的界限为0.746和0.8883。对于下限,我们把一个买家的福利 置于许多储备之下",
+    "f66a1828564d19b7403d51875aeaa45d27f3576f1a144f5c61a6a2b6e67abff8": "LLM辩论者是否提到改变答案的选票?",
+    "08bb13e264823bd6f735342bf9ffe967026008bd0ec1e0eb75a6ab41ba498d47": "当一个语言模型改变自己对哪个论点更具有说服力的想法时,它的解释是否提到摇动它的选票?3份模型判断了499对辩证对各1对.二比一分裂后,我们以选票8次重播异议者的决定,没有选票的8次.当我们隐藏投票时开关相对减少,估计需要信息的最低份额。在三种模型中,即使我们问是什么促使了这个傻瓜,但用检测到的对等参考,这种约束超过了解释的比例17.7-32.1个百分点。",
+    "33ea0e975e44ad633d7675b1faad67bdd5c27d4ff747723a3ac6e89bd80ce967": "通过 Matroid 延展的优异性",
+    "12b7a3e4c8b7fd5854a30005d13066c526a805f573bb9b4c0750e853e2a2f614": "我们引入了子体延展作为匹配理论的新分析工具.通过使用这一工具,我们提供了另一种证据,以证明S\\'onmez和Yenmez(2022年)的优异水平选择规则是优异的。",
+    "90fa7960b9baca32e203620413074e5cfe364f151dd79f77f34f500856b77a49": "动画世界",
+    "5f37f7f7cee2c351bf21893d1a9fe847f4cf6ee513ddc9758533229ff4c384cb": "更深入地预览艺术家如何利用AI来创作和完善完全可编辑的动画."
   },
   "articles": {
     "https://blog.cloudflare.com/clef-decision-models/": {
@@ -38785,6 +38855,260 @@
       "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-15.jpg",
       "kind": "原文配图",
       "imageSourceUrl": "https://www.qbitai.com/2026/12/518900.html"
+    },
+    "https://w2solo.com/topics/8926": {
+      "checkedAt": "2026-12-23T17:12:08.503005+00:00",
+      "description": "",
+      "image": "https://indiehackers-1251406926.cos.ap-chengdu.myqcloud.com/hackers/7cl3u.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://w2solo.com/topics/8926"
+    },
+    "https://arxiv.org/abs/2612.37700": {
+      "checkedAt": "2026-12-23T17:12:08.503005+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.37700"
+    },
+    "https://w2solo.com/topics/8925": {
+      "checkedAt": "2026-12-23T17:12:08.503005+00:00",
+      "description": "",
+      "image": "https://indiehackers-1251406926.cos.ap-chengdu.myqcloud.com/hackers/7cl3u.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://w2solo.com/topics/8925"
+    },
+    "https://arxiv.org/abs/2612.37594": {
+      "checkedAt": "2026-12-23T17:12:08.503005+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.37594v1/Figures/mean_vs_dist_test.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.37594"
+    },
+    "https://w2solo.com/topics/8924": {
+      "checkedAt": "2026-12-23T17:12:08.503005+00:00",
+      "description": "",
+      "image": "https://indiehackers-1251406926.cos.ap-chengdu.myqcloud.com/hackers/7cl3u.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://w2solo.com/topics/8924"
+    },
+    "https://arxiv.org/abs/2612.37567": {
+      "checkedAt": "2026-12-23T17:12:08.503005+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.37567v1/Figures/fig_1_validation_overlap_main.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.37567"
+    },
+    "https://www.qbitai.com/2026/12/519073.html": {
+      "checkedAt": "2026-12-23T17:12:08.503005+00:00",
+      "description": "从数据基座到统一训练，让具身模型更快跑起来",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-16.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/519073.html"
+    },
+    "https://decohack.com/producthunt-daily-2026-12-23/": {
+      "checkedAt": "2026-12-23T17:12:08.503005+00:00",
+      "description": "Shop Honestly：在你购物的地方，看到真实的社交媒体评价。；Claude Opus 5.6：Anthropic推出了新的模型，用于编码、设计和3D构建。；Recupra：找回因空缺时段而损失的诊所收入；Tinct AI：相同的广告，更多的转化。Tinct帮助你搭建网页。；MotionUIKit：设计工程师的眼光是你的AI助手所缺乏的。",
+      "image": "https://decohack.com/producthunt-daily-2026-12-23/opengraph-image?f8ffb0d666431a57",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://decohack.com/producthunt-daily-2026-12-23/"
+    },
+    "https://arxiv.org/abs/2612.37550": {
+      "checkedAt": "2026-12-23T17:12:08.503005+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.37550"
+    },
+    "https://arxiv.org/abs/2612.37459": {
+      "checkedAt": "2026-12-23T17:12:08.503005+00:00",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "https://www.ithome.com/1/046/558.htm": {
+      "checkedAt": "2026-12-23T17:12:08.503005+00:00",
+      "description": "英伟达今年大幅强化了其投资策略，不仅为人工智能基础设施项目提供财务担保，还在 2026 年投入了至少 700 亿美元，主要投向处于 AI 热潮中的企业。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/046/558.htm"
+    },
+    "https://arxiv.org/abs/2612.37441": {
+      "checkedAt": "2026-12-23T17:12:08.503005+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.37441v1/FIGB_article_counts.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.37441"
+    },
+    "https://arxiv.org/abs/2612.37404": {
+      "checkedAt": "2026-12-23T17:12:08.503005+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.37404"
+    },
+    "https://www.qbitai.com/2026/12/519067.html": {
+      "checkedAt": "2026-12-23T17:12:08.503005+00:00",
+      "description": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/966089072a144d132f270e6675e0185f.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/519067.html"
+    },
+    "https://arxiv.org/abs/2612.37235": {
+      "checkedAt": "2026-12-23T17:12:08.503005+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.37235"
+    },
+    "https://arxiv.org/abs/2612.37735": {
+      "checkedAt": "2026-12-23T17:12:08.503005+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.37735v1/figures/Bias_Journal_Figure_1_800dpi.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.37735"
+    },
+    "https://arxiv.org/abs/2612.37137": {
+      "checkedAt": "2026-12-23T17:12:08.503005+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.37137"
+    },
+    "https://arxiv.org/abs/2612.37731": {
+      "checkedAt": "2026-12-23T17:12:08.503005+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.37731"
+    },
+    "https://arxiv.org/abs/2612.36886": {
+      "checkedAt": "2026-12-23T17:12:08.503005+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.36886"
+    },
+    "https://arxiv.org/abs/2612.37726": {
+      "checkedAt": "2026-12-23T17:12:08.503005+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.37726v1/excess_tools_selection_2027.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.37726"
+    },
+    "https://arxiv.org/abs/2612.36073": {
+      "checkedAt": "2026-12-23T17:12:08.503005+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.36073"
+    },
+    "https://arxiv.org/abs/2612.37697": {
+      "checkedAt": "2026-12-23T17:12:08.503005+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.37697v1/fig1_teaser.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.37697"
+    },
+    "https://arxiv.org/abs/2612.36011": {
+      "checkedAt": "2026-12-23T17:12:08.503005+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.36011"
+    },
+    "https://arxiv.org/abs/2612.37674": {
+      "checkedAt": "2026-12-23T17:12:08.503005+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.37674"
+    },
+    "https://arxiv.org/abs/2612.35935": {
+      "checkedAt": "2026-12-23T17:12:08.503005+00:00",
+      "error": "Article HTML too large"
+    },
+    "https://arxiv.org/abs/2612.37660": {
+      "checkedAt": "2026-12-23T17:12:08.503005+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.37660v1/Fed-OOD_a.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.37660"
+    },
+    "https://arxiv.org/abs/2612.35819": {
+      "checkedAt": "2026-12-23T17:12:08.503005+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.35819v1/conditional_RTE_profile_preview.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.35819"
+    },
+    "https://arxiv.org/abs/2612.37656": {
+      "checkedAt": "2026-12-23T17:12:08.503005+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.37656"
+    },
+    "https://arxiv.org/abs/2612.35568": {
+      "checkedAt": "2026-12-23T17:12:08.503005+00:00",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "https://arxiv.org/abs/2612.37651": {
+      "checkedAt": "2026-12-23T17:12:08.503005+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.37651"
+    },
+    "https://arxiv.org/abs/2612.35564": {
+      "checkedAt": "2026-12-23T17:12:08.503005+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.35564v1/fig4_coef_heatmap.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.35564"
+    },
+    "https://arxiv.org/abs/2612.37647": {
+      "checkedAt": "2026-12-23T17:12:08.503005+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.37647v1/First_Page_Figure_flat.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.37647"
+    },
+    "https://arxiv.org/abs/2612.16969": {
+      "checkedAt": "2026-12-23T17:12:08.503005+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.16969"
+    },
+    "https://arxiv.org/abs/2612.37644": {
+      "checkedAt": "2026-12-23T17:12:08.503005+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.37644"
+    },
+    "https://arxiv.org/abs/2612.03036": {
+      "checkedAt": "2026-12-23T17:12:08.503005+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.03036"
+    },
+    "https://arxiv.org/abs/2612.37633": {
+      "checkedAt": "2026-12-23T17:12:08.503005+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.37633"
+    },
+    "https://arxiv.org/abs/2611.39883": {
+      "checkedAt": "2026-12-23T17:12:08.503005+00:00",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "https://openai.com/index/animating-worlds": {
+      "checkedAt": "2026-12-23T17:12:08.503005+00:00",
+      "description": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://openai.com/index/animating-worlds"
     }
   }
 }
