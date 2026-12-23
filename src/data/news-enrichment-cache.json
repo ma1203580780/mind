@@ -38722,6 +38722,69 @@
       "image": "https://images.ctfassets.net/kftzwdyauwt9/5ji75NZ735JMfLrwVB0NE6/bad88d6bd802f6ddcbd2ab011268cef3/canada-office-social.png?w=1600&h=900&fit=fill",
       "kind": "原文封面",
       "imageSourceUrl": "https://openai.com/index/opening-an-openai-office-in-canada"
+    },
+    "https://www.v2ex.com/t/1266948": {
+      "checkedAt": "2026-12-23T08:41:52.241622+00:00",
+      "description": "独立开发者 👨‍💻 - @vulgur - # 2026，1214～1220这周只在工作室完整工作了两天 ，什么 token，什么重置，什么新模型，什么新技术，什么新平台，一周要闻我是什么都没闻到。所以本期的周记内容几乎没什么好",
+      "image": "https://i.v2ex.co/wq2q97Krl.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.v2ex.com/t/1266948"
+    },
+    "https://www.ithome.com/1/046/234.htm": {
+      "checkedAt": "2026-12-23T08:41:52.241622+00:00",
+      "description": "中国互联网络信息中心（CNNIC）今天（23 日）发布第 58 次《中国互联网络发展状况统计报告》。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/046/234.htm"
+    },
+    "https://www.qbitai.com/2026/12/519046.html": {
+      "checkedAt": "2026-12-23T08:41:52.241622+00:00",
+      "description": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/38ee2bac755b9e53dd8e1612c0b6c91e.webp",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/519046.html"
+    },
+    "https://www.qbitai.com/2026/12/519021.html": {
+      "checkedAt": "2026-12-23T08:41:52.241622+00:00",
+      "description": "李开复2027最新AI认知分享。",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/405f3c2f0852765b0fa2bb936b607c52.webp",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/519021.html"
+    },
+    "https://www.qbitai.com/2026/12/518985.html": {
+      "checkedAt": "2026-12-23T08:41:52.241622+00:00",
+      "description": "",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/523b5390c1e3c79db7a14b9b161fc455.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/518985.html"
+    },
+    "https://www.qbitai.com/2026/12/518952.html": {
+      "checkedAt": "2026-12-23T08:41:52.241622+00:00",
+      "description": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/a517c051eea45a6bbfa23bc832277296.webp",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/518952.html"
+    },
+    "https://www.qbitai.com/2026/12/518946.html": {
+      "checkedAt": "2026-12-23T08:41:52.241622+00:00",
+      "description": "虚拟细胞研发的新药正式进入人体试验阶段。",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/d79000eb322f17b441864142630bc1f7.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/518946.html"
+    },
+    "https://www.qbitai.com/2026/12/518942.html": {
+      "checkedAt": "2026-12-23T08:41:52.241622+00:00",
+      "description": "摩尔线程将于12月29日至30日在北京举行MUSA开发者大会",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/045528b0893146e86bdf15d0902d4bcb.jpeg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/518942.html"
+    },
+    "https://www.qbitai.com/2026/12/518900.html": {
+      "checkedAt": "2026-12-23T08:41:52.241622+00:00",
+      "description": "“已经一年没手写代码了”",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-15.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/518900.html"
     }
   }
 }
