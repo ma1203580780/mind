@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-22T14:36:35.662867+00:00",
-  "newItems": 16,
-  "issueDate": "2026-12-22",
-  "totalItems": 91,
+  "checkedAt": "2026-12-23T00:43:30.552981+00:00",
+  "newItems": 70,
+  "issueDate": "2026-12-23",
+  "totalItems": 70,
   "sources": [
     {
       "id": "openai",
@@ -11,8 +11,8 @@
       "domain": "AI",
       "language": "en",
       "ok": true,
-      "items": 1487,
-      "sha256": "13fcc1f3a6eaba8ea3b292c995aa7cf019a69748093134340e59caaa3855b996"
+      "items": 1490,
+      "sha256": "4b08eccca7b4ac5b79d449cc865844095f798f3d52378db93962f6064c4d3ed3"
     },
     {
       "id": "huggingface",
@@ -122,7 +122,7 @@
       "language": "en",
       "ok": true,
       "items": 10,
-      "sha256": "8015e464c8fba5d73e9a7786dbb36073682a15e7dd9ea65dfa49d5d8aa0b8db6"
+      "sha256": "fefa06e1cea17148834efee84ac79ed49f252875499f86beec7dee0f2326e0f3"
     },
     {
       "id": "ollama",
@@ -142,7 +142,7 @@
       "language": "en",
       "ok": true,
       "items": 10,
-      "sha256": "dfdd96bf7674a741a3bb0090ebf760ce62da7ed3e51fc8ea0aaa499d36f873b2"
+      "sha256": "902e5d5fe99898121bccc35ac428eaa750a80717105e8359780e8e9866d9219a"
     },
     {
       "id": "sglang",
@@ -162,7 +162,7 @@
       "language": "zh",
       "ok": true,
       "items": 10,
-      "sha256": "89fb4c953304274001be838e328b11d091ae8c3aa7f27345671a464b0928b6b0"
+      "sha256": "11ee6b5f4e31168fd36d4cca960c041a81cd2af25c6ef2eef59f4f1ca820c865"
     },
     {
       "id": "ithome-ai",
@@ -172,7 +172,7 @@
       "language": "zh",
       "ok": true,
       "items": 60,
-      "sha256": "9ec64525aa9c97850e9be6568a92a457716a71e848cf3c8a3b2a60b15d53ff22"
+      "sha256": "8080d88806ddddef74a8d96a37054f4d29cfca820076a980fbd8c3c5b392ce2e"
     },
     {
       "id": "eeo",
@@ -181,8 +181,8 @@
       "domain": "经济",
       "language": "zh",
       "ok": true,
-      "items": 3,
-      "sha256": "e7e392e5577e3153a47053bade2b9cb56344de170f4f6f2d2d899546b0e44fb3"
+      "items": 2,
+      "sha256": "255227af5dc73d179df8a148e14315a08165bfb0c95126db1d309c7b16422857"
     },
     {
       "id": "startups-rest",
@@ -212,7 +212,7 @@
       "language": "en",
       "ok": true,
       "items": 40,
-      "sha256": "eb2ea15767462dd9f844d2bc19401d1660650638ff9e6a13bec3bb09801b569e"
+      "sha256": "bbd740886552d8a3c7aebd0d201dd87195f29b5ef7c38b73201790542456abbc"
     },
     {
       "id": "colossal",
@@ -222,7 +222,7 @@
       "language": "en",
       "ok": true,
       "items": 10,
-      "sha256": "e4fa9d80feb6acfcb71c63e003679c7ab3a4d8412b3ec57aa7103026ca9956a8"
+      "sha256": "fe0db0694017362292f1d7faeefbedd95a94868f9b5a5be4a486620c9ef58b28"
     },
     {
       "id": "buffer",
@@ -252,7 +252,7 @@
       "language": "en",
       "ok": true,
       "items": 15,
-      "sha256": "b2f3a3c6c0bac008f7a5f53bf768c18c68c73db30eea944b3b9e322f635044a9"
+      "sha256": "b934575b136bdba083a3f7387973bc91f55053c80918fccb49ef33890f3d9c6c"
     },
     {
       "id": "github-blog-ai",
@@ -262,7 +262,7 @@
       "language": "en",
       "ok": true,
       "items": 10,
-      "sha256": "fa579b1137188c776be530012dad684f16c43073b173523a089c878a1ad50300"
+      "sha256": "7c29fe0b628c148266d450d93c1aeb8a72086d62690c2bb001029a54f8e9260f"
     },
     {
       "id": "toodaylab",
@@ -272,7 +272,7 @@
       "language": "zh",
       "ok": true,
       "items": 20,
-      "sha256": "b7901fa57b404e4e2e9e3abbc94aa67f14e1eb8560004def307f64048ade3a39"
+      "sha256": "22a2b0bf7f495f19306c1f68f8ee586b98fcf79af495e52a9dc32006e0e2f952"
     },
     {
       "id": "woshipm-design",
@@ -292,7 +292,7 @@
       "language": "zh",
       "ok": true,
       "items": 10,
-      "sha256": "a98aeae8becf01eb1fa02c6f0b543fb32954823b5bd9f994d806d1eb494e64b4"
+      "sha256": "d8e03967e577d38eeaa7b521c2e33b9383ba1e1921f80df6614b7c877c3f0394"
     },
     {
       "id": "ezindie",
@@ -302,7 +302,7 @@
       "language": "zh",
       "ok": true,
       "items": 13,
-      "sha256": "360e54d65ee007c7a24067ddd375c1f2c7e3d855eb3d5faaf018c1110ad041ec"
+      "sha256": "533d3894264d4373e6cd789d77e068f65966e96f5cd1a2528d4f14c2621518ce"
     },
     {
       "id": "v2ex-isv",
@@ -312,7 +312,7 @@
       "language": "zh",
       "ok": true,
       "items": 50,
-      "sha256": "989baea7c9e297671984bb4406235907d443e73a33ae3edcdfb7da26e57874bc"
+      "sha256": "fd2893a1ce8c0a3576ed0541b3e56c1c3bdb4ae8ec79b9cceb0d2f22c0f7b9a9"
     },
     {
       "id": "solo",
@@ -322,7 +322,7 @@
       "language": "zh",
       "ok": true,
       "items": 200,
-      "sha256": "5db5995c4cba571bff2356c8c8aa519283c4f70b2fa143801462b3b438e47b61"
+      "sha256": "9f6dcb92a1a6c776f953f94161ad9c30ebe0f66a2818b5b3da8cb71568defe78"
     },
     {
       "id": "w2solo",
@@ -332,7 +332,7 @@
       "language": "zh",
       "ok": true,
       "items": 20,
-      "sha256": "da869398e1438164c16232f51a477ba59c14ce3c31fb6537141ac414c11e42ea"
+      "sha256": "3a42d7ffc6981a23d68af6291d50933c3cf8481bb806e0a820db3a20864f6acb"
     },
     {
       "id": "decohack",
@@ -342,7 +342,7 @@
       "language": "zh",
       "ok": true,
       "items": 40,
-      "sha256": "8628cabc53a8602d80fa08fae0dcd0583cda1f55677c7480b2eeff29f9e234c1"
+      "sha256": "6b98af05cf40e8b6a4a4ad5f5328f8f11b736431ebf69b8984c9a48074ed4c9f"
     },
     {
       "id": "microconf",
@@ -422,7 +422,7 @@
       "language": "en",
       "ok": true,
       "items": 10,
-      "sha256": "d5266c36ae36d8efe5282f15ecae8cb4cd2cbe7e00e3065398a5b0da501457cf"
+      "sha256": "83ef825d3d2ed2ffee3da33151697951f124ccfab519574c25a1d6bf0a0fc4b8"
     },
     {
       "id": "baymard",
@@ -432,7 +432,7 @@
       "language": "en",
       "ok": true,
       "items": 50,
-      "sha256": "191e97d5687fb6513f59e9b448b2f93a643e99ca6173418a48a81ba460f1f865"
+      "sha256": "cf91721de775a54ebe188c54a6956dc8471fbc41750a14662680f7d6273d3a8b"
     },
     {
       "id": "lenny",
@@ -442,7 +442,7 @@
       "language": "en",
       "ok": true,
       "items": 20,
-      "sha256": "c740d9b9d7aafd25a909eb630b3a6650fdf70843419011c374aa5b84deb8cabd"
+      "sha256": "a8c7582fb384528d9e61c9d572cc0d5e3e0792f445206850c89261e573e1a30e"
     },
     {
       "id": "svpg",
@@ -462,7 +462,7 @@
       "language": "en",
       "ok": true,
       "items": 10,
-      "sha256": "87c8828b2fa1edb44b75702cdfa91a4a1adacad1756a1cd4dd4b8d251fca90c9"
+      "sha256": "700667dd7379c47d2f5c9cc6a30c2d3ce78df2b6d058b8a564f2125c712c3126"
     },
     {
       "id": "intercom",
@@ -476,12 +476,12 @@
     }
   ],
   "enrichment": {
-    "checkedAt": "2026-12-22T14:36:43.827821+00:00",
+    "checkedAt": "2026-12-23T00:43:37.533617+00:00",
     "translationModel": "argos-en-zh-1.9-ct2-v1",
-    "translated": 96,
-    "english": 96,
-    "images": 160,
-    "stories": 244,
+    "translated": 137,
+    "english": 137,
+    "images": 167,
+    "stories": 264,
     "error": null
   }
 }
