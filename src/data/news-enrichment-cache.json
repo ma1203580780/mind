@@ -7375,7 +7375,14 @@
     "415b4dcc1271ea3a8587fcc10a5db60e6b2a19108ecc6eb61eb1b6d4b208d78c": "那一年AI让我们重新思考设计师们到底做了什么",
     "75f2fd0dd9fc94f92c2b007d811f53b2b19e8b287ccc3601f55b44ddafa848d3": "诚实地回顾一年的智能界面,工艺的意外回归,不断变化的就业市场,以及所有设计师走向2027年的意义.每年12月, Spotify都提醒我们,这需要像我们聆听历史一样普通的东西,我们发现那些被遗忘的艺术家,在今年的节目中,",
     "adbef5fc9b155c1e77aedec3df453f4fc25dc3888a1e9b595a8deaa384a84b51": "另一个机器的音网",
-    "b4ef4dad7d0a1c99581f87a84163bef799a312de5ce0db83b1e641f2120ade60": "OpenAI调查AI代理团队中出乎意料的创意和社会行为,并探索对调和控制的影响."
+    "b4ef4dad7d0a1c99581f87a84163bef799a312de5ce0db83b1e641f2120ade60": "OpenAI调查AI代理团队中出乎意料的创意和社会行为,并探索对调和控制的影响.",
+    "6847eeaa6fbb6c35f5b69ac09a38aa06ef7d610904e443a5a4aa737b427c575a": "v. 3.6.0rc2 维基月球",
+    "5e6976f0079452148833d28ca59704ff2c9f1c017204e698e6958134b85c4c3a": "[Bugfix][MiniMax-M3]春克热心的视觉塔向前去将峰顶绑入一...",
+    "e3b1a8f04d5c84a9ee35d9540263a38d006052d7086bfbff3712480d12ccf329": "Claude Code 的创造者只是他实际上如何使用它",
+    "0c832d2b77d6a449a89b7287cbf2e3daf651d6700782894c21b12ae12033b969": "克劳德法典的创造者鲍里斯·切尔尼(Boris Cherny)最近分享了一套关于他如何充分利用克劳德法典的精华小说.在 UX 星球上继续读取 。“",
+    "47ac4d7e2346d5d7fbea48c5bd12b22c1fc7adb26f85aa37d18cab84dcfbbd4a": "够谁好?",
+    "dd61aecacd589b2acbc61aa70a834e94877c63208493f69d7ff9a0ddc7618adf": "我们通常根据自己的限制来衡量。人们用工作来衡量它 与他们以前拥有的。旧窗台,我换掉前 把它剥了一半几个月前我换了公寓的窗台我买了个锯子和一个沙子机我花了好几个小时 最终我很满意虽然并不完美,当我用一些硅酮来封住树枝和墙之间的空隙时,一滴倒在了墙上.我试图用我的手指快速地清理它,我用它来打",
+    "c3623ee720f32f65636b75d11964c5f940baad37ab1a85e3628a4c01fa1f5b44": "伊莎贝尔·施纳贝尔:对法兰克福·阿尔热梅内·泽通的采访"
   },
   "articles": {
     "https://blog.cloudflare.com/clef-decision-models/": {
@@ -39194,6 +39201,41 @@
     "https://openai.com/index/surprising-agent-behavior-in-eim1": {
       "checkedAt": "2026-12-24T05:55:31.660446+00:00",
       "error": "Article HTML too large"
+    },
+    "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc2": {
+      "checkedAt": "2026-12-24T13:42:26.063483+00:00",
+      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs - Release v0.36.0rc2 · vllm-project/vllm",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc2"
+    },
+    "https://www.eeo.com.cn/2026/1224/1139080.shtml": {
+      "checkedAt": "2026-12-24T13:42:26.063483+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/2D8CA280BFC63F0CA888FB22F945DB20.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1224/1139080.shtml"
+    },
+    "https://www.eeo.com.cn/2026/1224/1139079.shtml": {
+      "checkedAt": "2026-12-24T13:42:26.063483+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/2D8CA280BFC63F0CA888FB22F945DB20.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1224/1139079.shtml"
+    },
+    "https://www.eeo.com.cn/2026/1224/1139066.shtml": {
+      "checkedAt": "2026-12-24T13:42:26.063483+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/2D8CA280BFC63F0CA888FB22F945DB20.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1224/1139066.shtml"
+    },
+    "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html": {
+      "checkedAt": "2026-12-24T13:42:26.063483+00:00",
+      "description": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+      "image": "https://www.ecb.europa.eu/paym/financial-stability/html/index/fsr_1000x750.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html"
     }
   }
 }
