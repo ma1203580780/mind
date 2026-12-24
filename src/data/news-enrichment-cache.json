@@ -7364,7 +7364,18 @@
     "33ea0e975e44ad633d7675b1faad67bdd5c27d4ff747723a3ac6e89bd80ce967": "通过 Matroid 延展的优异性",
     "12b7a3e4c8b7fd5854a30005d13066c526a805f573bb9b4c0750e853e2a2f614": "我们引入了子体延展作为匹配理论的新分析工具.通过使用这一工具,我们提供了另一种证据,以证明S\\'onmez和Yenmez(2022年)的优异水平选择规则是优异的。",
     "90fa7960b9baca32e203620413074e5cfe364f151dd79f77f34f500856b77a49": "动画世界",
-    "5f37f7f7cee2c351bf21893d1a9fe847f4cf6ee513ddc9758533229ff4c384cb": "更深入地预览艺术家如何利用AI来创作和完善完全可编辑的动画."
+    "5f37f7f7cee2c351bf21893d1a9fe847f4cf6ee513ddc9758533229ff4c384cb": "更深入地预览艺术家如何利用AI来创作和完善完全可编辑的动画.",
+    "bf09982675f5ec3a4af8962b2f70986e8f5d285c99b529f1ff0d26df8c76bd8b": "LLM 编码代理可以协助编译器错误代码测试,其中一个没有未定义行为的决定性C程序会在 -O0 和 -O3 上打印不同的输出.然而,天真的CPU卸载暴露了一个尖锐的吞吐量悖论:它大幅削减了象征性成本,提高了候选量3.6x,但发现的明显有效的错误比独立Claude代码要少,因为有效性从68%下降到22%。我们显示,这个悖论的出现是因为昂贵的LLMs在CPU执行时能动态地编写新的生成器,而CPU执行仍然是一个重要的检查,其反馈很少,延迟,用未定义的behavi发出噪音.",
+    "c516b3d53080818e2bb9d33e70a1faf032f1fa4296faca376754a3e2556c4e6e": "v0.40.26 (韩语).",
+    "ac7c15bceea267d81cfd4a10ad84ba52385f7702febf93885648882550dd2fcc": "改变的mlxrunner : 由@jmorganca在#20734 openai 中从主机内存压力中隔离评分抓取缓存测试 : 由@jmorganca在#20733 parsers 中按项目对缓冲流回覆 API 文本和推理 : 由@jmorganca在#20728 openai 中保存明确的 Glimer 调用到未宣布的工具 : 接受@ milennalim在#20595 Docs 中的空白工具调用参数 : 由@ ParthSareen在#20763 nemochonk 中澄清云模型认证 : 由@ jaingaurav在#20663中地址审查后续整合:由@jaingaurav在#20726mlxrunner中为文本和OCR测试提供再利用设置VisionModel:拒绝 CUDA启动 w",
+    "a00da0c4a342081efb1c2ffe55526612074f1c1f9c8da91486d29e75b2ff316e": "Pinafo& Pluvinage 将礼拜堂变成空气和颜色的传输中心",
+    "c522a3149302e71c9d0b333e94eb4b8d9a96ff229a4f803163a1125aa343d2c5": "一排7个同步的自动马塔装置在空气中挥动长长,双色的丝片.",
+    "ec332b5a7a9296867ee24677ff178fa81d91545a97615df99494ffedd5798f23": "v0.40.26-rc0 (韩语).",
+    "6e109153d9644d042d307f6e2ae8689ca55dfd542acf124ff8c7e8335fe52606": "parers: Muse Glimer 工具调用的新改进版 (# 20855)",
+    "415b4dcc1271ea3a8587fcc10a5db60e6b2a19108ecc6eb61eb1b6d4b208d78c": "那一年AI让我们重新思考设计师们到底做了什么",
+    "75f2fd0dd9fc94f92c2b007d811f53b2b19e8b287ccc3601f55b44ddafa848d3": "诚实地回顾一年的智能界面,工艺的意外回归,不断变化的就业市场,以及所有设计师走向2027年的意义.每年12月, Spotify都提醒我们,这需要像我们聆听历史一样普通的东西,我们发现那些被遗忘的艺术家,在今年的节目中,",
+    "adbef5fc9b155c1e77aedec3df453f4fc25dc3888a1e9b595a8deaa384a84b51": "另一个机器的音网",
+    "b4ef4dad7d0a1c99581f87a84163bef799a312de5ce0db83b1e641f2120ade60": "OpenAI调查AI代理团队中出乎意料的创意和社会行为,并探索对调和控制的影响."
   },
   "articles": {
     "https://blog.cloudflare.com/clef-decision-models/": {
@@ -39109,6 +39120,80 @@
       "image": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill",
       "kind": "原文封面",
       "imageSourceUrl": "https://openai.com/index/animating-worlds"
+    },
+    "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1": {
+      "checkedAt": "2026-12-24T05:55:31.660446+00:00",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. - Release v0.40.26 · ollama/ollama",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1"
+    },
+    "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc0": {
+      "checkedAt": "2026-12-24T05:55:31.660446+00:00",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. - Release v0.40.26-rc0 · ollama/ollama",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc0"
+    },
+    "https://solo.xin/topic/6520": {
+      "checkedAt": "2026-12-24T05:55:31.660446+00:00",
+      "description": "远程：影游商业化策划 薪资范围：15-25K 负责互动影游 / AVG 的 H5 改编与商业化，或围绕 IP 角色做可持续更新的互动内容。两位人选可各有侧重，具体分工根据项目优先级确认。 岗位职责 和研发一起评估有授权的现有影游 / AVG，明确哪些剧情、分支和素材可以复用，哪些需要重做，梳理 H5 改编范围，推动产…",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://solo.xin/topic/6520"
+    },
+    "https://www.ftium4.com/ux-weekly-301.html": {
+      "checkedAt": "2026-12-24T05:55:31.660446+00:00",
+      "description": "系统的知识来源于对碎片的整理和思考，为了更好地输出系统知识，记录本周我发现的体验设计和思考，为构建系统知识做准备。",
+      "image": "https://www.ftium4.com/attachments/%E4%BD%93%E9%AA%8C%E7%A2%8E%E5%91%A8%E6%8A%A5/ux-weekly-301-cover.jpg",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://www.ftium4.com/ux-weekly-301.html"
+    },
+    "https://www.eeo.com.cn/2026/1224/1138270.shtml": {
+      "checkedAt": "2026-12-24T05:55:31.660446+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/4F989EEA18A39193B365FDC57FF73650.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1224/1138270.shtml"
+    },
+    "https://www.eeo.com.cn/2026/1224/1138226.shtml": {
+      "checkedAt": "2026-12-24T05:55:31.660446+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/4F989EEA18A39193B365FDC57FF73650.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1224/1138226.shtml"
+    },
+    "https://www.ithome.com/1/046/788.htm": {
+      "checkedAt": "2026-12-24T05:55:31.660446+00:00",
+      "description": "在纽约 QCon AI 大会上，领英、DoorDash、Honeycomb.io 分享了各自管理生产环境 AI 智能体的实践经验，涵盖权限管控、迭代优化、流程精简三大方向。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/046/788.htm"
+    },
+    "https://www.qbitai.com/2026/12/519077.html": {
+      "checkedAt": "2026-12-24T05:55:31.660446+00:00",
+      "description": "通用AI的工业化改造",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/3e623d6bb357d49c219dfa0ab5910980.gif",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/519077.html"
+    },
+    "https://www.ithome.com/1/046/660.htm": {
+      "checkedAt": "2026-12-24T05:55:31.660446+00:00",
+      "description": "彭博社昨日（12 月 23 日）发布博文，报道称在 AI 基建融资火爆背景下，引发华尔街金融两极分化，有人涨薪走上人生新巅峰、有人却饭碗难保。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/046/660.htm"
+    },
+    "https://www.ithome.com/1/046/656.htm": {
+      "checkedAt": "2026-12-24T05:55:31.660446+00:00",
+      "description": "法新社昨日（12 月 23 日）报道，越来越多的管理者开始借助 AI 与团队沟通，从撰写普通邮件到打造 AI 虚拟形象，不一而足，但这种做法正引发员工的不信任与反感。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/046/656.htm"
+    },
+    "https://openai.com/index/surprising-agent-behavior-in-eim1": {
+      "checkedAt": "2026-12-24T05:55:31.660446+00:00",
+      "error": "Article HTML too large"
     }
   }
 }
