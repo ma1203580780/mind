@@ -7382,7 +7382,70 @@
     "0c832d2b77d6a449a89b7287cbf2e3daf651d6700782894c21b12ae12033b969": "克劳德法典的创造者鲍里斯·切尔尼(Boris Cherny)最近分享了一套关于他如何充分利用克劳德法典的精华小说.在 UX 星球上继续读取 。“",
     "47ac4d7e2346d5d7fbea48c5bd12b22c1fc7adb26f85aa37d18cab84dcfbbd4a": "够谁好?",
     "dd61aecacd589b2acbc61aa70a834e94877c63208493f69d7ff9a0ddc7618adf": "我们通常根据自己的限制来衡量。人们用工作来衡量它 与他们以前拥有的。旧窗台,我换掉前 把它剥了一半几个月前我换了公寓的窗台我买了个锯子和一个沙子机我花了好几个小时 最终我很满意虽然并不完美,当我用一些硅酮来封住树枝和墙之间的空隙时,一滴倒在了墙上.我试图用我的手指快速地清理它,我用它来打",
-    "c3623ee720f32f65636b75d11964c5f940baad37ab1a85e3628a4c01fa1f5b44": "伊莎贝尔·施纳贝尔:对法兰克福·阿尔热梅内·泽通的采访"
+    "c3623ee720f32f65636b75d11964c5f940baad37ab1a85e3628a4c01fa1f5b44": "伊莎贝尔·施纳贝尔:对法兰克福·阿尔热梅内·泽通的采访",
+    "44b4d2bacee81b432eb903030c1b65faf70551e8ed065586091769733a94d93a": "当我们的工具开始思考我们时会发生什么?",
+    "68c6382b0d2620f2d8d3bd6e3f2f5c6e95f6bcb1c03757b98d76746f2255fc47": "关于我们思考的东西, 思想产生的条件, 以及我们可能成为的创造者。继续阅读 UX 集体",
+    "5b297fe01ce9feb5a73bb42c8baed12cdc7c8971acd5c8562755277d0e4c3081": "围攻克里利翁",
+    "607b82b4a446f44bb3f232b92c08fcce114bdedda8ba26c67446baec4325b3f3": "集合游戏中的持续最佳响应动态",
+    "f00b52e019f382decb79d190a79ce7795075ea4563b3822d5273c42e691a44cd": "我们研究集合游戏中持续最佳反应动态的趋同.每个玩家都会不断调整她的动作,以达到最佳反应.我们既考虑这些动态的标准版本,其中所有玩家都以同样的速度调整,也考虑以玩家特有的速度进行概括.为了证明趋同,我们使用五种主要技术.(一)本迪克斯森的标准为两个玩家提供了具有斯卡尔动作和独特,连续的最好反应的趋同,我们使用一个更高维度的扩展,用于玩家更多但互动有限的游戏.(二) 纳什缺口,加权总和",
+    "f05770dd24bbe35ec793a10d22b5481dd40e5ee0a4e563edab70ae2e0acc3dd2": "平面外实验和均衡选择",
+    "2e9549f6b08ae79fc79f46fbaab2310dd747bcaa71959899f8e8e312d0ac4e63": "我们研究在有限游戏中如何稳定状态的学习在纳什等离子体中选择 代理成为耐心和长寿。如果在规划视野至少保持预期寿命的固定正分时出现,则要求学习限度平衡。在没有人在任何路径上多次移动的完美信息游戏中,均衡的学习在零点回报条件下选择独特的子游戏完美结果.如果同一玩家可以多次行动,这个结论可以失败.在发出具有独立前置信念的游戏信号时,均衡的学习极限是结果等同的t",
+    "69ebed0c42e4f9609459ec7b31bd5ecb5216e069d3273ccb7b4f8ef45fd86b4d": "失踪的第一伦格:在 \" ChatGPT \" 前后从事AI-公开职业的青年工人",
+    "5bc2a70e0b79877ea1ade5157b4cdabf7bd783282b824e728684151a15bf062b": "在目前使用人工智能最多的职业中,每名35-44岁的工人中20-24岁的工人人数比2014-19年低五分之一。在无AI使用量的职业中,低6%。使用2014至2025年294个职业的公共数据,只有一个年龄组明显损失。20-24岁工人的就业率在AI暴露度较高的情况下进一步下降;在25-34岁、35-44岁和45-54岁,我看不出有明显的规律。但大部分的秋天,从多数衡量来看,都是早到的。2022年,暴露职业中的比例已经低于正常水平15%,",
+    "480d2d977abe2ff710c40392a814de7d3963e6ac83cf7fa6dd86f0724d13f6b2": "具有持续状态空间的Markov进程的流动指数",
+    "d755581e27eb284503b7a2ad8ff3ac8db69eb98304f29b8ee35f23c0106928b5": "我们提出流动指数,用于在离散的时间内观察到的、由马尔科夫过渡运营商在连续的状态空间上生成的数据,例如工人人均国内生产总值的跨国分布。指数通过其光谱表示而相关。虽然需要估算过渡操作员来计算其中一个指数,但其他指数可以直接从观察到的过渡对数中计算.陈述了大样本估计结果,使用蒙特卡洛方法研究小样本属性.指数用于研究cr 演变的流动性。",
+    "74a30b9bdd3d9b1930e0b38618f05f8a8ee6d336d843231af4c695db16539c43": "非参数性仪器变量模型中的薄弱识别",
+    "151b4cc3afa2cc39779f92a86cff03bd768b98272f7b084ead33a5d8d480e49b": "我们把非参数工具变量(NPIV)模型中的弱仪器定性为具有局部到零等值的操作器的漂移序列,并显示这与负负负问题的区别.利用这个序列,我们得出了Tikhonov正规化和截断式系列估计器的汇合率.重要的是,我们显示,短线估计器在某类分布上达到最小最大最佳汇合率,而提克霍诺夫估计器只有在不饱和时才能达到这一率。当 eigen 值 共享本地化因子 $n%\\ 2\\ delta} $时, 两者均",
+    "0332d4dafffbe9bff98747b4748f132dc06bac57c75ea4aaa69c9dfb6125833f": "可改变类型的定向治疗",
+    "64d29bb057b98813b81d0e6d5096538de573b13f7096177cf9fb6c5fd53064c3": "我研究如何将治疗目标 放在每个实验对象都有可改变的种类 并且没有治疗和治疗的 型号反应是共鸣的由于治疗供应有限,政策性规定一个主体的治疗概率取决于该主体的类型和整体类型分布.在宣布一项政策之后,但在政策实施之前,每个主题可以以一定的成本改变其类型.我描述的是,当类型改变的成本不明时,最坏情况的最佳政策。它不同于贪婪的政策,它针对那些从治疗中获利最多的种类",
+    "79310a5e898e7fcd71780b2af0255a0defc1c02797cdf65b89144e1a1053e523": "与属性匹配",
+    "d44179c987e575a53a716e26aeb1431469657c0bd2a3746f791f518f9163b287": "当公司根据工资、工时或任务等合同条款雇用多名工人时,互补性可以排除稳定的结果。然而,在许多市场中,公司并不将所有合同视为替代合同,从而保证了稳定。那么哪一种偏好能保证稳定?我们提议在实践的共同特点基础上建立一个新框架:公司按工人的属性而不是姓名来评价工人,他们的偏好在人口中一致适用。我们把这种一致性正式化为密度,一种易于在应用中核实的财产。在密度下,替代物薄弱,",
+    "3d5082af3cdb5df0a5052d5c998b9d1c6d1bb6ef4117ca4b431cf5cf10940ae1": "食品消费市场和空间聚集",
+    "a56d662e87b425ffc219db20923ffee3cf2933472593441082ccb28b33748bf8": "食品消费与最低实际需求、满足量、质量差异和替代供应方式有关。本文研究了这些属性如何在空间总体平衡中影响城市集中.家庭在不同地点购买,而企业进入当地劳动力和土地并与之竞争。在说明性经济中,最低要求将餐厅企业的计量减少65.8%,但空间集中度变化不大。零售业在餐馆承包的同时扩展.高数量束缚提高了住宅集中度,降低了就业率c",
+    "4bdc3b465c0f15be2dc25213aa6850aed1590e21212c27b29f99cbbfc982c44b": "在不确定情况下进行社会评价的确定-同等最大原则",
+    "5f70e8c277414ee4088402b07a6ac9a9ae430b4195ece1a60621d460b82bc494": "我们研究社会评价,当个人消费属于国家情况,结果不确定时。对每个人来说,我们通过询问两个州的消费水平保持不变会使她对该分配无动于衷来评估不确定的分配。这一共同水平是她具有确定性的福利。然后,我们研究一项最大原则,以最低确定性等同福利的个人优先。关于一个包含熟悉的预期效用偏好但不强加预期效用的常规非参数双态偏好域,我们显示Unani",
+    "bf4f0eda7c5feda5e0fa14c826bd34c083a23b46ae78cf4dafb678d95e50cf43": "与人类一样忙碌的代理人法:在普通工作中嵌入心理学实验",
+    "ed6198ab5c8bcdd376f3d08031ffa47559a1814f6c9637adfdc164aec9e6b1dd": "经典心理学实验越来越多地用于研究语言模型代理,但代理商可能已经从他们的训练数据中了解他们.通常的固定将实验伪装成新的任务,但代理人仍然被单独赋予这个任务,而在实际使用中,这样的请求是在其他工作的中间产生的.我们构建了一个模拟的食品交付平台,并以三种形式进行6个关于服从,符合和帮助的经典实验:原始程序,移植到平台的单独任务,以及嵌入在普通工作日的相同任务.原型为六",
+    "026be7278beb61d2d0846675838fe1e50cb13a0069e4fd007f94535dead55ee6": "协调跨政治管辖区的人类和地球系统多尺度数据集",
+    "a0a2e0507d451a026aebc756a3886db231c13855083e25868266779a674b435b": "人类和地球的结合过程跨越了嵌套地理尺度。然而,环境观测位于常规网格上,而社会经济统计则遵循随时间变化的政治边界。限于单一尺度的分析错过了国内的巨大差异,没有对齐的边界、有效的单元格和权重的跨尺度移动会产生沉默的不一致。我们介绍Matrioskale,这是一个由来自28个领域的80个公开来源的19,137个人类和地球系统指标组成的统一的多尺度数据集。主要是1850-2025年,它连接了四个",
+    "5508ee6639bd0c382d737cb33607f687c640ca6b3efc956f02f56293cdadff83": "MimicNow:通过世界示范课程在几分钟内进行大规模运动跟踪,全面完成",
+    "730ff6740405db4a69e3f9e63cc1ff6d483cd1180cefb0652ab1dbda414ff07c": "我们介绍MimicNow,一个人造运动跟踪框架, 15分钟后在一个消费的GPU上进行训练,虽然最近的追踪器覆盖了大多数运动,但全覆盖成本仍然很高:超模拟器零故障需要19.6GPU小时,而接受15分钟训练的现有方法平均在18至496个短片上仍然失败.在几分钟内关闭这些剩余故障是困难的,因为失败的片段因随机种子而异,使得重复的全图书馆物理评价太慢,也因为学习过深的世界模型退化.",
+    "fab0aa9c653915df0f9c7c13841f966a1b905af2207f0d5241d1047cf2673d50": "将其带入心脏:心血管事件后的校准、预测有效性和对存活期望的修订",
+    "7b4854ddc1ee17391a104dc77bab16f59057756955a35a7af862c9a67cfcb84d": "在每个欧洲国家,妇女比男子活得更久,但年长时报告健康状况更差。我们显示,这种健康-生存悖论延伸到生存信仰。欧洲健康、老龄和退休调查(28个国家,2004-2022年)向受访者询问,从0到100岁,是否有机会活到目标年龄。生活表显示,妇女达到这些年龄的机会比男子高9个百分点,而男子平均为63%,妇女为61%。女性的预期值比男性的寿命低10个百分点, 女性的存活率下降最大。",
+    "eaa2834258119c6319583d32524106e6c8d44f3781638eb7ea3cc5a45b6ad7d8": "Website Bench:AI Agents能否通过浏览器探索重建网站?.",
+    "c706d847ddcf69037d5a2ca0169911858d12ed97c150865f46933b6a090bb6d9": "AI特工可以简单地通过互动重建网站吗?.我们引入了Webs Bench,这是由专家建立和审查的70个完整网站的基准。在每个任务中,一个代理有16小时通过浏览器探索一个参考网站,并构建一个符合其外观和行为的离线复制品.代理可以在整个开发过程中重新浏览参考网站,但无法访问其源代码.我们利用46,916个隐藏测试来评估重建,测试内容包括页面响应、视觉忠诚度、多步骤互动以及整个重启阶段的状态持久性。横跨八面门",
+    "8ea13448436f494d50e3515aa98528fea5bcd8ae8ed4e5265238efe346bc6ca4": "大赦国际和《劳动泡泡:大规模就业兴衰的一般均衡理论》",
+    "71b8871c3fe3477c42c015b6e61812d89209a8724fd185a7cef9566a4f4ef651": "人工智能的进步使人们担心机器可能使大量工人流离失所。我们开发了一个总体平衡模型,解释自动化如何首先扩大工资就业并最终消除工资就业。自动化为雇员留下了较少的任务,但也能够帮助企业家监督更多的生产.随着生产力较高的企业扩张,一些业主可以为他人赚取更多的工作.然而,当自动化工作接近完成时,即使是大公司也需要很少的雇员。由此导致的工薪阶层人口比例的上升和下降是实验室",
+    "fa148f24ff022fae4db9e99f5f27c873e2704dd5d6c7d7e0c192263d8c048682": "帮助用户,伤害他人?在两场冲突时为有帮助和无伤害的网络代理提供现场服务基准",
+    "0513f81d7c3bafe975427c6aa6ed9cf6fcbde2d96cfdff39887896e1f310fb8b": "现在网络代理商在真实网站上为用户预订,购买,张贴,但做一个用户要求的一切都会伤害其他人.订5家餐厅给用户,做多少取决于服务,所以代理人必须遵循其经营者的政策.我们称之为这种能力可控性,现有的基准很少在现场网络服务中加以衡量.H2WA是15个英文和韩文网站的283项任务的基准,",
+    "04c5dfdcb02aca9b7d7ac5557deb9777753e347c28d2c207ce344e9c37deabd9": "后悔在自我约束下为两个世界最佳强盗设定的下限",
+    "d8333f0d18d6fa6aa6487ea35de9a9ae9077e818de03b7df2986bec0f9d182eb": "我们研究了在自我约束下对世界上最优秀的土匪的低界限对于K$军火和T$回合,这种制约要求遗憾至少是空白参数$\\Delta$乘以除固定军火以外的预期武器选择数量减去腐败水平。当损失可能取决于过去的行动时,我们证明对于中间范围为$C元的所有保险单, $\\sqrt{CS\\log(T\\Delta/C)} $ 的最小下限,其中$S=(K-1)/\\Delta$。我们的捆绑匹配\\citet{Masoudian2021} Tsallis-INF 的上界主词,直到一个常数",
+    "88ceb79db60e50522338f659222f8ce860b77158da284189fb5ea0e049bdc8dd": "通过AI-发现轨道基础为 FeMoCo 新建记录的 Variational Energy 证书",
+    "d15f60e38c17ef712a2a86966805e4ed96aaee901adbc8d507d421a653675f24": "我们要求两组AI代理将氮酶的铁-钼配合物(FeMoCo)的76轨道模型捆绑的地态能量收紧.虽然准确的能量未知,但每个试验波函数都给出了可核查的上限.一个团队发现了响应压缩,一种在密度矩阵再正常化组(DMRG)计算中选择轨道的方法.小规模DMRG选择一个参考决定因素.组合聚振幅然后引导轨道旋转并命令减少缠绕。这些轨道设定了一个新的变异记录:在债券尺寸的一半(D=9),",
+    "cc1ab47467cb0611b7a9c4067a9f256f0b6b7dfad0cb7a362672fba00f17286a": "外交领域的遗传性AI:联合国提供的证据",
+    "87bf95aa63b5f224b049b1f8e5bd2aa3ce360bd9eb0820451b9998ae25c26caf": "我们审查在联合国的外交声明中使用基因识别码的程度。从2022年到2026年,我们用两台商用AI探测器Pangram和GPTZero获得超过11 000份国家声明,并报告了三项关键调查结果。首先,在ChatGPT发布之前,探测器没有标出声明,但在2026年,它们发现有43%至53%的语句至少包含一些AI生成的文本.第二,外交官人数较少、人均收入低的国家的流行率最高,大国和共同谈判达成的索卢提的流行率最低。",
+    "82e861bed73f8a3bc0d275c3a3e2c882c6c412351e32aa65d76e017430bb12d2": "手中的信仰: 纯Tactile 对象从未知的初始位置调整方向",
+    "44b4a087799ca90c788b7c53b51de772140efd29d24a7887873bc61286c473a8": "我们研究纯粹的触觉性,有目标条件的手式方向调整:多指机器人手操纵一个物体达到预期目标,只使用联合位置和扭矩测量,没有视觉.与之前的工作不同,我们不给代理人任何关于初始对象的姿势的信息,因此它必须通过操纵来识别姿势,然后才能重新定向对象,所有这一切都不丢弃.我们的特工将一个有学识的粒子过滤器状态估计器和一个以完全粒子信念为条件的强化学习政策结合起来,两者都是从模拟经验的共同经验中联合训练出来的.代码",
+    "43cd697d517d851dfe2a23f7e42774ca770f9ad3793a1f991960b702393245a0": "用有选择性的失明AI剂进行复制和规格范围分析",
+    "261d07e049c50db1f0f552c6096d392bcc190f27f20314f0984f9d8002d0f6df": "公布的科学结论往往反映了分析同一数据的许多合理方法之一。重新分析通常向分析人员披露原始调查结果,可能影响他们的分析选择。在这里,我们使用AI的代理重新分析166项社会和行为科学的研究,只提供假设和数据.在每次研究的5个不同环节中,特工首先进行他们认为最适当的分析(Neutral),然后搜索支持(Pro)的证据,并反驳(Contra)这一假设.在5%的级别上,92%的公布结果为sigifi",
+    "f82ddde698c189ddd66080ce6a77b7054ece7ad6348be69c711186e7c0368d58": "经社部:为合并的强化专家分配能源",
+    "e1b88f2b14c0bfe2672c858c3889c73ab019f8f567c5c7186aa6b933d2306348": "模式合并提供了将多位专家合并为一个单一模式而无需再培训或增加推论成本的实用方法.然而,现有的合并方法主要是为有监督的微调而开发的,没有考虑到具有可核查奖励(RLVR)更新的强化学习的独特结构。我们显示, RLVR 任务矢量显示出两种对合并特别重要的特性:\\textit{(i)}在低精度表述下显着的痉挛性,和\\textit{(ii)}在更新专家能量方面有很大的异质性。这些特性可以做温泉",
+    "fc1124281c57e7c1a884ff0a54642ea4193c559c4d101c6e9998f442fda24e3e": "横向雇用",
+    "a93e1c5a00f13b8bab8a47854075753365a93181d104a1db4a28ef49d164ad95": "我们研究在两种不同环境下影响雇用信号的技术对劳动力市场的影响:申请人自2023年以来使用基因AI,2010年代坚决采用自动评估。我们把筛选作为游戏模式,让技术选择改变信息环境和公司内部设定的筛选政策。该模型将增强信号技术与增强信号技术区分开来,并对其对聘用的影响作出相反的预测。我们使用一个新的小组测试这一模式,将近10 000家公司的雇用过程和结果联系起来,其中包括",
+    "99f7e8137a7ad092dd0d3855401f6dced943431c28f215c6fbe2f268d980b357": "机灵之处:一个特工机灵之处",
+    "943c564e5a303b9cb8baee48f12434363a5fa719c116013503fa21562570b6b8": "从像素上行事的代理人,无论是移动机器人臂还是操作桌面应用程序,通常都是围绕一个模型在一个角色上构建的:训练有素的动作模型映射对动作的观察,或者要求每个动作都有一个基础模型.受过训练的模型技术熟练,速度快,但范围狭窄;基础模型一般但缓慢,成本高,每次行动都等待时不安全。我们介绍《哈内斯》,这是一个开放的平台,在这个平台中,人们可以把一个基础模型变成任何体现的政策。每个决定都是命令代码,然后是学习政策,然后是语言模型:模型写作progra",
+    "91c976b573fb4e0b57ba1f9e8760d7896d871f57f33b06e1ecf4caf72e5dc7cb": "敏感性家庭的点估计",
+    "af058aa088fd27fa6bfff500171af58502a60aae114a6c20561fe3db19b38e4b": "一个灵敏度家族记录了每个允许偏离识别假设时,一个标尺参数的识别间隔.我们研究这些家庭的要点报告,以便确定或部分确定基准点。对于正方形的偏差点报告,我们提议,相对于一个知道敏感度预算但在其间隔期间仍然面临不确定性的神谕而言,人口最小遗憾。由此产生的点报告使用每个间隔的中点和宽度。当中点不同时,加权平均数为两个有约束力的中点;预算相同。",
+    "7f6c0e53e8a72a225288711e1c56b0867effb751517e45f0cacbab17a4ccf36c": "马林:循环语言模型的经常性KV内存",
+    "00679dbb2e16a4d424c30e1d33084c6145cfcf5ddcdd9ca926965810f5f296ae": "预调节的循环语言模型每令牌重用共享变形金刚块,但在不带思维链(CoT)的未见的零泄漏双跳查询上实现0.0的精度.这一失败有两个瓶颈。隐藏状态从嵌入式复数的输入中退出一个循环,在位更新缺少将中间状态与提示分开的密钥值(KV)内存位.我们引入了Marlin,一个用于循环解码的无参数经常性KV内存机制.第1阶段工程隐藏状态,通过不同的软解码嵌入输入复数.第2阶段写成virt",
+    "4416d5c0f0924b6d6995a5e1feab26128635320ff9718f5e6a8df50cb1cbfd4d": "动态资源分配中的静态优化与累积肥料和摄入",
+    "bdc5bc698defedfa2e0d09e968eba345aeb0332cff0758f3bf2a808bcce539ff": "我们研究同一代理人的一再玩耍,他们的行为所得的回报随着这一行动的过去频率而下降,无论是在代理人自己的历史(fatigue)还是在人口的历史(control)中。规划者何时应该随时间而改变行动频率,而不是维持固定的组合?具有长期记忆和长期平均回报标准,没有任何战略表现优于最佳常数组合,一般不同于分散平衡组合.然而,当记忆逐渐消退时,非固定策略可以严格改善回报.混音变调也好",
+    "f273c2e6c3a24f77c46f823f5d08be34a995c3a2296e8f3bf675022dd79bfa22": "审计语言模型接受过否认其行为的培训:声明可能揭示的内容",
+    "66ffd45de02d8865388a8c704c91700d9d9cfafa39989e8a7f2115fe4f00c6de": "开发者和审计人员需要检测语言模型被训练来否认的行为.目前的审计技术通常需要促使模型生成披露文本或访问其内部激活。我们提出一种黑盒方法,不需要任何方法,我们在四个预先登记的实验中评估它。鉴于候选者隐藏行为列表,我们写一个一判决声明来描述每一个,计算模型相对于中性控制声明的符号日志概率,并应用固定规则来选择一个候选者.我们在审计Be测试过",
+    "1e9605056acef358cde842a033bbf5ae682858846faa88aea6e3364a4fd27ff0": "通用 $\\ Omega =fallow } $ - 分散集成功能",
+    "99fe7341227efc55bd326e1e669e7bd667e5357ff5b68ccd58773d032106be7b": "我们通过与非同步交换系统相关的单一交换条件,在有限整数域上引入离散整流器功能。这一总框架涵盖各种各样的不可分割的商品,并具有普遍总替代物、普遍单一改进和不可调和的需求类型的特点。我们在汇总和线性扰动下建立关闭机制,确定最高等级,并确定盈余和福利范围。分离结果产生与整数价格的竞争性平衡,并支持每一项有效的分配。一个交替的代号",
+    "ee318f1ee76b66830776203bb99ef331ef703fe7f3ba3a086bac5bc5ea633fbc": "EditRL:根据静态分析和执行反馈,使编码代理适用于专有代码",
+    "513d410459c28ce3797437dfa92a8793eb8410a928e6e7daa9e7769df277586a": "强化学习(RL)加上执行反馈,改善了公共基准上的编码代理,每个任务都经过测试。这种反馈可以帮助代理人适应其培训数据中代表性不足的语言和框架。然而,在专有代码库中,大多数现实世界的编辑任务都是没有经过测试的.即使在可用的情况下,测试也会错过不熟悉代码库的常见后果:无效的API调用未执行的路径.我们介绍EditRL,它通过代理RL使编码代理在真实开发者-代理会话中挖掘的任务上适应专有代码.对于"
   },
   "articles": {
     "https://blog.cloudflare.com/clef-decision-models/": {
@@ -39236,6 +39299,329 @@
       "image": "https://www.ecb.europa.eu/paym/financial-stability/html/index/fsr_1000x750.jpg",
       "kind": "原文配图",
       "imageSourceUrl": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html"
+    },
+    "https://w2solo.com/topics/8937": {
+      "checkedAt": "2026-12-24T19:55:38.450919+00:00",
+      "description": "",
+      "image": "https://indiehackers-1251406926.cos.ap-chengdu.myqcloud.com/hackers/7cl3u.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://w2solo.com/topics/8937"
+    },
+    "https://www.eeo.com.cn/2026/1225/1139156.shtml": {
+      "checkedAt": "2026-12-24T19:55:38.450919+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/2D8CA280BFC63F0CA888FB22F945DB20.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1225/1139156.shtml"
+    },
+    "https://w2solo.com/topics/8936": {
+      "checkedAt": "2026-12-24T19:55:38.450919+00:00",
+      "description": "",
+      "image": "https://indiehackers-1251406926.cos.ap-chengdu.myqcloud.com/hackers/7cl3u.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://w2solo.com/topics/8936"
+    },
+    "https://www.eeo.com.cn/2026/1225/1139155.shtml": {
+      "checkedAt": "2026-12-24T19:55:38.450919+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/2D8CA280BFC63F0CA888FB22F945DB20.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1225/1139155.shtml"
+    },
+    "https://w2solo.com/topics/8935": {
+      "checkedAt": "2026-12-24T19:55:38.450919+00:00",
+      "description": "",
+      "image": "https://indiehackers-1251406926.cos.ap-chengdu.myqcloud.com/hackers/7cl3u.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://w2solo.com/topics/8935"
+    },
+    "https://www.eeo.com.cn/2026/1225/1139153.shtml": {
+      "checkedAt": "2026-12-24T19:55:38.450919+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/2D8CA280BFC63F0CA888FB22F945DB20.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1225/1139153.shtml"
+    },
+    "https://decohack.com/producthunt-daily-2026-12-24/": {
+      "checkedAt": "2026-12-24T19:55:38.450919+00:00",
+      "description": "Playyy：在一个AI画布上创建可编辑的设计、演示文稿和网站。；Mistral 5：开放权重的前沿模型用于代理和编码工作负载；RunEvr Collaborative Boards：用于通话、审查和协作的互动白板；Claude 3D Builds：描述一个物体，并获取一个可以打印的3D模型。；Devin for iPhone and iPad：从手机上启动、控制和合并编码代理的工作",
+      "image": "https://decohack.com/producthunt-daily-2026-12-24/opengraph-image?f8ffb0d666431a57",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://decohack.com/producthunt-daily-2026-12-24/"
+    },
+    "https://www.eeo.com.cn/2026/1225/1139131.shtml": {
+      "checkedAt": "2026-12-24T19:55:38.450919+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/5C5D53D3D331FE8F8F315CEC703E3803.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1225/1139131.shtml"
+    },
+    "https://www.ithome.com/1/047/226.htm": {
+      "checkedAt": "2026-12-24T19:55:38.450919+00:00",
+      "description": "OpenAI 最新研究加速报告显示，模型 ECI 得分涨幅扩大，研究实验量达 2025 年基准的 2.83 倍，Token 用量微增但费用降 44%，效率提升不均衡。#OpenAI#",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/047/226.htm"
+    },
+    "https://arxiv.org/abs/2612.39751": {
+      "checkedAt": "2026-12-24T19:55:38.450919+00:00",
+      "error": "Article HTML too large"
+    },
+    "https://arxiv.org/abs/2612.39646": {
+      "checkedAt": "2026-12-24T19:55:38.450919+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.39646"
+    },
+    "https://www.qbitai.com/2026/12/519330.html": {
+      "checkedAt": "2026-12-24T19:55:38.450919+00:00",
+      "description": "12月23日，海信举办以“致敬电影&游戏发烧友”为主题的2027年度新品发布会",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/5c01cbbc97653a56ae47841c9fb2d307.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/519330.html"
+    },
+    "https://arxiv.org/abs/2612.39375": {
+      "checkedAt": "2026-12-24T19:55:38.450919+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.39375"
+    },
+    "https://www.qbitai.com/2026/12/519324.html": {
+      "checkedAt": "2026-12-24T19:55:38.450919+00:00",
+      "description": "亮出中国版“AI联合科学家”",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/2ae0b184ab460ea80aa209ccbcbc07bb.jpeg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/519324.html"
+    },
+    "https://arxiv.org/abs/2612.39330": {
+      "checkedAt": "2026-12-24T19:55:38.450919+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.39330"
+    },
+    "https://www.qbitai.com/2026/12/519301.html": {
+      "checkedAt": "2026-12-24T19:55:38.450919+00:00",
+      "description": "开源RSI4S-Bench，实测科研Agent递归自我改进",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/3809b549c228adc3ac8cda13776b87ad.jpeg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/519301.html"
+    },
+    "https://arxiv.org/abs/2612.39251": {
+      "checkedAt": "2026-12-24T19:55:38.450919+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.39251"
+    },
+    "https://www.qbitai.com/2026/12/519293.html": {
+      "checkedAt": "2026-12-24T19:55:38.450919+00:00",
+      "description": "售价20万元一台",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/bab620a40b1caa1243068177447f1726.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/519293.html"
+    },
+    "https://arxiv.org/abs/2612.39233": {
+      "checkedAt": "2026-12-24T19:55:38.450919+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.39233v1/rho_graph.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.39233"
+    },
+    "https://www.qbitai.com/2026/12/519147.html": {
+      "checkedAt": "2026-12-24T19:55:38.450919+00:00",
+      "description": "95%任务在云端运行",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-17.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/519147.html"
+    },
+    "https://arxiv.org/abs/2612.39028": {
+      "checkedAt": "2026-12-24T19:55:38.450919+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.39028"
+    },
+    "https://www.qbitai.com/2026/12/519232.html": {
+      "checkedAt": "2026-12-24T19:55:38.450919+00:00",
+      "description": "将大语言模型领域的强化学习方法，用到机器人操作上。",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/adcb825885a3046b57cb3e719dc306c3.jpeg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/519232.html"
+    },
+    "https://arxiv.org/abs/2612.39010": {
+      "checkedAt": "2026-12-24T19:55:38.450919+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.39010v1/Fig2.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.39010"
+    },
+    "https://www.qbitai.com/2026/12/519214.html": {
+      "checkedAt": "2026-12-24T19:55:38.450919+00:00",
+      "description": "",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/a3c983bfc1c8c9ebdaf977fb6c2ce8f7.jpeg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/519214.html"
+    },
+    "https://arxiv.org/abs/2612.39001": {
+      "checkedAt": "2026-12-24T19:55:38.450919+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.39001"
+    },
+    "https://arxiv.org/abs/2612.39769": {
+      "checkedAt": "2026-12-24T19:55:38.450919+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.39769"
+    },
+    "https://arxiv.org/abs/2612.38928": {
+      "checkedAt": "2026-12-24T19:55:38.450919+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.38928v1/M01.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.38928"
+    },
+    "https://arxiv.org/abs/2612.39768": {
+      "checkedAt": "2026-12-24T19:55:38.450919+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.39768v1/overview.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.39768"
+    },
+    "https://arxiv.org/abs/2612.38850": {
+      "checkedAt": "2026-12-24T19:55:38.450919+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.38850v1/figure_calib_age_gender_full.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.38850"
+    },
+    "https://arxiv.org/abs/2612.39766": {
+      "checkedAt": "2026-12-24T19:55:38.450919+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.39766v1/fig01overview.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.39766"
+    },
+    "https://arxiv.org/abs/2612.38693": {
+      "checkedAt": "2026-12-24T19:55:38.450919+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.38693"
+    },
+    "https://arxiv.org/abs/2612.39754": {
+      "checkedAt": "2026-12-24T19:55:38.450919+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.39754v1/fig_teaser.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.39754"
+    },
+    "https://arxiv.org/abs/2612.38682": {
+      "checkedAt": "2026-12-24T19:55:38.450919+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.38682"
+    },
+    "https://arxiv.org/abs/2612.39749": {
+      "checkedAt": "2026-12-24T19:55:38.450919+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.39749"
+    },
+    "https://arxiv.org/abs/2612.38665": {
+      "checkedAt": "2026-12-24T19:55:38.450919+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.38665"
+    },
+    "https://arxiv.org/abs/2612.39744": {
+      "checkedAt": "2026-12-24T19:55:38.450919+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.39744v1/figures/arch_diag_annotated.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.39744"
+    },
+    "https://arxiv.org/abs/2612.38654": {
+      "checkedAt": "2026-12-24T19:55:38.450919+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.38654v1/edfig_tournament_all.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.38654"
+    },
+    "https://arxiv.org/abs/2612.39741": {
+      "checkedAt": "2026-12-24T19:55:38.450919+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.39741"
+    },
+    "https://arxiv.org/abs/2612.38607": {
+      "checkedAt": "2026-12-24T19:55:38.450919+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.38607"
+    },
+    "https://arxiv.org/abs/2612.39739": {
+      "checkedAt": "2026-12-24T19:55:38.450919+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.39739v1/teaser.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.39739"
+    },
+    "https://arxiv.org/abs/2612.38496": {
+      "checkedAt": "2026-12-24T19:55:38.450919+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.38496"
+    },
+    "https://arxiv.org/abs/2612.39723": {
+      "checkedAt": "2026-12-24T19:55:38.450919+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.39723"
+    },
+    "https://arxiv.org/abs/2612.38494": {
+      "checkedAt": "2026-12-24T19:55:38.450919+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.38494"
+    },
+    "https://arxiv.org/abs/2612.39708": {
+      "checkedAt": "2026-12-24T19:55:38.450919+00:00",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "https://arxiv.org/abs/2612.38421": {
+      "checkedAt": "2026-12-24T19:55:38.450919+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.38421"
+    },
+    "https://arxiv.org/abs/2612.39703": {
+      "checkedAt": "2026-12-24T19:55:38.450919+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.39703"
+    },
+    "https://www.qbitai.com/2026/12/519165.html": {
+      "checkedAt": "2026-12-24T19:55:38.450919+00:00",
+      "description": "AI办公四强浮出水面。",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/a815b69d58ce878ef557ba212a44f73a.webp",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/519165.html"
     }
   }
 }
