@@ -7445,7 +7445,14 @@
     "1e9605056acef358cde842a033bbf5ae682858846faa88aea6e3364a4fd27ff0": "通用 $\\ Omega =fallow } $ - 分散集成功能",
     "99fe7341227efc55bd326e1e669e7bd667e5357ff5b68ccd58773d032106be7b": "我们通过与非同步交换系统相关的单一交换条件,在有限整数域上引入离散整流器功能。这一总框架涵盖各种各样的不可分割的商品,并具有普遍总替代物、普遍单一改进和不可调和的需求类型的特点。我们在汇总和线性扰动下建立关闭机制,确定最高等级,并确定盈余和福利范围。分离结果产生与整数价格的竞争性平衡,并支持每一项有效的分配。一个交替的代号",
     "ee318f1ee76b66830776203bb99ef331ef703fe7f3ba3a086bac5bc5ea633fbc": "EditRL:根据静态分析和执行反馈,使编码代理适用于专有代码",
-    "513d410459c28ce3797437dfa92a8793eb8410a928e6e7daa9e7769df277586a": "强化学习(RL)加上执行反馈,改善了公共基准上的编码代理,每个任务都经过测试。这种反馈可以帮助代理人适应其培训数据中代表性不足的语言和框架。然而,在专有代码库中,大多数现实世界的编辑任务都是没有经过测试的.即使在可用的情况下,测试也会错过不熟悉代码库的常见后果:无效的API调用未执行的路径.我们介绍EditRL,它通过代理RL使编码代理在真实开发者-代理会话中挖掘的任务上适应专有代码.对于"
+    "513d410459c28ce3797437dfa92a8793eb8410a928e6e7daa9e7769df277586a": "强化学习(RL)加上执行反馈,改善了公共基准上的编码代理,每个任务都经过测试。这种反馈可以帮助代理人适应其培训数据中代表性不足的语言和框架。然而,在专有代码库中,大多数现实世界的编辑任务都是没有经过测试的.即使在可用的情况下,测试也会错过不熟悉代码库的常见后果:无效的API调用未执行的路径.我们介绍EditRL,它通过代理RL使编码代理在真实开发者-代理会话中挖掘的任务上适应专有代码.对于",
+    "7aa0465c0e4d245c6abe16171b0471d854ccff84569f41583c789bb37afeaf65": "现在网络代理商在真实网站上为用户订货,购买,张贴,但做用户要求的任何事都可能伤害其他人.订5家餐厅给用户,做多少取决于服务,所以代理人必须遵循其经营者的政策.我们称之为这种能力可控性,现有的基准很少在现场网络服务中加以衡量.我们采用H$^2 WA,这是15个现场网站的283项任务的基准,使用英语和韩语,对用户有帮助,对OT没有危害。",
+    "f9e1c1f4e673df4e683a8e617a6e11fc993ecf410d421579fd14a8fce327cfb8": "使用 Muse Glimmer 1.0 和 1. 5 (# 20728,#20855) 调用更可靠工具的更快速的 Claude Code对 MLX 运行器的回复 :当客户端在发送回信前编辑回复时, 即时缓存被保存 (# 20855)通过 OpenAI 兼容的回复 API (# 20733) /v1/chat/ 完成 快速流回长回复 不再返回错误,当早先的工具调用已经调用时空参数 (# 20595) 固定 macOS 安装脚本无法在一些系统上启动 Ollama (# 16640) 清除 docs关于云模型认证 (# 20763)新贡献器@ BeauDevCode",
+    "c54dafa1c32eeb68fe3eb1a625e8b83dc58c9e817ed6dd5446b0284b8002aff2": "以0.36.0计",
+    "d8b98581d7ef9ed482060b2e6ba19bf849231b5a44c9e7a465f33c53609250df": "[CI/Build]镜像发布图像给哈格格面容器注册员. .",
+    "17b7304aff112b7ce909433b7538d3eb8b6676d7773a4f044ec6e91d267ba6f4": "从光滑的按钮到液态玻璃",
+    "0c44452eaa2426c29da611e8fe8134ad85d40b79ea02105a13ae213ec623e4ab": "苹果的\"人际界面指南\"多年来是如何变化的.从光滑按钮到液态玻璃——横幅形象.Apple的HIG(Human Interface Guidelines)是App开发者,产品设计者,爱好者和爱好者的金矿.最近,我们看到它更新了很多iPhone Duo的特性和针对设计者和开发者的指南,但iOS HIG的概念自2008年起就一直存在,网络应用的指南可以追溯到2007年,当时第一个iPhone推出.在2008年推出App Store时,HIG才成为广泛的资源,突然有许多App Devel",
+    "bdf945e859210c744fd4c48113657fc12fc903ee805352dc3294237843f716d6": "lama.cpp:链接 CoreGraphics所以GGUF模型载荷在macOS 14 (# 20870)"
   },
   "articles": {
     "https://blog.cloudflare.com/clef-decision-models/": {
@@ -39622,6 +39629,55 @@
       "image": "https://i.qbitai.com/wp-content/uploads/2026/12/a815b69d58ce878ef557ba212a44f73a.webp",
       "kind": "原文配图",
       "imageSourceUrl": "https://www.qbitai.com/2026/12/519165.html"
+    },
+    "https://github.com/ollama/ollama/releases/tag/v0.40.26": {
+      "checkedAt": "2026-12-25T05:51:58.359107+00:00",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. - Release v0.40.26 · ollama/ollama",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://github.com/ollama/ollama/releases/tag/v0.40.26"
+    },
+    "https://github.com/vllm-project/vllm/releases/tag/v0.36.0": {
+      "checkedAt": "2026-12-25T05:51:58.359107+00:00",
+      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs - Release v0.36.0 · vllm-project/vllm",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0"
+    },
+    "https://www.eeo.com.cn/2026/1225/1139685.shtml": {
+      "checkedAt": "2026-12-25T05:51:58.359107+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/png/683EAB48FDA74CF76AAF25DE4578B9B0.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1225/1139685.shtml"
+    },
+    "https://www.qbitai.com/2026/12/519396.html": {
+      "checkedAt": "2026-12-25T05:51:58.359107+00:00",
+      "description": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/d9da147b1b8344f1c6473f34d14140af.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/519396.html"
+    },
+    "https://www.qbitai.com/2026/12/519374.html": {
+      "checkedAt": "2026-12-25T05:51:58.359107+00:00",
+      "description": "方言也没问题",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-5.gif",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/519374.html"
+    },
+    "https://www.ithome.com/1/047/275.htm": {
+      "checkedAt": "2026-12-25T05:51:58.359107+00:00",
+      "description": "参与者将讨论如何向新一届国会议员介绍开源 AI，阻止他们认为不合理的监管提案，并推动自己的替代方案。与此同时，他们也希望制衡 Anthropic、OpenAI 等资金雄厚的前沿 AI 公司的影响力。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/047/275.htm"
+    },
+    "https://www.qbitai.com/2026/12/519354.html": {
+      "checkedAt": "2026-12-25T05:51:58.359107+00:00",
+      "description": "17个Agent，自己把婚结了、娃养了",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/b58209ef5e975aa0d13b3e41c37d228b.jpeg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/519354.html"
     }
   }
 }
