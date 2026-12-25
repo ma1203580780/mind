@@ -7452,7 +7452,8 @@
     "d8b98581d7ef9ed482060b2e6ba19bf849231b5a44c9e7a465f33c53609250df": "[CI/Build]镜像发布图像给哈格格面容器注册员. .",
     "17b7304aff112b7ce909433b7538d3eb8b6676d7773a4f044ec6e91d267ba6f4": "从光滑的按钮到液态玻璃",
     "0c44452eaa2426c29da611e8fe8134ad85d40b79ea02105a13ae213ec623e4ab": "苹果的\"人际界面指南\"多年来是如何变化的.从光滑按钮到液态玻璃——横幅形象.Apple的HIG(Human Interface Guidelines)是App开发者,产品设计者,爱好者和爱好者的金矿.最近,我们看到它更新了很多iPhone Duo的特性和针对设计者和开发者的指南,但iOS HIG的概念自2008年起就一直存在,网络应用的指南可以追溯到2007年,当时第一个iPhone推出.在2008年推出App Store时,HIG才成为广泛的资源,突然有许多App Devel",
-    "bdf945e859210c744fd4c48113657fc12fc903ee805352dc3294237843f716d6": "lama.cpp:链接 CoreGraphics所以GGUF模型载荷在macOS 14 (# 20870)"
+    "bdf945e859210c744fd4c48113657fc12fc903ee805352dc3294237843f716d6": "lama.cpp:链接 CoreGraphics所以GGUF模型载荷在macOS 14 (# 20870)",
+    "7cc9653027a2e7845aea5ea45d0a8041ae1e4e76bc178622ea5ec03f97d061fd": "v0.36.0 亮相此发布功能 1 055 承诺从427个贡献者(107个新)!新的模式和多模式支持: Quen4 MoE横跨NVIDIA,AMD ROCm,以及使用RedHat NVFP4和DGX Spark配方的IntelXPU(#71659,#71866,#60650,#74366); Amazon-FMR Ergo on NVIDIA和AMD MI350X/MI355X与Hopper Huming MXFP4x BlockFP8, 熔接了QK-norm/RoPE/KV-插入,以及专用解码(#71117,#71232,#72370,#72928,#723069); Mollmo3多模式(#73788); CohereTransit 2.0和Siroco-ASR-v1(#73094,#71707); SigLIP2 NaFlex嵌入(#72034,#74548); Alpamayo 2 Edge (英语:"
   },
   "articles": {
     "https://blog.cloudflare.com/clef-decision-models/": {
@@ -39678,6 +39679,76 @@
       "image": "https://i.qbitai.com/wp-content/uploads/2026/12/b58209ef5e975aa0d13b3e41c37d228b.jpeg",
       "kind": "原文配图",
       "imageSourceUrl": "https://www.qbitai.com/2026/12/519354.html"
+    },
+    "https://www.v2ex.com/t/1267588": {
+      "checkedAt": "2026-12-25T13:34:10.253319+00:00",
+      "description": "独立开发者 👨‍💻 - @ts3689 - EchoTale 是一款以“选择被记住”为核心机制的非生成式 AI 互动悬疑漫画平台：通过信任/怀疑/羁绊三维关系、记忆卡与线索库、25 个多结局和等级收藏体系，构建强沉浸的雾港悬疑世界；商业化采用",
+      "image": "https://i.v2ex.co/wq2q97Krl.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.v2ex.com/t/1267588"
+    },
+    "https://www.eeo.com.cn/2026/1225/1140592.shtml": {
+      "checkedAt": "2026-12-25T13:34:10.253319+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/B2B1CE0D3CEEA4B9899D399BF4E2B2CD.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1225/1140592.shtml"
+    },
+    "https://www.ithome.com/1/047/735.htm": {
+      "checkedAt": "2026-12-25T13:34:10.253319+00:00",
+      "description": "AI 安全研究人才供需失衡加剧，非营利组织 METR 开出近 69 万美元年薪仍招人困难，OpenAI 与 Anthropic 凭借资金优势吸纳了大量行业领军人才。#AI人才争夺战升温#",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/047/735.htm"
+    },
+    "https://www.ithome.com/1/047/734.htm": {
+      "checkedAt": "2026-12-25T13:34:10.253319+00:00",
+      "description": "亚马逊已与 AI 助手初创公司 Instinct 达成受限购物合作，同时正与 OpenAI、Meta 洽谈接入其智能体 Muse、Dots，此前曾屏蔽相关第三方代理，AI 电商入口争夺加剧。#亚马逊AI智能体合作#",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/047/734.htm"
+    },
+    "https://www.ithome.com/1/047/733.htm": {
+      "checkedAt": "2026-12-25T13:34:10.253319+00:00",
+      "description": "韩国政府对 528 项国家资格考试开展 AI 作弊专项排查，从 284 万名考生中筛选出 8901 人需进一步核查，目前已移交 2 人调查，计划 2027 年 1 月公布最终结果。#韩国AI考试作弊排查#",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/047/733.htm"
+    },
+    "https://www.qbitai.com/2026/12/519501.html": {
+      "checkedAt": "2026-12-25T13:34:10.253319+00:00",
+      "description": "",
+      "image": "https://www.qbitai.com/wp-content/uploads/2019/06/200.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/519501.html"
+    },
+    "https://www.qbitai.com/2026/12/519486.html": {
+      "checkedAt": "2026-12-25T13:34:10.253319+00:00",
+      "description": "Adam之父也差点丢饭碗",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-35.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/519486.html"
+    },
+    "https://www.qbitai.com/2026/12/519467.html": {
+      "checkedAt": "2026-12-25T13:34:10.253319+00:00",
+      "description": "脏数据清洗、网页开发一句话搞定",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-34.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/519467.html"
+    },
+    "https://www.qbitai.com/2026/12/519455.html": {
+      "checkedAt": "2026-12-25T13:34:10.253319+00:00",
+      "description": "“需要制造制造机器的机器”",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/920bcc7646af3285540c95ff063b8fd6.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/519455.html"
+    },
+    "https://www.qbitai.com/2026/12/519436.html": {
+      "checkedAt": "2026-12-25T13:34:10.253319+00:00",
+      "description": "模型、MCP、Agent三大网关合一",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/0fe278ded30903a939021b8f76961b9d.webp",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/519436.html"
     }
   }
 }
