@@ -7519,7 +7519,9 @@
     "b95eaa63558bba5a745ff0bf2f5a08cc92d2ab6d009a912debf0f1c28e656cfa": "防水河:防水的AI导师",
     "56046167111382cafe97312006a9b09529473ef99cd915bf3709ad1cff4ab177": "我们引入了防水河:一个基于LLM的辅导员,该辅导员增加了教育软件防水.在防水法中,学生可以用受控的自然语言书写证明.防水河以这种形式的书面证明提供额外支持.我们概括了它的特征,比如帮助语法,要求提示,将自由形式的自然语言证明翻译为防水语法,并在讲座笔记上提问.我们介绍其执行情况,并讨论这种工具如何根据班级内的经验发展。",
     "cc770f275502096bc2e13611bf5ac6e87f6bfd03c05727a3801d9ca52e8201f7": "韩国AI-Official职业的青年就业份额和初等教育升级",
-    "619f62cd9178e5a908334034e487bcbba6c4f09934760a084dbbf043d596222e": "2016年,35-54岁的韩国工薪阶层拥有高等教育学位的可能性低于20-29岁(52.5%对59.6%).到2026年,排名逆转(71.0%对63.4%).我们利用韩国\"局部地区劳动力调查\"(2016H2-2026H1)的20个半年一度的浪潮来考察这一变化意味着什么来解释在接触人工智能的职业中的青年就业份额(AI).2021-2022年与2023年相比,到2026年上半年,我国基线AI接触指数上一个标准偏差,青年比例下降1.08个百分点。东"
+    "619f62cd9178e5a908334034e487bcbba6c4f09934760a084dbbf043d596222e": "2016年,35-54岁的韩国工薪阶层拥有高等教育学位的可能性低于20-29岁(52.5%对59.6%).到2026年,排名逆转(71.0%对63.4%).我们利用韩国\"局部地区劳动力调查\"(2016H2-2026H1)的20个半年一度的浪潮来考察这一变化意味着什么来解释在接触人工智能的职业中的青年就业份额(AI).2021-2022年与2023年相比,到2026年上半年,我国基线AI接触指数上一个标准偏差,青年比例下降1.08个百分点。东",
+    "6e9716d1ca1ebc2a693af62c123af81a9a7b4d4cfa6f7f766d4baeeaa68378ab": "2026年UX前十名视频",
+    "5aa496dd2e7236ec6cce374f0e16969e13fb35c173b7a9894e3c035243abcab7": "2026年出版的在发布会最受欢迎的视频"
   },
   "articles": {
     "https://blog.cloudflare.com/clef-decision-models/": {
@@ -40065,6 +40067,73 @@
     "https://arxiv.org/abs/2612.40114": {
       "checkedAt": "2026-12-25T19:45:06.763854+00:00",
       "error": "HTTP Error 404: Not Found"
+    },
+    "https://www.nngroup.com/articles/top-videos-2026/": {
+      "checkedAt": "2026-12-26T05:41:55.248376+00:00",
+      "description": "The videos published in 2026 that were most popular at launch",
+      "image": "https://media.nngroup.com/media/articles/opengraph_images/Top_10_Videos2026.png",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://www.nngroup.com/articles/top-videos-2026/"
+    },
+    "https://www.eeo.com.cn/2026/1226/1140957.shtml": {
+      "checkedAt": "2026-12-26T05:41:55.248376+00:00",
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    "https://www.eeo.com.cn/2026/1226/1140920.shtml": {
+      "checkedAt": "2026-12-26T05:41:55.248376+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/B2B1CE0D3CEEA4B9899D399BF4E2B2CD.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1226/1140920.shtml"
+    },
+    "https://www.eeo.com.cn/2026/1226/1140918.shtml": {
+      "checkedAt": "2026-12-26T05:41:55.248376+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/B2B1CE0D3CEEA4B9899D399BF4E2B2CD.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1226/1140918.shtml"
+    },
+    "https://www.eeo.com.cn/2026/1226/1140917.shtml": {
+      "checkedAt": "2026-12-26T05:41:55.248376+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/B2B1CE0D3CEEA4B9899D399BF4E2B2CD.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1226/1140917.shtml"
+    },
+    "https://www.eeo.com.cn/2026/1226/1140916.shtml": {
+      "checkedAt": "2026-12-26T05:41:55.248376+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/B2B1CE0D3CEEA4B9899D399BF4E2B2CD.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1226/1140916.shtml"
+    },
+    "https://www.qbitai.com/2026/12/519593.html": {
+      "checkedAt": "2026-12-26T05:41:55.248376+00:00",
+      "description": "Claude此前就被质疑故意搞砸AI研究",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/9b486baa16750fdc965294bfdd6c1595.webp",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/519593.html"
+    },
+    "https://www.qbitai.com/2026/12/519541.html": {
+      "checkedAt": "2026-12-26T05:41:55.248376+00:00",
+      "description": "6.3 Astra薅羊毛，薅了个寂寞",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/6cbe450983c0a972d4dd5682ebde6132.webp",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/519541.html"
+    },
+    "https://www.ithome.com/1/047/798.htm": {
+      "checkedAt": "2026-12-26T05:41:55.248376+00:00",
+      "description": "科技媒体 NeoWin 今天（12 月 26 日）发布博文，报道称微软正酝酿升级 PowerPoint 的 AI 体验，通过 Copilot 和 Clipchamp 辅助，把现有幻灯片转换为带旁白的视频。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/047/798.htm"
+    },
+    "https://www.qbitai.com/2026/12/519504.html": {
+      "checkedAt": "2026-12-26T05:41:55.248376+00:00",
+      "description": "产业AI走向去中心化",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/d3e3a6f461997d8113e41caaad0eb604.webp",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/519504.html"
     }
   }
 }
