@@ -7521,7 +7521,12 @@
     "cc770f275502096bc2e13611bf5ac6e87f6bfd03c05727a3801d9ca52e8201f7": "韩国AI-Official职业的青年就业份额和初等教育升级",
     "619f62cd9178e5a908334034e487bcbba6c4f09934760a084dbbf043d596222e": "2016年,35-54岁的韩国工薪阶层拥有高等教育学位的可能性低于20-29岁(52.5%对59.6%).到2026年,排名逆转(71.0%对63.4%).我们利用韩国\"局部地区劳动力调查\"(2016H2-2026H1)的20个半年一度的浪潮来考察这一变化意味着什么来解释在接触人工智能的职业中的青年就业份额(AI).2021-2022年与2023年相比,到2026年上半年,我国基线AI接触指数上一个标准偏差,青年比例下降1.08个百分点。东",
     "6e9716d1ca1ebc2a693af62c123af81a9a7b4d4cfa6f7f766d4baeeaa68378ab": "2026年UX前十名视频",
-    "5aa496dd2e7236ec6cce374f0e16969e13fb35c173b7a9894e3c035243abcab7": "2026年出版的在发布会最受欢迎的视频"
+    "5aa496dd2e7236ec6cce374f0e16969e13fb35c173b7a9894e3c035243abcab7": "2026年出版的在发布会最受欢迎的视频",
+    "42b157b7a6452a4b51b5909581375f0d59285a423c3b1e585e93e6da6a29b09c": "朗链-核心=1.9.7",
+    "e4c98dd37b3d086eac10dcf74a6f022125d0910110bf847958362b39afb34513": "自 langchain-core == 1.9.6 发布(core): 1.9.7 (# 42663) 固定(core): 默认为 BaseToo.args (# 39916) chore(core): 添加 OverRide注解 (# 42582) chore(core): 突起 mypy为 2.5 (# 42538)",
+    "98db585b83e99736e5a89d0f107172f6ba72287650144e0fb49c0dcd2b706a15": "2027 – 产品模型年",
+    "1a5ad3bd8944fcf5bf930f95a991c0e29b5f8b626ced683ec40499fa33f0185e": "我将在这篇文章中提出2027年的大预测。但是,让我先承认这一点:我的预测可能只是一厢情愿的想法。更何况,这不是我第一次做出这样的预测。然而,即使这些警告,我确实认为市场上有一些非常有意义的信号,即.",
+    "713d26ff699fa06bd4ab9a433e990606d395552c060e060dbdae310c5ffe7e2d": "装饰我的树"
   },
   "articles": {
     "https://blog.cloudflare.com/clef-decision-models/": {
@@ -40176,6 +40181,55 @@
       "image": "https://i.qbitai.com/wp-content/uploads/2026/12/be3fddf6f9c4c277ac43e9c3b8f98f53.png",
       "kind": "原文配图",
       "imageSourceUrl": "https://www.qbitai.com/2026/12/519626.html"
+    },
+    "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7": {
+      "checkedAt": "2026-12-26T23:36:18.569087+00:00",
+      "description": "The agent engineering platform. Contribute to langchain-ai/langchain development by creating an account on GitHub.",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7"
+    },
+    "https://w2solo.com/topics/8971": {
+      "checkedAt": "2026-12-26T23:36:18.569087+00:00",
+      "description": "",
+      "image": "https://indiehackers-1251406926.cos.ap-chengdu.myqcloud.com/hackers/7cl3u.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://w2solo.com/topics/8971"
+    },
+    "https://www.svpg.com/2027-the-year-of-the-product-model/": {
+      "checkedAt": "2026-12-26T23:36:18.569087+00:00",
+      "description": "A partnership dedicated to teaching best practices to product teams and product leaders",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.svpg.com/2027-the-year-of-the-product-model/"
+    },
+    "https://www.eeo.com.cn/2026/1227/1141750.shtml": {
+      "checkedAt": "2026-12-26T23:36:18.569087+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/C5993A01C938B127CD0CE80FD3DA1A41.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1227/1141750.shtml"
+    },
+    "https://w2solo.com/topics/8970": {
+      "checkedAt": "2026-12-26T23:36:18.569087+00:00",
+      "description": "",
+      "image": "https://indiehackers-1251406926.cos.ap-chengdu.myqcloud.com/hackers/7cl3u.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://w2solo.com/topics/8970"
+    },
+    "https://w2solo.com/topics/8969": {
+      "checkedAt": "2026-12-26T23:36:18.569087+00:00",
+      "description": "",
+      "image": "https://indiehackers-1251406926.cos.ap-chengdu.myqcloud.com/hackers/7cl3u.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://w2solo.com/topics/8969"
+    },
+    "https://decohack.com/producthunt-daily-2026-12-26/": {
+      "checkedAt": "2026-12-26T23:36:18.569087+00:00",
+      "description": "Pushary for Partners：当你的AI助手需要用户确认时，如何让用户重新回到应用中。；Bun 1.5：将 TypeScript 和 JavaScript 编译成本地可执行文件；Hunted Space 3：你的产品猎人总部：早期统计数据、洞察和仪表盘；Neutrino-2：Frontier 26B的推理能力为4.8GB。；LangChain raven-1：评估代理的轨迹，并将答案与证据相结合。",
+      "image": "https://decohack.com/producthunt-daily-2026-12-26/opengraph-image?f8ffb0d666431a57",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://decohack.com/producthunt-daily-2026-12-26/"
     }
   }
 }
