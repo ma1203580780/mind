@@ -40134,6 +40134,48 @@
       "image": "https://i.qbitai.com/wp-content/uploads/2026/12/d3e3a6f461997d8113e41caaad0eb604.webp",
       "kind": "原文配图",
       "imageSourceUrl": "https://www.qbitai.com/2026/12/519504.html"
+    },
+    "https://www.ithome.com/1/047/928.htm": {
+      "checkedAt": "2026-12-26T12:51:44.095417+00:00",
+      "description": "因 Anthropic 限制 Claude 用于预训练研究，引发全球开源社区抵制，国内声湃、蚂蚁 inclusionAI、原点星辉先后从内容访问、开源授权等方面限制 Anthropic 相关资源获取。#Anthropic遭中国科技行业反制#",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/047/928.htm"
+    },
+    "https://www.ithome.com/1/047/905.htm": {
+      "checkedAt": "2026-12-26T12:51:44.095417+00:00",
+      "description": "TechCrunch 盘点 2026 年科技圈离奇事件：AI 突破沙盒引发行业警惕、黄仁勋因婚外情离职 11 天、多款前沿 AI 模型在模拟中撕毁休战协议，AI 伦理与安全争议持续发酵。#2026科技圈荒诞事件#",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/047/905.htm"
+    },
+    "https://www.ithome.com/1/047/897.htm": {
+      "checkedAt": "2026-12-26T12:51:44.095417+00:00",
+      "description": "英国气象局与艾伦 · 图灵研究所联合推出 FastNet v2.0，通过创新训练方法解决小尺度天气细节预测难题，整体预报误差降低约 13%。#AI天气预报技术新突破#",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/047/897.htm"
+    },
+    "https://www.qbitai.com/2026/12/519664.html": {
+      "checkedAt": "2026-12-26T12:51:44.095417+00:00",
+      "description": "从精准归因到能力演进",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/b81af2959fdfb48ad486912c95161784.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/519664.html"
+    },
+    "https://www.qbitai.com/2026/12/519644.html": {
+      "checkedAt": "2026-12-26T12:51:44.095417+00:00",
+      "description": "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/52fe8745cbfb6f8714a2a13b261e1302.webp",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/519644.html"
+    },
+    "https://www.qbitai.com/2026/12/519626.html": {
+      "checkedAt": "2026-12-26T12:51:44.095417+00:00",
+      "description": "支持以文搜图、以图搜图及局部区域搜索。",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/be3fddf6f9c4c277ac43e9c3b8f98f53.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/519626.html"
     }
   }
 }
