@@ -7526,7 +7526,12 @@
     "e4c98dd37b3d086eac10dcf74a6f022125d0910110bf847958362b39afb34513": "自 langchain-core == 1.9.6 发布(core): 1.9.7 (# 42663) 固定(core): 默认为 BaseToo.args (# 39916) chore(core): 添加 OverRide注解 (# 42582) chore(core): 突起 mypy为 2.5 (# 42538)",
     "98db585b83e99736e5a89d0f107172f6ba72287650144e0fb49c0dcd2b706a15": "2027 – 产品模型年",
     "1a5ad3bd8944fcf5bf930f95a991c0e29b5f8b626ced683ec40499fa33f0185e": "我将在这篇文章中提出2027年的大预测。但是,让我先承认这一点:我的预测可能只是一厢情愿的想法。更何况,这不是我第一次做出这样的预测。然而,即使这些警告,我确实认为市场上有一些非常有意义的信号,即.",
-    "713d26ff699fa06bd4ab9a433e990606d395552c060e060dbdae310c5ffe7e2d": "装饰我的树"
+    "713d26ff699fa06bd4ab9a433e990606d395552c060e060dbdae310c5ffe7e2d": "装饰我的树",
+    "0ad555e4a7822f20feaf0fbe87b76e0ca71cf416245ad185af0ccf2d1eac4207": "停止使用克劳德像它2026年",
+    "56694753a936762bcc076f2c5f217cb3a24c536fea30d49f933ec80a29bac66c": "2026年即将结束,在 UX 星球上继续读取 。“",
+    "bf3976e6785941af84299ce7cf371f92c785e705808da56c383461d08530e1e5": "微聊天文章缓存",
+    "fe7ca3f9959f2d28be21951c53cdb8d0ebe724aff36f7c37998a43a65d6ea0a9": "将UX研究综合材料下放给大赦国际的危险",
+    "1286eee446c5ac1e52147981efb11fb7e6aae72408ff05526b5dbec23b05d9ec": "为什么甚至事实上准确的AI生成的总结会误导产品团队,以及如何保障其决策背后的推理.连贯的综合可以掩盖其构建所依据的证据的复杂性。(图片:AI生成的插图)作为一名UX的从业者,我亲眼看到研究效率的提高.对于一个快速移动的消费品部门的消费者客户,几百个用户调查曾经每周需要10个研究人员小组进行审查。今天,大赦国际可以在不到一个下午的时间里进行数千次此类调查。收益是:"
   },
   "articles": {
     "https://blog.cloudflare.com/clef-decision-models/": {
@@ -40374,6 +40379,111 @@
       "image": "https://i.qbitai.com/wp-content/uploads/2026/12/d6f52b5421ab421aecfdb13b9f5f5493.jpeg",
       "kind": "原文配图",
       "imageSourceUrl": "https://www.qbitai.com/2026/12/519693.html"
+    },
+    "https://www.ithome.com/1/048/271.htm": {
+      "checkedAt": "2026-12-27T23:44:13.433839+00:00",
+      "description": "Mistral AI 证实旗下 Vibe 助手多款工具环境遭未授权访问，攻击集中于 11 月 3 日、4 日创建的沙盒。GitHub 源码、文档、聊天记录及 API 密钥等敏感凭据或已泄露，官方建议用户尽快更换凭据。#MistralAI遭网络攻击#",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/048/271.htm"
+    },
+    "https://w2solo.com/topics/8980": {
+      "checkedAt": "2026-12-27T23:44:13.433839+00:00",
+      "description": "",
+      "image": "https://indiehackers-1251406926.cos.ap-chengdu.myqcloud.com/hackers/7cl3u.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://w2solo.com/topics/8980"
+    },
+    "https://www.eeo.com.cn/2026/1228/1142709.shtml": {
+      "checkedAt": "2026-12-27T23:44:13.433839+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/C5993A01C938B127CD0CE80FD3DA1A41.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1228/1142709.shtml"
+    },
+    "https://www.ithome.com/1/048/264.htm": {
+      "checkedAt": "2026-12-27T23:44:13.433839+00:00",
+      "description": "12 月 27 日，多家支付机构证实，近日确实受到了攻击。（每日经济新闻）",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/048/264.htm"
+    },
+    "https://w2solo.com/topics/8979": {
+      "checkedAt": "2026-12-27T23:44:13.433839+00:00",
+      "description": "",
+      "image": "https://indiehackers-1251406926.cos.ap-chengdu.myqcloud.com/hackers/7cl3u.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://w2solo.com/topics/8979"
+    },
+    "https://www.eeo.com.cn/2026/1228/1142707.shtml": {
+      "checkedAt": "2026-12-27T23:44:13.433839+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/5C79DF3C3A9AEEA8D706DDE52CF15128.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1228/1142707.shtml"
+    },
+    "https://w2solo.com/topics/8978": {
+      "checkedAt": "2026-12-27T23:44:13.433839+00:00",
+      "description": "",
+      "image": "https://indiehackers-1251406926.cos.ap-chengdu.myqcloud.com/hackers/7cl3u.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://w2solo.com/topics/8978"
+    },
+    "https://www.eeo.com.cn/2026/1228/1142694.shtml": {
+      "checkedAt": "2026-12-27T23:44:13.433839+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/C5993A01C938B127CD0CE80FD3DA1A41.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1228/1142694.shtml"
+    },
+    "https://decohack.com/producthunt-daily-2026-12-27/": {
+      "checkedAt": "2026-12-27T23:44:13.433839+00:00",
+      "description": "Google Flow Agent：制作一个60秒的视频，包含配音和音乐，可以按照以下步骤进行：；Second Brain for AI 4.2：一个开放源代码的内存系统，适用于Claude、ChatGPT和Cursor。；GPT-6.2 Cyber：OpenAI的安全模型：针对漏洞、补丁和二进制文件的管理；Loglane：为你和你的代理提供免费的开源可观测性工具；Figma for ChatGPT：在ChatGPT中进行设计、规格制定和交接编码的过程，无需离开这个平台。",
+      "image": "https://decohack.com/producthunt-daily-2026-12-27/opengraph-image?f8ffb0d666431a57",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://decohack.com/producthunt-daily-2026-12-27/"
+    },
+    "https://www.eeo.com.cn/2026/1228/1142691.shtml": {
+      "checkedAt": "2026-12-27T23:44:13.433839+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/C5993A01C938B127CD0CE80FD3DA1A41.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1228/1142691.shtml"
+    },
+    "https://www.eeo.com.cn/2026/1227/1142671.shtml": {
+      "checkedAt": "2026-12-27T23:44:13.433839+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/C5993A01C938B127CD0CE80FD3DA1A41.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1227/1142671.shtml"
+    },
+    "https://www.eeo.com.cn/2026/1227/1142670.shtml": {
+      "checkedAt": "2026-12-27T23:44:13.433839+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/C5993A01C938B127CD0CE80FD3DA1A41.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1227/1142670.shtml"
+    },
+    "https://www.eeo.com.cn/2026/1227/1142669.shtml": {
+      "checkedAt": "2026-12-27T23:44:13.433839+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/C5993A01C938B127CD0CE80FD3DA1A41.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1227/1142669.shtml"
+    },
+    "https://www.eeo.com.cn/2026/1227/1142672.shtml": {
+      "checkedAt": "2026-12-27T23:44:13.433839+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/C5993A01C938B127CD0CE80FD3DA1A41.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1227/1142672.shtml"
+    },
+    "https://www.svpg.com/year-of-the-product-model/": {
+      "checkedAt": "2026-12-27T23:44:13.433839+00:00",
+      "description": "A partnership dedicated to teaching best practices to product teams and product leaders",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.svpg.com/year-of-the-product-model/"
     }
   }
 }
