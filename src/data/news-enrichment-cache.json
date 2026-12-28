@@ -7531,7 +7531,13 @@
     "56694753a936762bcc076f2c5f217cb3a24c536fea30d49f933ec80a29bac66c": "2026年即将结束,在 UX 星球上继续读取 。“",
     "bf3976e6785941af84299ce7cf371f92c785e705808da56c383461d08530e1e5": "微聊天文章缓存",
     "fe7ca3f9959f2d28be21951c53cdb8d0ebe724aff36f7c37998a43a65d6ea0a9": "将UX研究综合材料下放给大赦国际的危险",
-    "1286eee446c5ac1e52147981efb11fb7e6aae72408ff05526b5dbec23b05d9ec": "为什么甚至事实上准确的AI生成的总结会误导产品团队,以及如何保障其决策背后的推理.连贯的综合可以掩盖其构建所依据的证据的复杂性。(图片:AI生成的插图)作为一名UX的从业者,我亲眼看到研究效率的提高.对于一个快速移动的消费品部门的消费者客户,几百个用户调查曾经每周需要10个研究人员小组进行审查。今天,大赦国际可以在不到一个下午的时间里进行数千次此类调查。收益是:"
+    "1286eee446c5ac1e52147981efb11fb7e6aae72408ff05526b5dbec23b05d9ec": "为什么甚至事实上准确的AI生成的总结会误导产品团队,以及如何保障其决策背后的推理.连贯的综合可以掩盖其构建所依据的证据的复杂性。(图片:AI生成的插图)作为一名UX的从业者,我亲眼看到研究效率的提高.对于一个快速移动的消费品部门的消费者客户,几百个用户调查曾经每周需要10个研究人员小组进行审查。今天,大赦国际可以在不到一个下午的时间里进行数千次此类调查。收益是:",
+    "e3ce71af38e369e18b20e7dbc87f297d17318052d1112a825f38f89087de0bd4": "重建 GitHub 的 DNS : 构建一个更简单、更具有弹性的堆栈",
+    "955badf3bfdcde353f2234dee9439c9f3f5045545af2056b534ccc75aa2df92f": "当GitHub的DNS内部检查失败时,识别根源并不总是直截了当的.解析器,权威的 DNS 服务器或记录同步系统中的一个问题可以促进.",
+    "fabb5e4150cb421eae9f65984ea0185b72e2a672d8cc5d1ce8e94dbf7afbf41c": "Instagram 后期大小指南 2027: Feed, Story, and Reels 维度",
+    "96ab154ae240259a3298ee37be6dc59ab0f0f0d959160a1c21189cce58e3b3e9": "学习所有类型 Instagram 文章的理想图像大小,所以您的内容总是像素完美 。",
+    "e2bdf9d857084cfe2228be90432d7aea232a40b8547aab92cb815879e58de54a": "在日本新年我最喜欢的设计",
+    "1267bb2e2edfef0e7e1f0ed892346ea95f49019b41456bb62d13bcf85ee0ebf2": "不要问“为什么?”"
   },
   "articles": {
     "https://blog.cloudflare.com/clef-decision-models/": {
@@ -40505,6 +40511,119 @@
       "image": null,
       "kind": null,
       "imageSourceUrl": "https://www.ithome.com/1/048/288.htm"
+    },
+    "https://w2solo.com/topics/8990": {
+      "checkedAt": "2026-12-28T16:25:07.998953+00:00",
+      "description": "",
+      "image": "https://indiehackers-1251406926.cos.ap-chengdu.myqcloud.com/hackers/7cl3u.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://w2solo.com/topics/8990"
+    },
+    "https://www.eeo.com.cn/2026/1228/1143520.shtml": {
+      "checkedAt": "2026-12-28T16:25:07.998953+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/0A2F016F31ECDC669330523D04B14B38.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1228/1143520.shtml"
+    },
+    "https://w2solo.com/topics/8989": {
+      "checkedAt": "2026-12-28T16:25:07.998953+00:00",
+      "description": "",
+      "image": "https://indiehackers-1251406926.cos.ap-chengdu.myqcloud.com/hackers/7cl3u.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://w2solo.com/topics/8989"
+    },
+    "https://w2solo.com/topics/8988": {
+      "checkedAt": "2026-12-28T16:25:07.998953+00:00",
+      "description": "",
+      "image": "https://indiehackers-1251406926.cos.ap-chengdu.myqcloud.com/hackers/7cl3u.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://w2solo.com/topics/8988"
+    },
+    "https://www.v2ex.com/t/1268282": {
+      "checkedAt": "2026-12-28T16:25:07.998953+00:00",
+      "description": "独立开发者 👨‍💻 - @luobei01 - 前几天给 Blind Sanity 的作者 Fabrice 发了封邮件，想请他帮我试个东西。等了两天没见回复，去垃圾箱翻了一下，人家当天就回了，还给我列了 5 条建议。Fabrice 是放射化",
+      "image": "https://i.v2ex.co/wq2q97Krl.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.v2ex.com/t/1268282"
+    },
+    "https://www.v2ex.com/t/1268201": {
+      "checkedAt": "2026-12-28T16:25:07.998953+00:00",
+      "description": "独立开发者 👨‍💻 - @vulgur - # 2026，1221～1227搞了一个星期不赚钱的产品，赚钱的产品也没那么赚钱了……## 周一提交了极简时钟 tvOS 版 v2.2。- 新增机场翻牌主题（Airp",
+      "image": "https://i.v2ex.co/wq2q97Krl.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.v2ex.com/t/1268201"
+    },
+    "https://www.ithome.com/1/048/709.htm": {
+      "checkedAt": "2026-12-28T16:25:07.998953+00:00",
+      "description": "随着 AI 芯片设计日益复杂，英伟达已于本月早些时候宣布重组其系统级测试部门，以优化部门管理。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/048/709.htm"
+    },
+    "https://www.qbitai.com/2026/12/519945.html": {
+      "checkedAt": "2026-12-28T16:25:07.998953+00:00",
+      "error": "Article HTML too large"
+    },
+    "https://www.qbitai.com/2026/12/519915.html": {
+      "checkedAt": "2026-12-28T16:25:07.998953+00:00",
+      "description": "成本节省率最高达66.5%",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/90416596f3fbd37e4ea54b8a745c6482.webp",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/519915.html"
+    },
+    "https://www.qbitai.com/2026/12/519897.html": {
+      "checkedAt": "2026-12-28T16:25:07.998953+00:00",
+      "description": "通过一条可以持续数月的主对话，最多同时推进20项独立任务。",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-40.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/519897.html"
+    },
+    "https://www.qbitai.com/2026/12/519893.html": {
+      "checkedAt": "2026-12-28T16:25:07.998953+00:00",
+      "description": "企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-20.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/519893.html"
+    },
+    "https://www.qbitai.com/2026/12/519889.html": {
+      "checkedAt": "2026-12-28T16:25:07.998953+00:00",
+      "error": "Article HTML too large"
+    },
+    "https://www.qbitai.com/2026/12/519877.html": {
+      "checkedAt": "2026-12-28T16:25:07.998953+00:00",
+      "description": "6天时间，从弱BSD干到强BSD",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/cd93f62c1230d77aaf42ec33d30d4f59.webp",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/519877.html"
+    },
+    "https://www.qbitai.com/2026/12/519851.html": {
+      "checkedAt": "2026-12-28T16:25:07.998953+00:00",
+      "description": "",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-39.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/519851.html"
+    },
+    "https://www.qbitai.com/2026/12/519825.html": {
+      "checkedAt": "2026-12-28T16:25:07.998953+00:00",
+      "description": "",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-38.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/519825.html"
+    },
+    "https://www.qbitai.com/2026/12/519838.html": {
+      "checkedAt": "2026-12-28T16:25:07.998953+00:00",
+      "description": "7款在研，1款上市，搭建肾病新药矩阵",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/535f8aa6185a64beec81bf2e29d1387a.webp",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/519838.html"
+    },
+    "https://www.qbitai.com/2026/12/519809.html": {
+      "checkedAt": "2026-12-28T16:25:07.998953+00:00",
+      "description": "",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-19.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/519809.html"
     }
   }
 }
