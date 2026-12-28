@@ -40484,6 +40484,27 @@
       "image": null,
       "kind": null,
       "imageSourceUrl": "https://www.svpg.com/year-of-the-product-model/"
+    },
+    "https://www.ithome.com/1/048/329.htm": {
+      "checkedAt": "2026-12-28T06:05:17.409559+00:00",
+      "description": "#人工智能法#据央视新闻报道，《中华人民共和国人工智能法（草案）》12 月 28 日提请十四届全国人大常委会第二十六次会议初次审议。#人工智能法草案今日提请审议#",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/048/329.htm"
+    },
+    "https://www.ithome.com/1/048/321.htm": {
+      "checkedAt": "2026-12-28T06:05:17.409559+00:00",
+      "description": "AI 教父辛顿在节目中发出警示，2026 年 Hugging Face 入侵事件已是 AI 风险预警，他预测 2027 年 AI 或酿大规模危机，政界或届时才会认真应对。##AI安全风险预警#",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/048/321.htm"
+    },
+    "https://www.ithome.com/1/048/288.htm": {
+      "checkedAt": "2026-12-28T06:05:17.409559+00:00",
+      "description": "三星电子将于本月底废除内部软件能力认证考试，将员工能力认定标准从编程能力转向 AI 应用能力，同时已将 AI 转型成果纳入高管考核。#三星AI转型#",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/048/288.htm"
     }
   }
 }
