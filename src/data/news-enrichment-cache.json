@@ -7537,7 +7537,9 @@
     "fabb5e4150cb421eae9f65984ea0185b72e2a672d8cc5d1ce8e94dbf7afbf41c": "Instagram 后期大小指南 2027: Feed, Story, and Reels 维度",
     "96ab154ae240259a3298ee37be6dc59ab0f0f0d959160a1c21189cce58e3b3e9": "学习所有类型 Instagram 文章的理想图像大小,所以您的内容总是像素完美 。",
     "e2bdf9d857084cfe2228be90432d7aea232a40b8547aab92cb815879e58de54a": "在日本新年我最喜欢的设计",
-    "1267bb2e2edfef0e7e1f0ed892346ea95f49019b41456bb62d13bcf85ee0ebf2": "不要问“为什么?”"
+    "1267bb2e2edfef0e7e1f0ed892346ea95f49019b41456bb62d13bcf85ee0ebf2": "不要问“为什么?”",
+    "12af9d3a1c509b3342db3605e4eb7a8829cc229ddd1af93407f567f3a1c1a114": "10个插件 Will 10x你的克劳德",
+    "cbe36d2c4db87a1ae5f3ec8dbe5f51470544590c776d3fcc42f1df4896af1f2e": "Claude AI模型和Claude Code随着每个新版的发布,都变得越来越聪明和强大.但即使是最聪明的AI模型..."
   },
   "articles": {
     "https://blog.cloudflare.com/clef-decision-models/": {
@@ -40624,6 +40626,20 @@
       "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-19.jpg",
       "kind": "原文配图",
       "imageSourceUrl": "https://www.qbitai.com/2026/12/519809.html"
+    },
+    "https://decohack.com/producthunt-daily-2026-12-28/": {
+      "checkedAt": "2026-12-29T00:46:57.689196+00:00",
+      "description": "Product Hunt Wrapped 2026：作为一名在Product Hunt上创作者的这一年，仿佛是一场充满探索与成长的旅程。每一天都像是在开拓新的领域，面对各种挑战和机遇。；T3 Code v0.1.18：通过一个开源应用程序管理你所有的编码代理。；Blood Browser：一个用Blood编写的26MB无头浏览器，从零开始开发。；Tower of HN：走进Hacker News，听听那些评论吧。；Reverse API Engineer：将网站转换为可编程的API客户端",
+      "image": "https://decohack.com/producthunt-daily-2026-12-28/opengraph-image?f8ffb0d666431a57",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://decohack.com/producthunt-daily-2026-12-28/"
+    },
+    "https://www.ithome.com/1/048/825.htm": {
+      "checkedAt": "2026-12-29T00:46:57.689196+00:00",
+      "description": "据知情人士透露，今年夏季年化营收达到 500 亿美元（现汇率约合 3,342.85 亿元人民币）后，OpenAI 的营收增速开始放缓，第四季度的表现也未达内部预期。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/048/825.htm"
     }
   }
 }
