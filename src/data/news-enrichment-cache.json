@@ -7539,7 +7539,9 @@
     "e2bdf9d857084cfe2228be90432d7aea232a40b8547aab92cb815879e58de54a": "在日本新年我最喜欢的设计",
     "1267bb2e2edfef0e7e1f0ed892346ea95f49019b41456bb62d13bcf85ee0ebf2": "不要问“为什么?”",
     "12af9d3a1c509b3342db3605e4eb7a8829cc229ddd1af93407f567f3a1c1a114": "10个插件 Will 10x你的克劳德",
-    "cbe36d2c4db87a1ae5f3ec8dbe5f51470544590c776d3fcc42f1df4896af1f2e": "Claude AI模型和Claude Code随着每个新版的发布,都变得越来越聪明和强大.但即使是最聪明的AI模型..."
+    "cbe36d2c4db87a1ae5f3ec8dbe5f51470544590c776d3fcc42f1df4896af1f2e": "Claude AI模型和Claude Code随着每个新版的发布,都变得越来越聪明和强大.但即使是最聪明的AI模型...",
+    "308d73e3e8c71679ef40873b6489015783e0ec24953ba07d9a08e62f2615f00a": "长链-核心=1.9.8",
+    "0b103e56a4b0df3e0d5509f5f89e118ba185fbb810555f459f80131c9b12f6f6": "自langchain-core == 1.9.7 发布(core)以来的变化: 1.9.8 (# 42700) 固定(core):在转换消息dicts(# 42696)时保留已声明的消息字段."
   },
   "articles": {
     "https://blog.cloudflare.com/clef-decision-models/": {
@@ -40640,6 +40642,90 @@
       "image": null,
       "kind": null,
       "imageSourceUrl": "https://www.ithome.com/1/048/825.htm"
+    },
+    "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.8": {
+      "checkedAt": "2026-12-29T09:25:20.617730+00:00",
+      "description": "The agent engineering platform. Contribute to langchain-ai/langchain development by creating an account on GitHub.",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.8"
+    },
+    "https://www.eeo.com.cn/2026/1229/1144678.shtml": {
+      "checkedAt": "2026-12-29T09:25:20.617730+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/74C07D0DD23D2D61EF2C0EF910EC2E69.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1229/1144678.shtml"
+    },
+    "https://sspai.com/post/121835": {
+      "checkedAt": "2026-12-29T09:25:20.617730+00:00",
+      "description": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一日一技|用BetterTouchTo ...",
+      "image": "https://rssfile.sspai.com/2026/12/29/article/8621e5e1-a610-fa96-13fc-5346040f8b6a.png?imageMogr2/auto-orient/ignore-error/1",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://sspai.com/post/121835"
+    },
+    "https://www.ithome.com/1/049/134.htm": {
+      "checkedAt": "2026-12-29T09:25:20.617730+00:00",
+      "description": "京东宣布在江苏宿迁落地智能体、机器人、无人车、无人机四大全球运控中心。未来五年京东将完成超百亿次真实世界任务，采购 300 万台机器人等自动化设备，同时通过岗位培训降低技术普及对一线员工的冲击。#京东智能化布局#",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/049/134.htm"
+    },
+    "https://www.ithome.com/1/049/099.htm": {
+      "checkedAt": "2026-12-29T09:25:20.617730+00:00",
+      "description": "三星电子近日在 DX 部门部署办公 AI 智能体“角宿一”（Spica），由桌面应用和浏览器扩展组成，员工可用自然语言让其完成资料收集、分析等重复性劳动。这是三星首次引入办公 AI 智能体，将根据使用情况评估是否扩大至 DS 等部门。##三星电子##AI智能体##办公自动化#",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/049/099.htm"
+    },
+    "https://www.qbitai.com/2026/12/520025.html": {
+      "checkedAt": "2026-12-29T09:25:20.617730+00:00",
+      "description": "国产算力快速适配",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-44.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/520025.html"
+    },
+    "https://www.qbitai.com/2026/12/520014.html": {
+      "checkedAt": "2026-12-29T09:25:20.617730+00:00",
+      "description": "OpenAI又把编程门槛打下来了！",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-43.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/520014.html"
+    },
+    "https://www.qbitai.com/2026/12/519999.html": {
+      "checkedAt": "2026-12-29T09:25:20.617730+00:00",
+      "description": "教机器人新本领，只需三步",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-6.gif",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/519999.html"
+    },
+    "https://www.qbitai.com/2026/12/519988.html": {
+      "checkedAt": "2026-12-29T09:25:20.617730+00:00",
+      "description": "“Agent一天，地上一年”",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/783a1fc4fa1f49403f503a683eca2b58.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/519988.html"
+    },
+    "https://www.qbitai.com/2026/12/519965.html": {
+      "checkedAt": "2026-12-29T09:25:20.617730+00:00",
+      "description": "在慢行业里做确定的事",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/a47c41ced461f0dede562f8de96bb725.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/519965.html"
+    },
+    "https://www.qbitai.com/2026/12/519961.html": {
+      "checkedAt": "2026-12-29T09:25:20.617730+00:00",
+      "description": "",
+      "image": "https://www.qbitai.com/wp-content/uploads/2019/06/200.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/519961.html"
+    },
+    "https://www.qbitai.com/2026/12/519952.html": {
+      "checkedAt": "2026-12-29T09:25:20.617730+00:00",
+      "description": "工业仿真迎来Scaling新维度",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/7fe00697838560a0124ba45593722621.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/519952.html"
     }
   }
 }
