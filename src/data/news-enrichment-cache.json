@@ -7541,7 +7541,75 @@
     "12af9d3a1c509b3342db3605e4eb7a8829cc229ddd1af93407f567f3a1c1a114": "10个插件 Will 10x你的克劳德",
     "cbe36d2c4db87a1ae5f3ec8dbe5f51470544590c776d3fcc42f1df4896af1f2e": "Claude AI模型和Claude Code随着每个新版的发布,都变得越来越聪明和强大.但即使是最聪明的AI模型...",
     "308d73e3e8c71679ef40873b6489015783e0ec24953ba07d9a08e62f2615f00a": "长链-核心=1.9.8",
-    "0b103e56a4b0df3e0d5509f5f89e118ba185fbb810555f459f80131c9b12f6f6": "自langchain-core == 1.9.7 发布(core)以来的变化: 1.9.8 (# 42700) 固定(core):在转换消息dicts(# 42696)时保留已声明的消息字段."
+    "0b103e56a4b0df3e0d5509f5f89e118ba185fbb810555f459f80131c9b12f6f6": "自langchain-core == 1.9.7 发布(core)以来的变化: 1.9.8 (# 42700) 固定(core):在转换消息dicts(# 42696)时保留已声明的消息字段.",
+    "e1c113e9d82aa8e93142876e4b07c327984aade799c30c1cd981c0c9aaf3de98": "Niels Provos在bcrypt,蜂蜜壶, AI代理, 并想象事情是如何出错的",
+    "95df5bb3b66e7f8635121b9f1b619145ebac085ce58bd5ecc796076fb6b5da15": "bcrypt的共生者谈到加拿大写密码, 指称黑客的诞生, Google 安全浏览,",
+    "73ae6db90ea708903a9edd3b56f094ee0d3bbffc183554bd6cacf4abd7f352e1": "安全可领养、升级风险:授权定价的信息和一致性",
+    "0c9817c72078d2773594e2fa11d3e37f4a1256b95a76223ea8cf4954a5e53a65": "卖方将定价委托给一个人工智能代理商,该代理商私下观察关于买方价值的信号,并将利润最大化,加上买方盈余的美元乘以0美元。通过设定单一价格下限,销售者可以保证至少是按统一定价的最高预期利润M$.然而,向代理人提供更多的信息可以抹去个人化的所有收益。即使卖方既了解新旧信息结构,又重新优化价格底线,潜在损失也可能是巨大的。平均美元正净值的每个有限分布和每个初始",
+    "4803cab2450b859c247cc91966c472906d4c6d7bb35e759162837f0aaadd09f6": "合成反事实网络",
+    "16a3a68ecc2599bdd8b6aa9bd9513370bdaf6052ce9a35b1cb6f1453f2392a94": "我们提议采用合成反事实网络方法,用以估算一个网络如何应对仅在其他网络观察到的治疗干预。研究人员在干预前观察目标网络和固定数量的捐助方网络,在干预后只观察捐助方,而干预后的反事实连接概率则是目标网络中每一对的概率。然而,由于网络规模不同,缺乏节点对应,由两个缠绕的异质源组成:",
+    "41c220d0ec65cfc1676971bfdfa144354eed3fba1a28bf245eb0a956d5f2e1c9": "解码未来:人类经验的演变",
+    "ba915238910d2b40810b0b7d1d9378ac923827dc1a5b557202bc7a320b3f891e": "当无所不在的智能扩展了我们能体验的东西,我们能创造什么,我们能想象什么时,会发生什么?在第一次解码未来时,我提到我曾经尝试过作为研究助理的ChatGPT。三年半后,ChatGPT帮助我研究,写作,编辑这篇.我开发了这个论点,选择了例子, 并指导了插图,这是ChatGPT生成的。我认为这在开头就值得一提。12月21日,Anthropic公布了一次博览会的结果",
+    "c5b77fabd1c1b4554a7b8faa078ad3093be00dd5378ecc27ab73544868466b37": "对 Sparse 神经网络递归的最小- optimal 估计和偏差推论",
+    "053f465442c29dffbb97540749a1e1f7302e514769242fd03aab59293c6cc5fc": "本研究考虑了与神经网络的非参数回归.我们用稀疏的神经网络来模拟回归功能;也就是说,少数的重量和偏差是非零的,而参数数量可能超过样本大小.对于受过$\\ell_1美元罚单的神经网络,我们首先显示,当回归功能是贝索夫空间函数的构成时,估计回归函数会达到平方估计误差的最小率,直至对数系数。那么,对于一个在神经网络应用的 稀疏参数附近的 受罚估计器",
+    "ab962a84f189bbe78a1105e8bdb339f74915ddfa5e1072a271f0f7dde75fc592": "第865集当你把29个七指SaaS创始人放进房间时会发生什么?",
+    "cf82b0995b2d0e490a4364c478a6d644695dc37f1f9013c76dd8de5e88f3fb4e": "拆掉扬声器让七位人物创始人互相教练后会怎样?.在本集中,罗布·沃林(Rob Waling)和亚历克斯·麦奎德(Alex McQuaid),TinySeed的VP节目,走过Tiny Summith,这是一次在坎昆举行的小型活动,29位创始人全部超过1MARR,没有一张幻灯片.他们分享了成长和人工智能防腐上午的结构,将同龄人的房间变成有用的联系的练习,以及每个人的戒备下来的卡塔马兰时刻.我们讨论的主题: (2:39) –为什么小首脑会议没有演讲或幻灯片(4:31) – 破解29个7位人物创建者的房间(7:11) – Lea",
+    "3e53b167fe7a29ba1f0ce8a94e99d8d866c8b41115d8aa1135af44db037d0b8c": "我写了自己的AI大纲。下半部分教给我的。",
+    "5bcc7cc52f0fb3238c90e24c0f1e2962ac588d2fbcad89cac23baf309b4793f4": "两个现场的AI演示, evals, 以及所有为我计划课程的老师,现在12月底。请任何老师或经理注意节日,如果你是新来的:今年夏天,我不断看到同样的AI技能,我想把自己变成高级产品设计",
+    "224305921b95d705c90042c494d728c349b939e30da4e946e15da58f8fdc6b40": "SoK:权力下放经济学",
+    "4b647ffc2a542db5358a9c929d16fd7b6a4e05a30b3d3a3fc91507c2b6e13276": "为什么人们会选择分散权力,为什么同一批人随后会把权力委托给少数人?我们研究将权力下放作为一种机构的选择,在这些机构中,知识的分配、行动的动力和控制权的分配是共同决定的。充分利用现有知识的安排可能使人们没有多少理由首先获得这种知识。根据组织经济学和机制设计,我们通过区块链市场、数据市场和分散的人工智能来关注这种紧张。我们比较一下",
+    "bf6e675cba2121c147d34558a1f0b0500f2d5627e75476abec062ec18fe2741a": "手动V.自动化无障碍测试:每个人失败的地方",
+    "1ee95a70909c51e2775344b2dc2b81ab22d158671b93380c539c6e8890b073ca": "优先提供无障碍环境有利于每个人,从残疾人和非残疾人到企业和更广泛的社区。测试对于实现这一点起着关键作用。以及为什么将两者结合起来有助于发现更多的无障碍问题。",
+    "0b898b0964a570383ef5c039b007bfdc6e182af15c1893f561cf5b114a3f83ac": "跨异质旅行调查模式选择通用全方位语言模型",
+    "e2f4ae7734f72ad2cd8b06554f728a7dcb52e4a743f0eb34e58eaeba05eff94a": "我们开发了一个基于实用的语言模型(UGLM),用于模式选择,从单一结构内的各种旅行调查中学习,同时保留特定调查变量并明确容纳缺失的信息。专有域的调查语言通过通用词汇和语法代表旅行者特征,旅行条件和运输替代方案.该模型通过一个共享的解码器将两个互补的学习头组合在一起:一个自动递归语言模型头来预测连续的符号,一个基于随机效用最大化的效用头.",
+    "762caa382702bafa8ecd7aadbd29db0644e5f642192020634cdfc49998eb3ba7": "假设有限的自递性条件持续时间模型,可能为无限平均值",
+    "1e617711ae59377761f8948e55656b156a045697308130bd89f057ba46868c49": "我们开发了自递性有条件持续期模型的估算和推论方法,其高维矢量为共变量和稀疏系数.我们利用模型的对数线表示,提议在不同的异质性条件下采用两个估计程序。第一种是将最小平方的LASSO与准最大概率估计相结合,而第二种是这两个步骤之间的替代,以适应共变量和潜在状态之间的依赖。在高维度环境下,我们确定由此而来的估算器的趋同率,并开发一个非偏差",
+    "2fdb0aac291d7504ad1de6aa865f0b73ddc476e21c246553d9617ef5c3381492": "通过谣言实现透明",
+    "9e271462d19070431539226f93c415e9712235c466c4b82ac89b0021cdb5c0c1": "谣言在社会生活中普遍存在,往往被视为阻碍信息共享。然而,我们表明,即使没有任何信息的谣言,也可能得到知情方可能拒绝提供的信息。我们利用可核查的披露模式,表明谣言如何削弱对隐瞒信息的鼓励,使其无法持续,从而促进更大的透明度。我们的实验支持了预计的离职激励,发现整体上接受者推论更差.进一步的分析显示,这源于信息收益和谣言之间的紧张关系。",
+    "282d4da6a3ed937acbf20fce4ec1cef481f4b77cf183fc24a8c21badf1f987fe": "推论限制语文模式出卖人在统一价格拍卖中的默认串通",
+    "63b9856eabc437a4be14be756e6a80abf56c43d920e7b31d35af1ec959ebe6a0": "公司将定价和投标委托给算法,竞争主管机构询问这种算法是否可以未经协议而串通。大语言模型(LLM)是候选投标代理商.在一次统一价格拍卖中,每个卖方提交价格和数量块的供货时间表,一份价格清空市场。早前的两项研究将这次拍卖中LLM投标人的价格与竞争性和Nash参考比较.每人给投标人一个数字来选择,一个加价或者一个斜坡.对这次拍卖的任何研究都不允许LLM确定每个区块的价格和数量.在这里,我们测量f",
+    "5c2c184d7b41600e4d7e105e60ec4be053eb1e2450a630a7b17a716b63444fec": "当通信设计替代信息设计时",
+    "b52473c7003837a99ccf16eddf355edb4c9e55e8229a495c18321f2c0e3cd78d": "在信息设计下,设计师只使用玩家报告的类型来确定每个玩家收到什么信息.在通信设计下,设计师为廉价谈话设定规则,包括回合数.两个玩家不能在任何有限的对话中复制信息设计的某些结果,无论规则如何.如果一个有任意偏好不知情的第三方加入对话,设计者可以选择能够实现这些结果的规则.在至少有3个玩家的有限贝叶斯游戏中,两种设计都产生相同的均衡结果",
+    "9efa741d7fe53c46407cfb899231250f19f7e32a3501d33f791060d86807be15": "Stochtical 顺序的动作特征和非参数测试",
+    "763f2c11eb909f869369e11d4809b6a435349073dd213ad40335d2171932898e": "Revolution: 递归自演化代码-视频代理",
+    "e9acf5b3307bd2578c33bdec4c870142c858c6c823a49047c6e47b3073ec7196": "代码视频代理使用3D程序来进行场景,并渲染指导视频基础模型的代理视频.然而,代码和视频模型之间的合作仍然面临跟踪不足和跟踪过度的双重挑战.生成的视频可能会偏离代码中规定的交互时间,同时忠实地复制代理视频的粗糙外观.这使得难以制定一般战略,以决定哪些守则应当明确控制,控制程度如何以及如何将这些限制传达给视频模型。因此,我们提出Reelvolve,一个框架",
+    "e8b67d66f786db7f99259cea2f98656e1c13afc3d61137b6c840630b89332f6e": "年龄 AI:劳动力年龄、人口更新和自动化速度",
+    "a7686f9e8a2f6a3c9756784b840bb15524d2fdc028ee91f847bee001bfe59d11": "老龄化经济体对自动化的需求可能最大,但利用自动化的灵活性最小。我们区分两个人口边际:工作暴露的工人的年龄和劳动力的更新。在一个调整能力有限的模型中,校准到美国.劳动力市场数据,年龄主要影响调整成本和社会最佳采用速度,而更新主要影响AI的收益。根据基准校准标准,在接触初级工人时,采用速度应最慢。老年工人的收入恢复较弱,收入较高",
+    "d2b1b42307f272394d9aba524a86d74b99cfa69a9645c46c1511a25be9c37c6e": "LexA: 扩展语言模型适应超越 GPU 内存",
+    "79a1dcd46899bca33ab59c25f1c130ca231b305b18e57b2d09ac6e17eb5e6c42": "参数高效的微调(PEFT)可以改造预训语言模型,但缩放可训练能力一般会增加GPU内存成本.我们引入了LexA,这是一个CPU支持的词汇适配器,通过CPU驻地嵌入库和紧凑的GPU驻地模块来衡量培训后的能力.LexA从适应体中选择信息化的词典模式,并通过依赖上下文的格调将其嵌入冷冻骨干中.可预测的语法地址使得可以及早进行预选和精细的CPU-GPU传输,同时很少访问和",
+    "f9ef8744243ca525dc4b78fb10aab5b67ae682a852efc1e8e07b6b6efaf82f8c": "摩洛哥公共采购游戏II:完整信息下的成本",
+    "e952469621735420d18c61d939aac09568f4c329cc3caf8d87e4c23df95df879": "自2023年以来,摩洛哥的公共工程和服务合同是根据参考价格授予的,该参考价格是行政部门估计数与投标平均数之间的中点:最高的出价不超过它胜出,如果每个出价超过它,最低的出价获胜。当投标人承担他们都知道的费用时,我们研究这一规则。成本使得游戏的不连续性更糟糕:游戏在一个大的成本区域没有更好的备份安全,而回报从来不是准空.但是成本也创造了纯粹的等价,没有这些成本是不存在的.两次出价",
+    "b8fe9f3734dea3d4ca7a64f1b41bf410fe8806e0158ef835456b1fbdb369ca0c": "Byond Basic Scounts:经过精细校正的小型语言模型后,对接受和正确性进行的不雅审计",
+    "28057642ec7eb7b93112ab01181a0888e94d98bdbc716a0be5f3fd881e8267e4": "微调可以提高基准分数,同时降低答题准确度:在GSM8K上,Gemma 2 2B的监督微调(SFT)可以提高联合成功率,评价者接受和标记正确的答复比例为9.11个百分点,但在相同的问题上将提取的答题准确度降低10.89分.我们引入了Paired接受-校正审计(PACA),该审计将SFT前后的回复进行配对,并分别跟踪接受和正确性.对三个英文基准的15个检查站(270M-8B)进行了审计,并有300个问题,其中五个是600个进一步问题",
+    "971fbb8b38839bb88b8cbea7ab61019867da318011ad3857dc950a9b09fc00e1": "位置数据能否解释物流集群?空间反馈、相关冲击和图表神经网络",
+    "04aae92e38951c1905016048f77363134bbbeb6c786c523154280de7db3b3a45": "仓库集群的原因是,公司相互受益(反馈),或邻近地区拥有数据未记录的优势。只有反馈意味着,补贴的仓库将其他人带到附近的地区。本文审视了空间杜尔宾模型(SDM)或图神经网络何时可以区分两者.在单一图中,当共变函数吸收外溢效应时,交换反馈系数和相关冲击使结果的分布保持不变,如果区级冲击不相关,则没有第三个模型适合.对共变多远的限制",
+    "7c1d37cf076a3aaa00ce608b532bdc5da6aa8c6b543321cc1f1f22ac3b2ce187": "与适应性LLM Cascades进行自主交易和学习",
+    "cae67adbf3948915586ffe6744899766a9ee71047a85dd4292ec932cefd7b3ff": "我们提出了一个适应性系统,两个模型,一个是大老师,一个是小学生, 在一个在线部署的情景下形成一个级联。随着查询流进入,一个路由器会决定每个查询是否需要教师模型.我们不断更新路由器从更强,更大的模型到较小的学生,只要有人问起更大的模型。这形成了非固定系统,路由器和学生都不断适应.过程权衡了系统的整体性能和小模型的自主性,反映了comp的隐私.",
+    "80e29bd4af48f95f9c5bb38fa41c4a0cbded418b9089bfd0cbca95ee8c44b7d6": "识别联系人:对政策效果的推论和不清晰的结果",
+    "2157352e2bff04cbf013add8ff985d50579bd5a9885177b3bae23ad948776bc7": "法官-留任设计往往通过按法官的估计宽大处理和对各组结果进行比较的方式,将法官分成几组进行测试。当法官的宽大处理接近群边界时,采样错误可以将该法官放入错误的群中,一个有效的设计然后可以失败测试.在模拟20,000个病例中, 最近的测试拒绝了一个有效的设计 37%的时间在5%的水平,尽管它的靴子重新估计了这些组。同样的不确定性限制了每个有效测试的能力.我提出一个测试,可以比较 评委成对 并允许对对 排名在wr",
+    "dab02b61a7ffd517971f9528d1bb2eebb3856e7ec893aaf317bf9d0a84db8c3a": "RISTO 和 Interday 上下文: 用于预测限制命令书中键方向的参数化顺序书",
+    "411b78192b14cccafe5cb07662d01b59c9142536c9decdaab35856242d08ead7": "我们研究了从限序书(LOB)事件预测中价方向的两个方面:输入表示和时间模型.在94天的LOBSTER数据中对AAPL、TSLA和NVDA进行基于信心的歧视、校准和推断延迟性评估。为了隔离表示,我们修补一个LSTM和一个变形器分类器,只改变输入.我们引入RISTO(Relative Invariant Structured Tokenization for Order Books),是一种将离散嵌入物与连续残基结合的保理剂,并与LOBERT风格的联-vocabulary enco进行比较.",
+    "eb775be35fb74edf8d76515e542dcb1bc72a1cf572a88fc01fd60f7771e0a1d5": "测试法官的宽容设计:当法官难以排名时",
+    "d833ce0acb6fc0dbf33c777b8e7adda186c32716630dc178fb50ba2dcae0b84d": "DSparse:用于并行分镜解码的长文 KV检索",
+    "439d958b4b90f1316a109d9b2a09d315fb6ea0ce67a2ca3ddee9fc9e236df88d": "平行的投机性起草者以目标隐藏状态为条件,在一次前传中提出多个令牌.随着序列的延长,缓冲和关注隐藏州的完整历史变得日益昂贵.将起草者限制在本地窗口内可以限制这两种成本,但可以排除更早的、生成后再出现的段落。我们显示,少数目标关注者优先关注其随后的象征与即将到来的延续相吻合的位置。此信号在起草开始前即可获得.在此基础上,我们介绍DS",
+    "77789e5a2d95f08b3193efd54d1c0b32ccf10ee1bc742e7ffc92b9218eee792d": "Nash Equilibria在战略风险分担方面的多重性和独特性",
+    "ce16d7cd28b7e48f461a9f5fa7f6a416b61856b430abe59cf49393bdd6c55679": "Anthropelos and Kardaras (2017, Finance and Stochastics 21(3):815-865) CARA风险分担游戏中Nashqualibria是否与3个或3个以上代理独有,则未公开.在有限的国家空间上,我们分类:在最多3个代理人或最多2个状态下,平衡对所有的风险容忍度和信仰是独一无二的,而至少有4个代理人和3个州存在风险容忍度,非空洞的开放信仰至少给予3个平衡。三种特质的特异性 占据着任何可能的空间在同等的承受风险能力下,平衡对四种因素来说是独一无二的;",
+    "6b7de10f937215fb4cf33df7894f0ba8d5e61f3249a6810ff466af5afb460d3c": "SWWC-BNF:中国文字层面的可计算六写形式主义,从内语学习到LLMs的精细内化",
+    "aa0a6e0b6027d7e3e90e12c09ac00fcef3a8668297ee4e310137cc3b70ffaaab": "大型语言模型(LLM)将汉语化合物读作子词符号,使字符间的关系隐含:jisuan\"to computing\"和suanji\"to schem\"共享其字符而非结构.SWWC-BNF(Six-Writings Word Coding in Backus-Naur Form)使这种结构明确,将每个化合物写成一个操作者树;以其字符级对应的SWPC-BNF,给汉语提供了可解释和可计算性的递归表示.我们提出完整的v2.2形式主义,有29个操作员分四层.在较早的作品中,商业LLMs应用了gramm.",
+    "059a3d10a1837942e6944fd8f156b36911ac38bc73c992edf9da65297a6bc574": "有限需求波:学习、供应、广告和订单",
+    "63d0df36423c8ccce0fd384fe6cce99879802589521f6bc77d8015b3ff73d734": "我们研究早期需求信号如何指导订单,货架分配和价格.对于波依森的到达者来说, 以理查兹的累积强度,我们给Kullback-Leibler 与早期指数增长的分差 带来了非同寻常的强烈约束。对于两个有相同前题的有限波,我们从最坏情况下的预期绝对误差和缩放高峰时间得出较低的界限。我们把及早投入供应的福利费用与因预测错误而造成的损失分开。我们得到的达到的限制,对不兼容的架子目标作出决定的最后期限, 以及最佳显示chedu",
+    "ec4180ec0daf0b24f7af31bb9cbb24b8c4fd91e23e2ed0e3f61b40edf4b1870a": "CodeWorld-Bench:评价从场景建筑到视频合成的代码到视频管道",
+    "a97131ca9730e7be869ee77fe86941906d94051257136df7f13d30c35600002e": "在代码到视频生成中,一个编码代理写一个场景程序,其渲染指导视频合成.提供参考动画让我们测试一个生成者遵循计划的情况,但创造该计划本身就是任务的一部分。为了评估整个管道,我们引入了CodeWorld-Bench,它把预定拍摄的录音与可编辑的参考程序结合到6个任务家庭.每个程序都为在同一镜头上比较发电机提供了共同的指南.重放显示所请求的动作发生时间以及相机在采样时间捕获到什么.我们评估最后的录像",
+    "56fb6a57d3bcbdc44ef026f7d49afa80a00c52eabf8bf016d8931f92c8c431fd": "悬殊差异的可信ATT",
+    "748e28be3932e3985647bbae9b033704688cef70b56e93f458a66a8072741a89": "差异取决于平行趋势,而趋势往往不能准确维持。在错位设计中,如果组群在不同的日期采取治疗方法,则某些组群的假设往往比其他组群更可信.这种差异在平均治疗对被治疗者(ATT)的影响方面没有作用,而受治疗者(ATT)按其大小对组群进行加权。我们提出可信的武器贸易条约,使其成为定义的一部分。结果是对包括每个群体但倾向于接近平行趋势的人口的因果关系。我们估计是巴伊西亚式的",
+    "680bd2d2ccdd35ab3b935f87a67ca5ba245c78689c512b6786d88b383c19dc10": "恒定共享: 计算- Optimal 递归自我改进",
+    "d105fd126f143e3293ec6abbc553c7fa689efaab0894b0457c7968e62bedcd67": "自我改进的AI系统重写自己的提示,代码和代理,然而对于何时停止改进和开始部署并没有原则性的答案.两者都利用一个模型调用的总预算。在数以百计的快速优化程序中,GEPA和HyperAgents自我改进到完成(全运行基线),其正确答案比不改进基线要少。许多循环在进度停滞时停止,但停滞的循环在下一轮和刚刚改善的循环一样多。我们证明,如果版本,包括初始版本, 随机顺序到达,等待",
+    "5e2406759bdacd1320f5a4fd20814d75639c80e22427be8f9802db420503d97a": "政策游戏的Open-Loop Nash Equilibria何时存在?计算身份",
+    "de86e3710c6c218374574a4a1c6eb2d7bd91006e2dd549744ca698dd913b80bb": "Open-loop Nash 政策游戏往往缺乏仪器研究者想要使用的独特平衡.利率战略因利率挂钩不确定而失败;对财政当局而言,除非相互影响强大,否则只有在债务增长快于决策者与固定工具的贴现系数逆向增长的情况下,这些战略才能发挥作用。在市场完备的两国新凯恩斯主义模式中,通货膨胀策略在强大的支出转换下可能失败,在粘着的价格下有一个封闭式的边界.一种经济刺激中排除了决定性因素",
+    "43527afb44cae0fcb77176cc1d6c478ef2736ee5fed5b4d94976e9a3e4003d18": "RoPE-Filter: 识别长文本数据选择的远程依赖",
+    "7b04edd22d0875a14e3dd6fae940de1bdfbcf4134b6ce47e787cd4f6386e433d": "长写模型是大型语言模型的核心能力.持续对长文本数据进行预训是扩展模型上下文窗口的标准方法.有效的长文本扩展需要具有强长远程依赖性的数据,但仅仅增加训练序列的长度并不能可靠地提高长文本能力.在这项工作中,我们引入了频率波段选择增益(FSG),这是一种远程解析度量法,它量化了单个RoPE频段如何在相同的相对距离上帮助区分按键和其他按键.",
+    "e78ebc4f49325482223372b19662961e87cb31d31eb667169d12be452efc1439": "Bayesian Games 的公交与私人通讯",
+    "c1d8d80fc5f1b993b61c15b8778dea45becd7e8e6a3c3dbb10384635b11cb3e2": "本文考虑了设计者观察玩家私人类型的信息设计问题.假设它们与边缘产品之间的共同分布类型和绝对连续性,我们表明,通过在有限动作游戏中通过私人交流而实现的每一种平衡结果,也可以通过保持隐私的公共交流来实现。在不利的平衡选择下,公共传播可以在具有战略互补性的游戏中复制最小和最大的等效.更普遍地说,在适当的定期性和绝对性下"
   },
   "articles": {
     "https://blog.cloudflare.com/clef-decision-models/": {
@@ -40726,6 +40794,244 @@
       "image": "https://i.qbitai.com/wp-content/uploads/2026/12/7fe00697838560a0124ba45593722621.png",
       "kind": "原文配图",
       "imageSourceUrl": "https://www.qbitai.com/2026/12/519952.html"
+    },
+    "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/": {
+      "checkedAt": "2026-12-29T17:54:27.473269+00:00",
+      "description": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge.",
+      "image": "https://blog.github.com/media/blog/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/header.png",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/"
+    },
+    "https://w2solo.com/topics/9005": {
+      "checkedAt": "2026-12-29T17:54:27.473269+00:00",
+      "description": "",
+      "image": "https://indiehackers-1251406926.cos.ap-chengdu.myqcloud.com/hackers/7cl3u.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://w2solo.com/topics/9005"
+    },
+    "https://arxiv.org/abs/2612.45325": {
+      "checkedAt": "2026-12-29T17:54:27.473269+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.45325"
+    },
+    "https://sspai.com/post/121846": {
+      "checkedAt": "2026-12-29T17:54:27.473269+00:00",
+      "description": "除了首页时间流和侧栏的精选展位，少数派 Matrix 社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启 Matrix 周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。 上周社区速递：社区速递 171｜iPhon",
+      "image": "https://rssfile.sspai.com/2026/6/30/article/831096df-1239-9d40-8cb1-c42319e8f9f3.png?imageMogr2/auto-orient/ignore-error/1",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://sspai.com/post/121846"
+    },
+    "https://w2solo.com/topics/9004": {
+      "checkedAt": "2026-12-29T17:54:27.473269+00:00",
+      "description": "",
+      "image": "https://indiehackers-1251406926.cos.ap-chengdu.myqcloud.com/hackers/7cl3u.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://w2solo.com/topics/9004"
+    },
+    "https://arxiv.org/abs/2612.45254": {
+      "checkedAt": "2026-12-29T17:54:27.473269+00:00",
+      "error": "Article HTML too large"
+    },
+    "https://w2solo.com/topics/9003": {
+      "checkedAt": "2026-12-29T17:54:27.473269+00:00",
+      "description": "",
+      "image": "https://indiehackers-1251406926.cos.ap-chengdu.myqcloud.com/hackers/7cl3u.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://w2solo.com/topics/9003"
+    },
+    "https://arxiv.org/abs/2612.45246": {
+      "checkedAt": "2026-12-29T17:54:27.473269+00:00",
+      "error": "Article HTML too large"
+    },
+    "https://www.startupsfortherestofus.com/episodes/episode-865-what-happens-when-you-put-29-seven-figure-saas-founders-in-a-room": {
+      "checkedAt": "2026-12-29T17:54:27.473269+00:00",
+      "description": "What happens when you take away the speakers and let seven-figure founders coach each other? In this episode, Rob Walling and Alex McQuaid, TinySeed's VP of Programs, walk through TinySummit, a small event in Cancun with 29 founders all past $1M ARR and not a single slide. They share how the grow",
+      "image": "https://www.startupsfortherestofus.com/wp-content/uploads/strou-twitter-2022.jpg",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://www.startupsfortherestofus.com/episodes/episode-865-what-happens-when-you-put-29-seven-figure-saas-founders-in-a-room"
+    },
+    "https://arxiv.org/abs/2612.45046": {
+      "checkedAt": "2026-12-29T17:54:27.473269+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.45046"
+    },
+    "https://decohack.com/producthunt-daily-2026-12-29/": {
+      "checkedAt": "2026-12-29T17:54:27.473269+00:00",
+      "description": "AI Engineering from Scratch：从神经网络到生产级人工智能：542节免费课程带你入门；Conjuro：客户的电话、任务和发票，样样都不会遗漏收费。；World Model for Agentic Commerce：在开业前，用人工智能助手对您的商店结账系统进行压力测试。；AIWriteBook：用你的声音撰写、编辑、排版和分发书籍。；Claude Cross-Project Messaging：让你的Claude项目相互沟通吧！",
+      "image": "https://decohack.com/producthunt-daily-2026-12-29/opengraph-image?f8ffb0d666431a57",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://decohack.com/producthunt-daily-2026-12-29/"
+    },
+    "https://arxiv.org/abs/2612.45041": {
+      "checkedAt": "2026-12-29T17:54:27.473269+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.45041v1/smoothing_swissmetro.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.45041"
+    },
+    "https://arxiv.org/abs/2612.44858": {
+      "checkedAt": "2026-12-29T17:54:27.473269+00:00",
+      "error": "Article HTML too large"
+    },
+    "https://arxiv.org/abs/2612.44758": {
+      "checkedAt": "2026-12-29T17:54:27.473269+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.44758"
+    },
+    "https://arxiv.org/abs/2612.44627": {
+      "checkedAt": "2026-12-29T17:54:27.473269+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.44627"
+    },
+    "https://arxiv.org/abs/2612.44555": {
+      "checkedAt": "2026-12-29T17:54:27.473269+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.44555"
+    },
+    "https://arxiv.org/abs/2612.44373": {
+      "checkedAt": "2026-12-29T17:54:27.473269+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.44373"
+    },
+    "https://arxiv.org/abs/2612.45391": {
+      "checkedAt": "2026-12-29T17:54:27.473269+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.45391v1/Reelvolve-framework-v4.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.45391"
+    },
+    "https://arxiv.org/abs/2612.44049": {
+      "checkedAt": "2026-12-29T17:54:27.473269+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.44049",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.44049"
+    },
+    "https://arxiv.org/abs/2612.45385": {
+      "checkedAt": "2026-12-29T17:54:27.473269+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.45385v1/lexa.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.45385"
+    },
+    "https://arxiv.org/abs/2612.44022": {
+      "checkedAt": "2026-12-29T17:54:27.473269+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.44022v1/N2_centimes_R4a.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.44022"
+    },
+    "https://arxiv.org/abs/2612.45380": {
+      "checkedAt": "2026-12-29T17:54:27.473269+00:00",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "https://arxiv.org/abs/2612.43999": {
+      "checkedAt": "2026-12-29T17:54:27.473269+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.43999v1/fig_dfw.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.43999"
+    },
+    "https://arxiv.org/abs/2612.45373": {
+      "checkedAt": "2026-12-29T17:54:27.473269+00:00",
+      "error": "Article HTML too large"
+    },
+    "https://arxiv.org/abs/2612.43979": {
+      "checkedAt": "2026-12-29T17:54:27.473269+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.43979"
+    },
+    "https://arxiv.org/abs/2612.45357": {
+      "checkedAt": "2026-12-29T17:54:27.473269+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.45357v1/memory_selective_prediction.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.45357"
+    },
+    "https://arxiv.org/abs/2612.43978": {
+      "checkedAt": "2026-12-29T17:54:27.473269+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.43978"
+    },
+    "https://arxiv.org/abs/2612.45354": {
+      "checkedAt": "2026-12-29T17:54:27.473269+00:00",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "https://arxiv.org/abs/2612.43874": {
+      "checkedAt": "2026-12-29T17:54:27.473269+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.43874"
+    },
+    "https://arxiv.org/abs/2612.45349": {
+      "checkedAt": "2026-12-29T17:54:27.473269+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.45349"
+    },
+    "https://arxiv.org/abs/2612.43850": {
+      "checkedAt": "2026-12-29T17:54:27.473269+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.43850"
+    },
+    "https://arxiv.org/abs/2612.45348": {
+      "checkedAt": "2026-12-29T17:54:27.473269+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.45348v1/cw057-pipeline-paper.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.45348"
+    },
+    "https://arxiv.org/abs/2612.43723": {
+      "checkedAt": "2026-12-29T17:54:27.473269+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.43723"
+    },
+    "https://arxiv.org/abs/2612.45343": {
+      "checkedAt": "2026-12-29T17:54:27.473269+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.45343v1/law_idea_v6.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.45343"
+    },
+    "https://arxiv.org/abs/2612.43572": {
+      "checkedAt": "2026-12-29T17:54:27.473269+00:00",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "https://arxiv.org/abs/2612.45342": {
+      "checkedAt": "2026-12-29T17:54:27.473269+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.45342v1/4_model_fsg_heatmap.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.45342"
+    },
+    "https://arxiv.org/abs/2612.43542": {
+      "checkedAt": "2026-12-29T17:54:27.473269+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.43542"
     }
   }
 }
