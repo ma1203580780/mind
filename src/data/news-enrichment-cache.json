@@ -7609,7 +7609,18 @@
     "43527afb44cae0fcb77176cc1d6c478ef2736ee5fed5b4d94976e9a3e4003d18": "RoPE-Filter: 识别长文本数据选择的远程依赖",
     "7b04edd22d0875a14e3dd6fae940de1bdfbcf4134b6ce47e787cd4f6386e433d": "长写模型是大型语言模型的核心能力.持续对长文本数据进行预训是扩展模型上下文窗口的标准方法.有效的长文本扩展需要具有强长远程依赖性的数据,但仅仅增加训练序列的长度并不能可靠地提高长文本能力.在这项工作中,我们引入了频率波段选择增益(FSG),这是一种远程解析度量法,它量化了单个RoPE频段如何在相同的相对距离上帮助区分按键和其他按键.",
     "e78ebc4f49325482223372b19662961e87cb31d31eb667169d12be452efc1439": "Bayesian Games 的公交与私人通讯",
-    "c1d8d80fc5f1b993b61c15b8778dea45becd7e8e6a3c3dbb10384635b11cb3e2": "本文考虑了设计者观察玩家私人类型的信息设计问题.假设它们与边缘产品之间的共同分布类型和绝对连续性,我们表明,通过在有限动作游戏中通过私人交流而实现的每一种平衡结果,也可以通过保持隐私的公共交流来实现。在不利的平衡选择下,公共传播可以在具有战略互补性的游戏中复制最小和最大的等效.更普遍地说,在适当的定期性和绝对性下"
+    "c1d8d80fc5f1b993b61c15b8778dea45becd7e8e6a3c3dbb10384635b11cb3e2": "本文考虑了设计者观察玩家私人类型的信息设计问题.假设它们与边缘产品之间的共同分布类型和绝对连续性,我们表明,通过在有限动作游戏中通过私人交流而实现的每一种平衡结果,也可以通过保持隐私的公共交流来实现。在不利的平衡选择下,公共传播可以在具有战略互补性的游戏中复制最小和最大的等效.更普遍地说,在适当的定期性和绝对性下",
+    "fa9f70a1ac445389bdd6688c64335f25aa43df2bb078d1cd977f28a7cca0c907": "我们开发了一个基于实用的语言模型(UtityLM),用于模式选择,从单一架构内的各种旅行调查中学习,同时保留特定调查变量并明确容纳缺失的信息。专有域的调查语言通过通用词汇和语法代表旅行者特征,旅行条件和运输替代方案.该模型通过一个共享的解码器将两个互补的学习头组合在一起:一个自动递归语言模型头,预测连续的符号,一个基于随机效用最大值的效用头",
+    "cc992759ecf508b1a18ab8cbee1aac5e1b2520e2e1589f1b44213e807657f6c6": "本文在设计者观察玩家的私人类型时考虑信息设计.在某些正常条件下,我们表明,在有限行动游戏中通过私人交流实现的每一项平衡结果,也可以通过保护隐私的公共交流来实现。在不利的平衡选择下,公共传播可以在具有战略互补性的游戏中复制最小和最大的等效.更一般地说,在适当的定期性和绝对连续性条件下,价值有限的公共信号足以接近得到最佳保证的Pa。",
+    "46f1941d07793f79b10172bf2700c4c6c908851bf08be69ef91ab24f5346de22": "v0.41.0-rc1 维基月球",
+    "7ea89cd99a86557a8e3908dbe2b4a19cd1d4bba9450c0446d185530019bccec0": "文档:更新桌面开发和应用连接指令",
+    "f5b17d3aac980033db1f3c6d9943654b83b4e7d5f5c709a7860cc2be56dd9da3": "v0.41.0-rc0 (中文(简体) ).",
+    "869baeaf9ab605bf9fa9bcb2a57161c4e48b7edb173743503a832fe0ae675386": "app:将重复的macOS可执行文件替换为小Squirrel Lau...",
+    "e21253ae908862f9f0f2cb8dec967bbe15911d3554a933e07b9a51032d2bee9d": "你最有价值的设计技巧之一就是解释你拒绝什么",
+    "eec8f9a8905775692022f45f26f50b3676f952cbcab4f7fca46748071c9073ec": "感觉就像第二大自然 是你的团队需要听到 继续阅读UX集体。",
+    "0b1e882325b27743425bafc22fbb542e185bfb23cca0f0acfdc854833f986a69": "8 个提示以提升您的克劳德设计",
+    "17f2f3f672d7aa81147077eaaff137b30e0f71bf1ee1f85a597a4327fa53f59d": "最新的Claude AI模型使得制作非常精密的设计变得如此容易.无论你创造什么样的设计,",
+    "7af034a760217c89586efa0fc8cf4fc0ab092625511229db3c2de44c13c1678a": "各机构根据《社区再投资法》条例发布年度资产规模阈值"
   },
   "articles": {
     "https://blog.cloudflare.com/clef-decision-models/": {
@@ -41032,6 +41043,48 @@
       "image": null,
       "kind": null,
       "imageSourceUrl": "https://arxiv.org/html/2612.43542"
+    },
+    "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc1": {
+      "checkedAt": "2026-12-30T06:03:27.968078+00:00",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. - Release v0.41.0-rc1 · ollama/ollama",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc1"
+    },
+    "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc0": {
+      "checkedAt": "2026-12-30T06:03:27.968078+00:00",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. - Release v0.41.0-rc0 · ollama/ollama",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc0"
+    },
+    "https://solo.xin/topic/6577": {
+      "checkedAt": "2026-12-30T06:03:27.968078+00:00",
+      "description": "我们是做住房租赁 SaaS 的团队，在北京长期储备两个全职岗位：AI 应用研发工程师（Agent 方向）和 AI 产品经理。两个方向月薪均为 25K–50K，本科，工作年限不限。 在这里做 AI，会遇到什么问题？ 举个例子。租客说「下个月不续了」，管家打开系统，需要先确认合同哪天到期、对方是到期不续还是想提前退租。一…",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://solo.xin/topic/6577"
+    },
+    "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm": {
+      "checkedAt": "2026-12-30T06:03:27.968078+00:00",
+      "description": "The Federal Reserve Board and the Federal Deposit Insurance Corporation today announced the 2027 updated Community Reinvestment Act (CRA) \"small bank\" and \"int",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm"
+    },
+    "https://www.ithome.com/1/049/591.htm": {
+      "checkedAt": "2026-12-30T06:03:27.968078+00:00",
+      "description": "甲骨文向博通借款至多 157 亿美元，用于采购 OpenAI 定制数据中心芯片 Jalapeño，采购总额或超贷款规模。芯片或由甲骨文持有并出租给 OpenAI。此外，甲骨文与英伟达曾就融资采购芯片磋商，但因融资结构分歧，谈判进展不明。#OpenAI# #甲骨文#",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/049/591.htm"
+    },
+    "https://www.ithome.com/1/049/579.htm": {
+      "checkedAt": "2026-12-30T06:03:27.968078+00:00",
+      "description": "中国支付清算协会表示，初步核实，目前主要是与银行机构和支付机构直连的企业端的财务系统遭到零星攻击。支付机构未接入企业与银行机构间的直连付款通道。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/049/579.htm"
     }
   }
 }
