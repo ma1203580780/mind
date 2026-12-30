@@ -7620,7 +7620,9 @@
     "eec8f9a8905775692022f45f26f50b3676f952cbcab4f7fca46748071c9073ec": "感觉就像第二大自然 是你的团队需要听到 继续阅读UX集体。",
     "0b1e882325b27743425bafc22fbb542e185bfb23cca0f0acfdc854833f986a69": "8 个提示以提升您的克劳德设计",
     "17f2f3f672d7aa81147077eaaff137b30e0f71bf1ee1f85a597a4327fa53f59d": "最新的Claude AI模型使得制作非常精密的设计变得如此容易.无论你创造什么样的设计,",
-    "7af034a760217c89586efa0fc8cf4fc0ab092625511229db3c2de44c13c1678a": "各机构根据《社区再投资法》条例发布年度资产规模阈值"
+    "7af034a760217c89586efa0fc8cf4fc0ab092625511229db3c2de44c13c1678a": "各机构根据《社区再投资法》条例发布年度资产规模阈值",
+    "5cc43940a88229d6e9aaa3a363613dcba0b2dc187ea04c22bd4eed0c1e9ddaa7": "微型策略:他们复制了这个 $30K 的终身 SaaS 交易",
+    "6233ce17a59d712c0e530a72c6a82b784b649c933255292cad54e47e8de995b0": "终身交易感觉像轻松的钱, 但他们真的是一个免费的计划 现金前。我打破了他们通常失败的原因, 改变我思想的例外(Youform), 以及用拇指做正确的事情的规则。来自Pod卫视YouTube上的这段视频的链接 订阅Rob Waling YouTube频道 创意与电车启动营销的链接"
   },
   "articles": {
     "https://blog.cloudflare.com/clef-decision-models/": {
@@ -41085,6 +41087,97 @@
       "image": null,
       "kind": null,
       "imageSourceUrl": "https://www.ithome.com/1/049/579.htm"
+    },
+    "https://microconfpodcast.com/episodes/microconf-tactics-they-copied-this-30k-lifetime-saas-deal": {
+      "checkedAt": "2026-12-30T14:07:32.212454+00:00",
+      "description": "Lifetime deals feel like easy money, but they're really a free plan with cash upfront. I break down why they usually fail, the exception that changed my mind (Youform), and the rules of thumb for doing one right. Links from the Pod Watch this video on YouTube Subscribe to the Rob Walling YouTube Channel Idea to Traction Start Marketing the Day You Start Coding",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://microconfpodcast.com/episodes/microconf-tactics-they-copied-this-30k-lifetime-saas-deal"
+    },
+    "https://www.eeo.com.cn/2026/1230/1146650.shtml": {
+      "checkedAt": "2026-12-30T14:07:32.212454+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/73C2303C0A2049D8FFB53919320AC8B9.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1230/1146650.shtml"
+    },
+    "https://www.eeo.com.cn/2026/1230/1146648.shtml": {
+      "checkedAt": "2026-12-30T14:07:32.212454+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/73C2303C0A2049D8FFB53919320AC8B9.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1230/1146648.shtml"
+    },
+    "https://www.eeo.com.cn/2026/1230/1146628.shtml": {
+      "checkedAt": "2026-12-30T14:07:32.212454+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/73C2303C0A2049D8FFB53919320AC8B9.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1230/1146628.shtml"
+    },
+    "https://www.qbitai.com/2026/12/520127.html": {
+      "checkedAt": "2026-12-30T14:07:32.212454+00:00",
+      "description": "10余款新品齐发，开发者突破100万",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/30103ce65d1e18b1ea7ca0270e1d8b4d.webp",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/520127.html"
+    },
+    "https://www.qbitai.com/2026/12/520116.html": {
+      "checkedAt": "2026-12-30T14:07:32.212454+00:00",
+      "description": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/70839a7e6494ef0b80998eddaa55ccf3.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/520116.html"
+    },
+    "https://www.qbitai.com/2026/12/520106.html": {
+      "checkedAt": "2026-12-30T14:07:32.212454+00:00",
+      "description": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/3ac17869aaa2fd3c796eca5ffb3fe0d6.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/520106.html"
+    },
+    "https://www.qbitai.com/2026/12/520099.html": {
+      "checkedAt": "2026-12-30T14:07:32.212454+00:00",
+      "description": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/a123899c3ca1600db2cf6319b9e74051.jpeg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/520099.html"
+    },
+    "https://www.qbitai.com/2026/12/520088.html": {
+      "checkedAt": "2026-12-30T14:07:32.212454+00:00",
+      "description": "12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/570a7fe8e16235fe9cb9b3f0f8e9433a.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/520088.html"
+    },
+    "https://www.qbitai.com/2026/12/520085.html": {
+      "checkedAt": "2026-12-30T14:07:32.212454+00:00",
+      "description": "12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/ff339a6a2843f03dab041779d208bb90.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/520085.html"
+    },
+    "https://www.qbitai.com/2026/12/520070.html": {
+      "checkedAt": "2026-12-30T14:07:32.212454+00:00",
+      "description": "12月29日，360集团就近期发生的银企直联系统遭AI攻击事件举办媒体说明会",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/18c3f9fb80c22bbf8c9f8557d8474f2c.jpeg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/520070.html"
+    },
+    "https://www.qbitai.com/2026/12/520049.html": {
+      "checkedAt": "2026-12-30T14:07:32.212454+00:00",
+      "description": "连夜换上DeepSeek",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-46.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/520049.html"
+    },
+    "https://www.qbitai.com/2026/12/520043.html": {
+      "checkedAt": "2026-12-30T14:07:32.212454+00:00",
+      "description": "今天慢的，明天就会变快；今天贵的，明天就会变便宜。",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-45.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/520043.html"
     }
   }
 }
