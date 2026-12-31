@@ -7687,7 +7687,10 @@
     "f434b66ac15ab17d3ca999cd13805761d7cb37b27cf4ac3d05c3d2b1fcbdd5b2": "EchoCUA: 加速计算机使用代理,在托肯斯和屏幕截图上无损失的光谱",
     "eea81e56a13f8d20391b8ce1f3717ac00ccd9620e1d7e214b6cdfbbfca57042e": "计算机使用代理(CUA)在多式联运LLM调用和动作后等待图形界面更新之间交替出现.现有的CUA在解码过程中产生重复输出,并依赖固定的动作后延迟,使其效率低下,使得GPU未得到充分利用.为了解决这些瓶颈问题,我们引入了EchoCUA,这是一个无损失加速系统,它重复了早期的反应,以加速解码和重用后的行动,等待推测的早期推断.在解码时, EchoCUA 将从先前的回复中检索到的候选续作和从轻微的回复合并",
     "4ded7c7012c0ebbf18791628cc9cbf33075a56c2af086e2bf7f4be999f218bcd": "超越波达.顺序草稿的普遍公平",
-    "194bc99be36e0947dcbaec2f2f7c5bd9316d9fc13389436f621397738779f010": "一项草案是普遍的,如果是真诚的挑选保证,对每一个可受理的档案来说,都无妒忌之意。设计师需要知道多少等级的分数?如果连续的缺口向下微弱增加,则每条这样的规则就有一个蛇草稿,长度为2美元。如果差距弱缩小,底分为零,蛇只为标准Borda的倍数.然而标准Borda的足够大的力量以不同的顺序恢复了可行性.两个特工的转弯定义了散步。与前缀或后缀相比,莫诺内漏洞减少最差的比较"
+    "194bc99be36e0947dcbaec2f2f7c5bd9316d9fc13389436f621397738779f010": "一项草案是普遍的,如果是真诚的挑选保证,对每一个可受理的档案来说,都无妒忌之意。设计师需要知道多少等级的分数?如果连续的缺口向下微弱增加,则每条这样的规则就有一个蛇草稿,长度为2美元。如果差距弱缩小,底分为零,蛇只为标准Borda的倍数.然而标准Borda的足够大的力量以不同的顺序恢复了可行性.两个特工的转弯定义了散步。与前缀或后缀相比,莫诺内漏洞减少最差的比较",
+    "0d29da6026d6ceff6a596e56696819bbb2dad3608108b1189b70440192f24173": "拆掉扬声器让七位人物创始人互相教练后会怎样?.在本集中,罗布·沃林(Rob Walling)和亚历克斯·麦克奎德(Alex McQuade,Tinyseed's VP of Programs)走过小微首脑会议(Tiny Summith),这是一次在坎昆举行的小型活动,共有29位创始人,过去1M ARR,没有一张幻灯片.他们分享了成长和人工智能防伪晨的架构,将同龄人的房间变成有用的联系的练习,以及每个人的戒备降下来的卡塔马兰时刻.我们讨论的主题: (2:39) –为什么小首脑会议没有演讲或幻灯片(4:31) – 破解29个7位人物创建者的房间(7:11) – Lea",
+    "1fbe4253a5c8329de1549baca219acbe3cd6f3671427c16fc48b40b68d4d7d71": "在信息设计下,设计师只使用玩家报告的类型来确定每个玩家收到什么信息.在通信设计下,设计师为廉价谈话设定规则,包括轮数.在至少有3个玩家的有限贝叶斯游戏中,两种设计都产生相同的均衡结果集.4轮足够3名球员,2轮足够4名或以上.然而,由于有两个角色,信息设计的某些结果不能在任何有限的对话中重复,无论规则如何。在对话中加入第三个玩家, 使得这些结果",
+    "597ae29b1af329f5981b2e47ccec841bcd7d17d5905114065b16366fe4828d84": "本文在设计者观察玩家的私人类型时考虑信息设计.假设边际类型分布是无原子的,满足一定的绝对连续性条件,我们显示,任何有限动作游戏中的任何Bayes-cor相关平衡都可以作为Bayesian-Nash均衡结果在隐私保护公共通信下实现.因此,任何由私人通信引发的平衡结果也可以通过公共通信来实现.在具有战略互补性的游戏中,由任何私人通信 Po 诱导的最小和最大的平衡"
   },
   "articles": {
     "https://blog.cloudflare.com/clef-decision-models/": {
@@ -41507,6 +41510,83 @@
       "image": null,
       "kind": null,
       "imageSourceUrl": "https://arxiv.org/html/2612.45489"
+    },
+    "https://solo.xin/topic/6583": {
+      "checkedAt": "2026-12-31T09:49:35.352676+00:00",
+      "description": "一个人维护产品、文档、社媒和官网时，最容易出的问题不是写得少，而是同一件事在不同页面上写法不一致：功能数量、支持模型、可用地区、计费单位各有一套说法。AI 搜索在汇总答案时会把这些页面当成不同来源，口径打架的结果往往是被跳过，而不是被引用。先把事实口径表建起来，再谈内容产量。 事实口径表应该记哪些字段？ 至少记五列：…",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://solo.xin/topic/6583"
+    },
+    "https://www.ftium4.com/ux-weekly-302.html": {
+      "checkedAt": "2026-12-31T09:49:35.352676+00:00",
+      "description": "系统的知识来源于对碎片的整理和思考，为了更好地输出系统知识，记录本周我发现的体验设计和思考，为构建系统知识做准备。",
+      "image": "https://www.ftium4.com/attachments/%E4%BD%93%E9%AA%8C%E7%A2%8E%E5%91%A8%E6%8A%A5/ux-weekly-302-cover.jpg",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://www.ftium4.com/ux-weekly-302.html"
+    },
+    "https://www.eeo.com.cn/2026/1231/1148034.shtml": {
+      "checkedAt": "2026-12-31T09:49:35.352676+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/C9D8941042D54FB4234E3655ED3CF1FD.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1231/1148034.shtml"
+    },
+    "https://www.ithome.com/1/050/412.htm": {
+      "checkedAt": "2026-12-31T09:49:35.352676+00:00",
+      "description": "广州日报本月报道，AI 短剧正越来越多地占据部分老年人的日常生活。有人每天观看四五个小时，有人刷到凌晨一两点。还有人把剧中的婆媳矛盾、家产争夺和“逆袭”情节带入现实，与家人产生隔阂。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/050/412.htm"
+    },
+    "https://www.eeo.com.cn/2026/1231/1147972.shtml": {
+      "checkedAt": "2026-12-31T09:49:35.352676+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/C9D8941042D54FB4234E3655ED3CF1FD.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1231/1147972.shtml"
+    },
+    "https://www.eeo.com.cn/2026/1231/1147861.shtml": {
+      "checkedAt": "2026-12-31T09:49:35.352676+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/C9D8941042D54FB4234E3655ED3CF1FD.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2026/1231/1147861.shtml"
+    },
+    "https://www.ithome.com/1/050/363.htm": {
+      "checkedAt": "2026-12-31T09:49:35.352676+00:00",
+      "description": "这起诉讼始于今年 7 月，是最早对雇主使用 AI 软件提出法律挑战的案件之一。此次裁决也折射出劳动者因企业使用 AI 而诉诸法律时可能面临的维权难题。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/050/363.htm"
+    },
+    "https://www.ithome.com/1/050/241.htm": {
+      "checkedAt": "2026-12-31T09:49:35.352676+00:00",
+      "description": "花旗分析师 Fatima Boolani 团队昨日（12 月 30 日）发布研报，对 2027 年网络安全行业提出 7 项预测，涵盖漏洞修复、AI 智能体治理、后量子迁移、系统韧性、厂商与 AI 实验室的关系、“AI 税”以及行业并购。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/050/241.htm"
+    },
+    "https://www.qbitai.com/2026/12/520277.html": {
+      "checkedAt": "2026-12-31T09:49:35.352676+00:00",
+      "description": "",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-9.webp",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/520277.html"
+    },
+    "https://www.qbitai.com/2026/12/520260.html": {
+      "checkedAt": "2026-12-31T09:49:35.352676+00:00",
+      "description": "让前沿模型真正服务于生产",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/f9252810b8931c80899ae05e3e7099ad.jpeg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/520260.html"
+    },
+    "https://www.qbitai.com/2026/12/520243.html": {
+      "checkedAt": "2026-12-31T09:49:35.352676+00:00",
+      "description": "鸡蛋大小，5毫米精度，30米测距不衰减",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/e3e412fab3dd517c1a807547da256033.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/520243.html"
     }
   }
 }
