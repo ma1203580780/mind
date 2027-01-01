@@ -7757,7 +7757,13 @@
     "6f3e28d32ee51907f0518e1d6eb1e144e0c20d5002b83e5b66740c0b1d64afeb": "有多少答案我们应该重试:在正式校正后再优化的限度",
     "e7bd6f8a85730017f968cbcc82ac15a488598d8f408928a926a61b2a20e87c81": "语言模型服务可以使用更大的模型重试困难的请求.由于重试会破坏正确的答案,服务必须决定从排名列表中进行到底的距离.运营商往往在承诺前比较支出上限和价格,但每次设置的风险保障在选择后都可能失败.调整对所有环境的单一处罚可以保护这种比较,但可以阻止盈利性的重复。我们引入了Select(Select),这个框架将符合校正与支出区分开来.我们首先对可交换批量的基线政策进行校准,以控制Probab",
     "3a78f792652b3a72e53f4ac4e35f4537e84ea0df4bac19861047c0b5788ca3be": "超越谈判:地位导向、决策机构、以及消费者迁徙频率",
-    "021812669011779df62a040442f343c5a985ce5bec7ee0cc0bdbaf5fe791c7c3": "消费者争吵涉及积极参与价格的形成,但可能不仅仅反映减少开支的愿望。对美国2025年2月筛选的一次探索性二级分析。点击工人调查(N = 338)将经济态度与地位取向和感知的决策机构区分开来.使用加权最小平方平均值和相差调整的估算值(WLSMV)进行正数确认因子分析,支持一个6个指标的双因子解决方案(比例为chi-square(8)=13.41,p=.098;强力CFI=992;强力RMSEA=.042)。三因素替代治疗储蓄、政变"
+    "021812669011779df62a040442f343c5a985ce5bec7ee0cc0bdbaf5fe791c7c3": "消费者争吵涉及积极参与价格的形成,但可能不仅仅反映减少开支的愿望。对美国2025年2月筛选的一次探索性二级分析。点击工人调查(N = 338)将经济态度与地位取向和感知的决策机构区分开来.使用加权最小平方平均值和相差调整的估算值(WLSMV)进行正数确认因子分析,支持一个6个指标的双因子解决方案(比例为chi-square(8)=13.41,p=.098;强力CFI=992;强力RMSEA=.042)。三因素替代治疗储蓄、政变",
+    "129dfeadb6d03df4294575b33491e9494686f59a10e4a8f2f8b0daef597ea9fa": "对于$n=2元的变量,肯德尔的tau的每个值都可以用高斯复方币实现.我们研究在一并规定美元=n(n-1)/2美元的肯德尔变量的对等关系时产生的限制。拥有不受限制的复方块,可实现的一组基质是剪切的多聚体,这也是四方相关基质的一组.让 $R_ n$ 表示相对于椭圆的体积,所有 $n\\times n$ (Pearson) 相关性矩阵的集合 。我们显示,$R_n$倾向于1美元,每美元1-R_n=o(n^{-\\alpha)$.体积比例为美元中无1。这是关于",
+    "87932676a11db405f78f2a0c235d8aec4944ac5e4eb0c361eb0b757ec4309e76": "v0.41.0-rc2: cmd/tui:从选择器过滤器中删除全部字符 (# 21162)",
+    "4ccebcdb97961e888770ad6e5b41e41242c4b145fa771492766a67913f283ca4": "后空格移除了过滤器的最后一个字节,因此删除一个多字节字符留下了无效的UTF-8,并用数个按键清除.删除单个和多选择器中最后一个 rune 。",
+    "08eae33ca8fe24b17f7afd43218ff500b6ff30e1db040b8b5e365eded4a87203": "宝石,游戏和内疚:我的Duolingo年",
+    "0252b9e7b096fbb22a34ee745467bba751d0dd2322ddca64c3b4e804be08a682": "一位UX设计师用Duolingo移动应用来批判他们的第一年,分享他们对设计如何平衡学习与参与的想法.图片来自Duolingo。作者引证.Duolingo博客的一篇文章仍然让我难忘,“......”。由他们自己的学习团队编写,它分析了早期法语学习者最常做的五个错误:动词调和,性别协议,数字协议,形容词协议和词序.虽然只读了几分钟,我发现",
+    "94cb01d15568f421a2c44ca27477bde5dc0f1910c7208eecf2492fc9473331c0": "代理资源发现1.0和Banyan:连接代理世界开放数据"
   },
   "articles": {
     "https://blog.cloudflare.com/clef-decision-models/": {
@@ -41882,6 +41888,76 @@
     "https://arxiv.org/abs/2612.47353": {
       "checkedAt": "2026-12-31T17:51:04.541272+00:00",
       "error": "HTTP Error 404: Not Found"
+    },
+    "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc2": {
+      "checkedAt": "2027-01-01T06:39:01.855436+00:00",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. - Release v0.41.0-rc2: cmd/tui: delete whole characters from the selector filter (#21162) · ollama/ollama",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc2"
+    },
+    "https://www.eeo.com.cn/2027/0101/1148758.shtml": {
+      "checkedAt": "2027-01-01T06:39:01.855436+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/C9D8941042D54FB4234E3655ED3CF1FD.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2027/0101/1148758.shtml"
+    },
+    "https://www.qbitai.com/2026/12/520408.html": {
+      "checkedAt": "2027-01-01T06:39:01.855436+00:00",
+      "description": "模型能力用于新的行业作业任务",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/dcbd03bf8559e57e1185eef146385c6c.webp",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/520408.html"
+    },
+    "https://www.qbitai.com/2026/12/520409.html": {
+      "checkedAt": "2027-01-01T06:39:01.855436+00:00",
+      "description": "「我们真是一群弱智。」",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/46fa97f7292124a4b66f63918eee00e7.webp",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/520409.html"
+    },
+    "https://www.qbitai.com/2026/12/520392.html": {
+      "checkedAt": "2027-01-01T06:39:01.855436+00:00",
+      "description": "唐诗、宋词、元曲、明清小说、AI短剧。",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/3bd82b325d5a6cc4ff4b1b020be1ea0d.webp",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/520392.html"
+    },
+    "https://www.qbitai.com/2026/12/520348.html": {
+      "checkedAt": "2027-01-01T06:39:01.855436+00:00",
+      "description": "时空稀疏视觉大模型XeeAGI，面世了",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/8fcf28f9b2fec8d2906f0349ddce0f56.gif",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/520348.html"
+    },
+    "https://www.qbitai.com/2026/12/520322.html": {
+      "checkedAt": "2027-01-01T06:39:01.855436+00:00",
+      "description": "连10后都进命题组了",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-30.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/520322.html"
+    },
+    "https://www.qbitai.com/2026/12/520317.html": {
+      "checkedAt": "2027-01-01T06:39:01.855436+00:00",
+      "description": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/6fc4da69d3cd5e2b9c083c6d5c0c5bf4.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/520317.html"
+    },
+    "https://www.qbitai.com/2026/12/520306.html": {
+      "checkedAt": "2027-01-01T06:39:01.855436+00:00",
+      "description": "Halo 的内测特别版 CellAura，面向生命科学研究者、科研机构及生物医药研发团队开放邀请制内测",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/170250cbc7c3091c2c2bf55d0950b1c9.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.qbitai.com/2026/12/520306.html"
+    },
+    "https://huggingface.co/blog/agentic-resource-discovery": {
+      "checkedAt": "2027-01-01T06:39:01.855436+00:00",
+      "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "image": "https://huggingface.co/blog/assets/agentic-resource-discovery/thumbnail.gif",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://huggingface.co/blog/agentic-resource-discovery"
     }
   }
 }
