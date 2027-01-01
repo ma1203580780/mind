@@ -7763,7 +7763,69 @@
     "4ccebcdb97961e888770ad6e5b41e41242c4b145fa771492766a67913f283ca4": "后空格移除了过滤器的最后一个字节,因此删除一个多字节字符留下了无效的UTF-8,并用数个按键清除.删除单个和多选择器中最后一个 rune 。",
     "08eae33ca8fe24b17f7afd43218ff500b6ff30e1db040b8b5e365eded4a87203": "宝石,游戏和内疚:我的Duolingo年",
     "0252b9e7b096fbb22a34ee745467bba751d0dd2322ddca64c3b4e804be08a682": "一位UX设计师用Duolingo移动应用来批判他们的第一年,分享他们对设计如何平衡学习与参与的想法.图片来自Duolingo。作者引证.Duolingo博客的一篇文章仍然让我难忘,“......”。由他们自己的学习团队编写,它分析了早期法语学习者最常做的五个错误:动词调和,性别协议,数字协议,形容词协议和词序.虽然只读了几分钟,我发现",
-    "94cb01d15568f421a2c44ca27477bde5dc0f1910c7208eecf2492fc9473331c0": "代理资源发现1.0和Banyan:连接代理世界开放数据"
+    "94cb01d15568f421a2c44ca27477bde5dc0f1910c7208eecf2492fc9473331c0": "代理资源发现1.0和Banyan:连接代理世界开放数据",
+    "bbd61004cc7bb9ef0c5f240f6c638a266bd304f2ac9d6f3aad4cec835ebc4e0e": "v0.41.0-rc3: app: 固定升级, 移动到macOS上的应用程序 (# 21183)",
+    "e521b3d7afc3c0d84d40383e7f5bf5e70d07103eafce2644ba462f3700bd2ed6": "Apps从浏览器下载中移动,保留了他们的隔离旗,所以macOS从一个临时挂载上运行.升级时,旧版本的上架可以超过它,并阻止了新版本的发射.在安装前清除国旗,就像旧的Electron应用软件那样.",
+    "f5d1191177c53c8fac394cf459e81dffb158fab8d82ea63daa23e24fa47118d9": "确定气候-经济平衡模型中的碳的社会成本",
+    "7a1dbe1933122c51a3eb58f0c933ec16c95ec06e05cb6dda21f2e4e70ec43cc7": "如果碳政策要求,从今天开始,大气碳储存不会增加呢?我们在戈洛索夫等人气候经济模型的棕绿色延伸中研究了这项任务。[\"一般平衡中化石燃料的平面税\",\"Econometera\",2014].在那里,最佳的碳税来自一等条件,因为市场平衡所根据的税收复制了规划者的分配.对于有授权的模型,我们解决了规划者的贝尔曼方程:在完全资本折旧和以下两种能源之间弹性替代的情况下",
+    "45c301fd0b1edbc3fdb62ce72ea48191f184f16514b1a997119669429eb34cad": "具有薄弱因素和特征的高频综合共变估计",
+    "13aa879b5c50ef507e80d7da89e979ea0b4110b8041f782c666d3bf1ee1d420a": "我们开发出一种高维度综合同位素预测器,用于噪声、同步观测到的高频资产回报率以及薄弱因素和未知资产组。全球因素和微结构噪声可以掩盖群体特定信号.我们通过模拟低频资产特性来学习这些组,作为群结构的拉诺时序.团体主要组成部分分析(GPCA)将日内收益集中在团体内,以减少特异性噪音并恢复不同强度的弱群体因素。在群体隔离和正常条件下,GPCA有估计的地沟",
+    "f1bdda5c52d20286d21a2ed50ee94802803d0c8a426d0505d637ec5069d367a9": "动态因果分析的有力推论:巴耶斯对宏观经济学中薄弱工具的方法",
+    "3be5da8700656b60b084e403a19bd367f14d74d3b5ad703ad4fe895509cd4939": "我们开发了巴耶西亚方法,用以推论外部仪器识别出的结构冲击的动态效应。我们的方法依赖于一种对仪器强度不可知的先行性,这样,后行不确定性就适当反映了弱识别,这是宏观经济学的一个常见问题.我们说明如何在局部预测和结构向量自转中实施这一方法。",
+    "3d6109375eb5a7b2b58457e03ebe41cc18c00470eff4a3a6c282a16bea9bb0c6": "研究竞赛模式和大赦国际",
+    "210e50f925090900e3b5591888e15062904867901ca8185a4ff48ba31e12cd2f": "人工智能使得研究更便宜地进行,但对于产生创新思想却做得更少.我们开发了一个研究竞争模式,研究人员在思想和执行能力上有所不同,并通过选择常规和创新项目组合来竞争科学认可。AI扩展了研究产出,但由此产生的更激烈的竞争扭曲了项目选择.随着AI的进步,它可能最初刺激了创新研究,但最终倾向于阻止.AI弱化了每个研究者在创新项目中的份额,然而总的innova.",
+    "613eb1c7ac05ffb64200712e527d16c90ee24f7b52e2eb33bd20c28c5b2be170": "债务扭曲实验是什么时候?",
+    "352b1e4d25bf3045e1414375ad9285499aefeecf6e258007151713776a8382dd": "有杠杆的公司选择哪些项目可以运行,赚取现金和学习。在永久债务和任何技术之下,股东牺牲生产只是为了提高违约选择的价值,损失等于预期的升值。在古典强盗中,没有任何政策能提高这种价值,因此,当股东停止时,永久的债务变化,而不是公司运行的实验.仅有另一类技术保证不会产生任何政策:自由转换无论使用与否的发展机会。以美元的独立休息项目和添加剂退出和进入费, sh",
+    "c0b9715705829b795d81950f04a96b26c1c73976d90c6c0a7bf9ff13d35dd362": "连续筛选中的强健和简单合同",
+    "a6cba4536ab667215d5d45a96338a2387817d50978481572f02d6716aa9fc51e": "出卖人往往在买受人得知其估价之前就与买受人签订合同,但所观察的合同通常比巴耶斯相继筛选的理论所预测的要简单.为了解释这一差距,我们研究一种按顺序筛选的环境,在这种环境中,卖方知道买方最初的付款意愿和他最后估价(需求)的分配情况,但不知道买方是如何学会的。卖方在符合其所知的所有信息结构上,将她最坏的利润最大化。在成本的自然条件和需求的形式下,买方始终遵守的单一退款合同",
+    "76404a9905af8a77f1a926ef0a826f06a23e5ccdd813c93f0cf9075db2ab1c66": "带有交叉Shock漏出值的代理 VARs",
+    "400026e35b14b35863944361a0e4a3b78b775d758dab15dcf33fa3c6886f9129": "在代用VARs中,不同结构冲击的工具往往是由同一来源构建的,或者是共同决定的政策措施.我们研究确定一种冲击的手段何时可能与其他感兴趣的冲击有关。如果仪器在相同信息下是震荡的响度测量,那么这种交叉震荡泄漏的相对大小取决于每一次震荡可获得多少信息。共同的政策选择和我们估计者的权重给予同样的限制。对特定政策组合的反应可以是:",
+    "5e30f778b53b93ac7fd47fc1fb80898cb3a124cb20955d906813d7091971c36c": "静态影响: 如何最小的 代理上下文形状 LLM 行为",
+    "4c4ccc836d677dec4740b874fff03ed8e1da28ee697591bf4edba7b9d17c8b24": "语言模型被越来越多地部署为与其他物剂相互作用的物剂,从而增加了来自前期相互作用的信息可能塑造后期行为的可能性.我们调查代理人间的最低数量是否足以产生这种影响。我们使用评价作为可控行为探测器:由7B指令调制模型生成的响应被固定并被从8B到32B参数的4个开量计分模型所评价.不同条件,我们只用一句话说,在早先的一次交流中,模型现在被评价",
+    "1ab6475f8e842f342355c332ba20d3a621c81e37d5a3c32afc977592d5cac234": "适应性实验设计,通过Riesz后退对有效处理效应进行自动内曼误差最小化和相变平衡的估算",
+    "2949d9ed22d9ddb312494d5282b4d4ef0dd67613c00b886367b25150fa37c392": "本研究通过适应性实验调查高效平均处理效果(ATE)估计,在此我们可以利用过去在实验中的观测结果来更新处理分配概率,并估计实验结束时的ATE.对于这个任务,现有的研究建议使用Neyman分配法,该分配法将概率与相应的(有条件的)标准偏差成正比的治疗.在这项研究中,我们通过使用Riesz回归来完善这一方法,Riesz回归的双重称为共变平衡.在保持b时分配治疗",
+    "dd8244afe67658f93f654ffd2bff084fb6821f3e30f71ef194979ecb7869a25a": "Sapience:长文理性和持续学习的混合结构",
+    "eea1f069b5b897ef75a33fa72108561d101ec7a1379bf351c5bbdc575cf24ee9": "前沿模型通过拓宽上下文窗口满足了长长的投入.补充性学习系统理论预测,一个变压器单独是不完整的:像没有河马座的新科特克斯一样,一个底物不能同时服务于快速的中枢回想和慢通化.在萨平斯,一个可替换的变压器读取器 工作在一个持续, 版本化的商店旁边,它保留它所读的东西, 记录哪些事实取代它, 选择少数的事实每个问题需要 并提供加权更新的材料。该理论是可测试预测的类比,没有解剖学主张.与读者固定",
+    "838adc9a86235e0db0d531f668ba856e6f558aa4cd973eb04753c4eebff59647": "有限菜单和统一随机定价:分布式外观下的最佳设计",
+    "e1ec5cbff9d3a2c3ae9cff2bde8a9414fd7ed5a5a7102b7ea18e4cbd192cbedf": "面临分销模糊的卖方可以批准一份简短的价格清单,并选择每一份报价的频率,或批准一个范围,并在其中统一绘制。卖方需要多少价格才能与最坏情况下的预期收入相匹配?我们描述两种形式的需求信息的独特最佳间隔。对于一个有充分支持和严格单式上市价格收入的连续参考分布,一个单通方程决定了每个内部瓦瑟斯坦半径的间隔.严格在支持范围之间,S",
+    "5661989ad43f688b83fd1fb19bfdd8f9886c823b4e2b1c46fd4c822851a7b076": "\" 自由世界模式 \" : \" 自由行动前培训 \" -- -- 附有条件的JEPA世界模式",
+    "3f833976b473c6aa71b647dee9ecd15e4681a739159077c9524adc26a0e41e36": "从图像中规划出的世界模型通常需要每个剧集的每一步都有一个动作标签.LaFreeWM只需要一些标签:它训练一个紧凑的编码器和潜伏的动态模型结束于无标签的视频上,然后学习真正的动作.一个反向模型将两个框之间的变化命名为有离散代码,它取代了动作并教编码器来跟踪代理.有了1%的剧集的标签,LaFreeWM解决了75%的规划任务,跨越了四个基准.仅就标有标签的事件进行培训的LEWM基线就达到64%至66%,即使有",
+    "3d5641ab2c803c62bc7ab4dee41838ec719716ea97292eade116b3bcc5e77e9d": "西非可再生能源系统能源合作的价值",
+    "5792496a387e5a1f43e580e47d2a6db87248994d7fced081e9a708c68893efb6": "到2050年,西非的电力需求可能增加三倍,该区域被广泛视为未来绿色氢出口国。然而,目前仍不清楚协调的区域规划是否比国家规划更便宜,国家规划将建造成本最佳的基础设施,由谁来支付。我们通过15个西非国家的次国家决议,共同优化2050年电力和氢的发电、储存和传输。跨界合作将年度系统成本降低约90亿欧元,几乎将电池储存需求减半,并将节省的80%用于65%",
+    "c55236e81cdd774c1104747dadee8626e497d92e1629966bec88eea70de1323e": "理解多式联运有限责任公司的国家跟踪:图解中最终国家充分性的研究",
+    "c296942244281f747d3933a449aa89c4548888a8ed9deff9b4cd541b7d0c1c18": "状态跟踪询问一个模型来回答关于一个更新序列产生状态的问题.多式联运大语言模型可以在相同更新的两个顺序下正确回答这样一个问题,即使它们之间正确答案的相对可能性不同,准确性并不显示.我们提出最终状态充足性作为状态跟踪的一项要求:一旦达到最终状态,答案分配就只取决于该状态.我们还采用对照历史进行对照测试,将相同的两个边用相反的顺序加入图表",
+    "1aa4c118341e45256f9aff50e017b0307dd8a973e49e80e3b4b3c6e9e52294c9": "带有可重编代理的游戏",
+    "ac7fb637078ae0d7834bebdf353f58036d9f994f774159ac78c9dce793e744e8": "我为代理开发了一个游戏理论框架,它和AI系统一样,可以被他人重新编程或自己重新编程.每个玩家的程序都具体规定了它的目标,允许的动作和关于它的替换的规则.重新编程发生在游戏期间,玩家根据他们目前的目标评价预期的变化.假设大赦国际决定是否允许校长重新编程。校长通过对节目和计划进行抽奖, 可以在某种平衡中实现最佳的回报,通过对两个玩家的计划进行随机抽取, 仅受AI的支配",
+    "eb2410a8322809b49d0bd25fc6391a2747a21872d0c2a0d9200c65afc40b51ec": "以EHR世界模式模拟纵向病人国家",
+    "45962d38c4c23fc62c80516acd6659b817206c8e5fd5d3cc33a84ee65036c0f1": "医疗世界模型为代表不断演变的病人状态和预测未来的临床结果提供了一个框架。纵向电子健康记录为实现这一目标提供了丰富的基础,但其长期、不规则的事件序列和各种测量使病人状态模型制作复杂化。我们在此介绍EHR-State,一种EHR世界模型,其参数超过1B,从纵向临床事件序列中学习可转移的病人-状态表现.EHR- State 结合了语义-意识事件示意器和因果变形器来整合纵向 i",
+    "de9f1367c47609113fe4143c1eff2fc691aa402d9bfd67d9ef3a306810e1e33d": "支付什么费用?战略传播",
+    "88b22f9a79dfe1f47e2d31290889957d372e9b51497d64cdba725c325362e0c3": "使说谎成本更高是否鼓励诚实并帮助接受者作出更好的决定?我们研究一个二进制的交流游戏,在这个游戏中,一个知情的发送者从一个接收器错误中获益,并且为每一个谎言付费.在完美的贝叶斯纳什均衡中,接收者更愿意跟踪报告,正好抵消了说谎的高昂成本.在我们的级别-k基准中,两个玩家都不调整.在这两种情况下,寄信人的收入都比较少,同样频繁地躺下,并诱发同样多的接收人出错.在Poisson认知层级中,更高的成本可以阻止一些发件人,而由此而来的信任enco的增加则可以抑制一些发件人.",
+    "423d3570e3196a7783e77ae1ac23c7ef58adf411df3cd85125548100a6ff3ac6": "RLVR 的签名-对称性扰动信用: 奖赏- 自由中立和冲突理性而不共分级",
+    "f5dbd20bf97f5b857b51bb54bb9eea0e954e85b04a51b73a53e59d20bb1ac4f3": "结果监督的强化学习可核查的奖励(RLVR)改进了没有批评者的推理,但在扰动的前提下,统一信用失败了,将快速相接的步子与锅炉板相接并触发了负-样本 en爆炸,而思维链(COT)分级则有模糊的风险.我们作出了两项相互交织的贡献。首先,我们证明零奖-自由比亚斯定理:在结果独立的奖励下,符号对称是必要的,也足以实现有条件的优势中立,并给政策梯度带来0预期的预优化(off-policy PPO spippi)",
+    "178f675d7a887e3d6c91c722b2a38113c7dd8ebd9916d987fbf38349ecb5ae82": "线性模型在时间集中下的稳定性",
+    "10c3365adba9842b00d743d83eca2e47c7a090c15031c1f17ef0a6b85c1476f2": "线性因素模型在实证资产定价领域占主导地位,在很大程度上被认为是一个成功的框架,尽管在实证研究中,对模型充分性的测试并不常见.本文在返回数据由多变量的L\\'evy过程生成的假设下发展出一种概率论论点,并表明线性因子模型随着返回频率的下降,是不对称的.提供汇合率结果的假设是有限或无限的第二时间,对确定汇合率的条件进行分析。分开来,我们坐着",
+    "a4e6e7cb782e56fb36d6af11e975f41c3161fca3ea423a9177d6c263093d6a99": "忘却是容易的部分:从修正到共享内存的继续学习实际需要什么",
+    "59d2e0842871c40890d07e173db0f8a0d2f73d94fa4fd55852dbe553e609c290": "已部署的语文模式保持不变,而图书馆和它接受过培训的事实仍在发生变化。我们问,如果一个模式要保留先前的知识、要了解事实已经改变并应用这一变化,就必须从一系列版本事实中继续培训什么。在我们的测试中,保留先前的知识是最可操作的要求。当重播涵盖之前的事实时,忘记了从50%下降到94%而不重播到4%到18%,在每一个基数上,我们尝试了从7B到397B的混合专家模型(在这些运行中重播重复了阶段一的训练行逐字).打开",
+    "b9d81d4f38bb2bd0c9184e7e50057bb1236d4508ee61f426a3037392242baaf9": "即时即跑投票是反对联合操纵的最佳投票吗?",
+    "a3b297bae9c2eadb8e0926a2e348208472442f8b11e94af6cb6ff4fa30cc8e32": "即时投票(IRV)是否将限制在公正文化下联合操纵的可能性降到最低?我们回答一个Panafieu、Durand和Perarnau的问题,每个固定候选人的负数是$m/ge3美元。我们的规则是匿名的Condorcet扩展, 中立远离联系。有三名候选人,一个获胜者-无一人规则在每一个联盟预算中战胜所有拥有足够大选民的固定优先选民的IRV。它还在每一预算都更经常地承认有利可图的弃权。在0.2美元/秒的选民预算中,限制报告风险f",
+    "c4ce129173b6183e2ae7bfaf1b47159799d613db27bfb6275f5f151396cf2df5": "脚手架压缩,不是后期构成:在可变-循环变换器上被控制的GRPO Token Squeezing",
+    "39abeafd3187f00eef0ce0378ae9206ab0e4b366a8bf7cd56d174d7daf1dfdd0": "变速变压器通过每道道具重复一个反复出现的层块L乘以垂直计算时间,而不是通过较长的思维链(CoT)痕迹进行横向计算.人们可能期望用长刑强化学习(RL)来推动多loop模型(L1)将相继推理从文本转移到隐藏循环.我在TML-d24-varloop-研究上通过控制的GRPO进行测试(想机器实验室的26.4B MoE模型有12个回旋核心层),固定了基重,回转,LORA布局,并在程序生成的d-hop定向指针追逐上种子(在{2,4,6,8,12,16}).",
+    "5b4d98cfc324148384cdc0146bb689c29d5fd82e5c225f1f9427d61568052e53": "外部有限顶级贸易周期的首选领域",
+    "6f29c98d3e1c009f259958fa5eeae07fb794757227934c10c2d60c25ebfa305b": "业主可以关心他们接收的和接收的房屋。我们研究个人理性的,防策略的交换 完全自我中心域的产品扩展(独立于受援者的房屋排名)有独特的菜单最喜欢。对于对等效率,最大的领域是兼容的偏好:在每一个可实现的菜单上,他们最喜爱的拨款都按其双边交易和捐赠的排名提供所选的房子。独特的规则Canonical TTC使用这些排名,并具有对等的稳定.用普通的再贴标签 - 变化无常的 严格扩展全分",
+    "57f971359277d497bef7831d9e756a697357e184eb559942be5fa4a8c01da68f": "在不完善的几何学下通化: LLM 机器人编码代理的实证研究",
+    "82324acf62d141e281f1168c3c1e9304e8376784ccdc07d06f9ff61366a8ac8a": "基于代码的机器人使用剂(RUAs)在从平顶抓取到复杂的厨房任务等各种操纵基准上取得了高成功率.人类在接近物体时通过观察手来不断地调整其影响范围.相形之下,许多RUA依赖于从深度测量和相机校准中计算的取取点,使其易受感官出错和现实世界环境中视觉输入退化的影响.在这项工作中,我们调查了基于GPT的RUA在模拟操纵任务中对于不可靠的空间信息的强性.我们发现这些特工可以帮助我们",
+    "fb8df3cdee4e2d204a7db3ee6571912e360db917385ff05a8253662c874280d5": "类型化顶级交易周期需要多少分隔性 ?",
+    "ec4bedc8780e1a84b7174e3f749900e061e3867ae4ba09fc25d8d1317d505b3e": "当代理交换几类不可分割对象时,每种类型在什么情况下可以分别清除?我们描述的是最大的产品领域,包含所有可分离的词汇偏好,其中个人理性、战略防守、非博爱和一致是相容的。一种偏好是,它最好地捆绑在每个含有代理捐赠物的长方形菜单中,可以按照类型独立选择,使用以保留其其他拥有物为条件的排名。在这个领域,唯一规则在每个t 中应用顶级交易周期",
+    "b194baaf95d1300ae28353ef388e883664e135bf79ef47cb4921985149ec797c": "相同的程序,不同的规则:连续误差 - 不同背景的调整",
+    "5310f95d7179faa2a41a072ac22f74dd56465cd8fcfcdc21d8a0b45deab80a42": "跨组织部署的代理人面临结构性的稳定-可塑性问题。它们必须重新使用共同程序,同时将政策例外保留在当地,因为在一个组织内工作的修理可能违反另一个组织的规则。我们引入了\"范围错误修复图\"(SERG),这个修正图层使用两个知识图来调整一个剂而无需更新其模型加权.工作流程图代表可执行的步骤、过渡和政策规则。错误校正图记录了输入的故障、验证的修复及其上下文,以便代理机评估修复是否适用",
+    "c22bea950e1f404963e187c5d2f9c8879f8f91d730c2e5a119a0dc2812c23880": "通过科普拉斯进行表决",
+    "99b6c97ffaad889d11fa9fd35945c48c07ab37fb6a4a2ee73cb00684dc1f6722": "本文引入了一套新的投票规则,即通过copulas进行投票,其中社会规划者在统计中将copula的装置用于模拟多变量分布中的依赖关系,将特定边缘投票计划选择的边际分布汇总为每个偏好状况的联合分布.主要结果显示,在多维的单峰偏好下,随机社会选择功能(RSCF)是一致的,无变异的,并且只有通过相接方式进行投票时才具有策略防守性.分离案的类似结果也得到确定",
+    "f892ec4aa7e5ebe2943eedd63f860407304b1ed4f3e6a6dbaad5b5e436771c51": "理解高效LLM推论的原则和技术",
+    "02c4216cfeeeba774e8b62acbed6af945bcd2882378faafde1e8be93cf5d1a6f": "在同一部手机上,一个语言模型可以在GPU上更快地处理出一个即时信号,并在CPU上更快地生成出后续的符号.在服务器上,批量大小提供了一个平衡总吞吐量和单个用户反应能力的方法.我们分析计算和内存流量如何形成大型语言模型(LLM)对CPU,GPU的推论,以及各种系统的推论.我们的分析确定了一个交接阈值,低于这一阈值的转换处理器介于预填和解码之间会减少端到端的延迟.对于一个固定的输出长度和一个迅速长出线性延迟,我们确定t",
+    "a5da737edbd5cb44418bea56cb6a7f278aeb7e7d318fa300a9a60f969ca65f29": "客户面对切换成本时的算法定价",
+    "78cd17882eb9210c3d52fa2b9f4c9ae6f1d09605b1efbf4d1173da84d037ca32": "我们研究当客户面临切换成本时的算法定价,并显示算法串通的两个标准测试失败了.静态纳什出价超过有竞争力(马可夫完美)出价,因此静态基准隐藏了超额收费,而通常作为惩罚读取的下限反应也在竞争下发生.基于客户坚持不懈的简单修正,对竞争性价格的约束度会更低。在美国零售存款市场,静态比值约为被更正的6倍,在全动态模型中接近比值.以Simulati语",
+    "534e0b665fc6997d467d08c2f0ec8cda03582003f9531d05904cf71c5fcf55ed": "时间安排什么时候有用?规则、固定期间和德尔塔-CRTT同步电池复制的学习代理",
+    "6730e63339dd91ddd8935ce1ae6ab88038aed59587fb07a1a194fc1f3adc4f43": "在没有可靠网络的情况下共享数据的电话和其他电池动力设备必须决定何时发送以及什么.Delta-state CRDTs减少复制品的交换,但保留时间。我们比较了四种选择方法:即时同步,一个固定的时段计算联系人,一个基于规则的控制器(BW-$\\delta$Sync)读取带宽,连通,电池,待大小和急迫性,以及每个设备上学习自己时段的代理.模拟模型 5 个复制品 5 个复制品 5 个合成场景中各有200个种子"
   },
   "articles": {
     "https://blog.cloudflare.com/clef-decision-models/": {
@@ -41958,6 +42020,246 @@
       "image": "https://huggingface.co/blog/assets/agentic-resource-discovery/thumbnail.gif",
       "kind": "原文封面",
       "imageSourceUrl": "https://huggingface.co/blog/agentic-resource-discovery"
+    },
+    "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc3": {
+      "checkedAt": "2027-01-01T16:35:31.754837+00:00",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. - Release v0.41.0-rc3: app: fix upgrades with Move to Applications on macOS (#21183) · ollama/ollama",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc3"
+    },
+    "https://w2solo.com/topics/9041": {
+      "checkedAt": "2027-01-01T16:35:31.754837+00:00",
+      "description": "",
+      "image": "https://indiehackers-1251406926.cos.ap-chengdu.myqcloud.com/hackers/7cl3u.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://w2solo.com/topics/9041"
+    },
+    "https://w2solo.com/topics/9040": {
+      "checkedAt": "2027-01-01T16:35:31.754837+00:00",
+      "description": "",
+      "image": "https://indiehackers-1251406926.cos.ap-chengdu.myqcloud.com/hackers/7cl3u.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://w2solo.com/topics/9040"
+    },
+    "https://www.eeo.com.cn/2027/0101/1149464.shtml": {
+      "checkedAt": "2027-01-01T16:35:31.754837+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/9EDFE1070732CE1D180CB65E4A0A7C92.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2027/0101/1149464.shtml"
+    },
+    "https://w2solo.com/topics/9039": {
+      "checkedAt": "2027-01-01T16:35:31.754837+00:00",
+      "description": "",
+      "image": "https://indiehackers-1251406926.cos.ap-chengdu.myqcloud.com/hackers/7cl3u.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://w2solo.com/topics/9039"
+    },
+    "https://arxiv.org/abs/2612.51177": {
+      "checkedAt": "2027-01-01T16:35:31.754837+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.51177"
+    },
+    "https://decohack.com/producthunt-daily-2027-01-01/": {
+      "checkedAt": "2027-01-01T16:35:31.754837+00:00",
+      "description": "Firecrawl People Search：在ChatGPT和Claude中直接搜索超过2.5亿人。；0security：开源人工智能代理：发现并修复安全漏洞的利器；blood-dav：WebDAV 一体化工具。用心血书写。；Unsloth Creative Studio：使用本地人工智能创作图像、视频和音频。；Notion Custom Blocks：在Notion中创建自己的工具，只需通过描述它们即可。",
+      "image": "https://decohack.com/producthunt-daily-2027-01-01/opengraph-image?f8ffb0d666431a57",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://decohack.com/producthunt-daily-2027-01-01/"
+    },
+    "https://arxiv.org/abs/2612.50979": {
+      "checkedAt": "2027-01-01T16:35:31.754837+00:00",
+      "error": "Article HTML too large"
+    },
+    "https://arxiv.org/abs/2612.50964": {
+      "checkedAt": "2027-01-01T16:35:31.754837+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.50964"
+    },
+    "https://arxiv.org/abs/2612.50900": {
+      "checkedAt": "2027-01-01T16:35:31.754837+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.50900v1/figure/individual_impact_of_AI_gray.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.50900"
+    },
+    "https://arxiv.org/abs/2612.50872": {
+      "checkedAt": "2027-01-01T16:35:31.754837+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.50872"
+    },
+    "https://arxiv.org/abs/2612.50867": {
+      "checkedAt": "2027-01-01T16:35:31.754837+00:00",
+      "error": "Article HTML too large"
+    },
+    "https://arxiv.org/abs/2612.50860": {
+      "checkedAt": "2027-01-01T16:35:31.754837+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.50860v1/ar_set.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.50860"
+    },
+    "https://arxiv.org/abs/2612.51184": {
+      "checkedAt": "2027-01-01T16:35:31.754837+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.51184v1/Figures/image_6.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.51184"
+    },
+    "https://arxiv.org/abs/2612.50778": {
+      "checkedAt": "2027-01-01T16:35:31.754837+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.50778"
+    },
+    "https://arxiv.org/abs/2612.51130": {
+      "checkedAt": "2027-01-01T16:35:31.754837+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.51130v1/figures/fig_dataflow_2026-08-10.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.51130"
+    },
+    "https://arxiv.org/abs/2612.50758": {
+      "checkedAt": "2027-01-01T16:35:31.754837+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.50758"
+    },
+    "https://arxiv.org/abs/2612.51122": {
+      "checkedAt": "2027-01-01T16:35:31.754837+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.51122v1/photo_teaser.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.51122"
+    },
+    "https://arxiv.org/abs/2612.50693": {
+      "checkedAt": "2027-01-01T16:35:31.754837+00:00",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "https://arxiv.org/abs/2612.51117": {
+      "checkedAt": "2027-01-01T16:35:31.754837+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.51117"
+    },
+    "https://arxiv.org/abs/2612.50597": {
+      "checkedAt": "2027-01-01T16:35:31.754837+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.50597"
+    },
+    "https://arxiv.org/abs/2612.51114": {
+      "checkedAt": "2027-01-01T16:35:31.754837+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.51114v1/teaser.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.51114"
+    },
+    "https://arxiv.org/abs/2612.50542": {
+      "checkedAt": "2027-01-01T16:35:31.754837+00:00",
+      "error": "Article HTML too large"
+    },
+    "https://arxiv.org/abs/2612.51113": {
+      "checkedAt": "2027-01-01T16:35:31.754837+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.51113"
+    },
+    "https://arxiv.org/abs/2612.50470": {
+      "checkedAt": "2027-01-01T16:35:31.754837+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.50470"
+    },
+    "https://arxiv.org/abs/2612.51103": {
+      "checkedAt": "2027-01-01T16:35:31.754837+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.51103v1/fig-shared-pairing-two-instruments-2026-09-08.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.51103"
+    },
+    "https://arxiv.org/abs/2612.50400": {
+      "checkedAt": "2027-01-01T16:35:31.754837+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.50400"
+    },
+    "https://arxiv.org/abs/2612.51096": {
+      "checkedAt": "2027-01-01T16:35:31.754837+00:00",
+      "description": "",
+      "image": "https://arxiv.org/html/2612.51096v1/figures/fig1_training_curves.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://arxiv.org/html/2612.51096"
+    },
+    "https://arxiv.org/abs/2612.50399": {
+      "checkedAt": "2027-01-01T16:35:31.754837+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.50399"
+    },
+    "https://arxiv.org/abs/2612.51095": {
+      "checkedAt": "2027-01-01T16:35:31.754837+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.51095"
+    },
+    "https://arxiv.org/abs/2612.50394": {
+      "checkedAt": "2027-01-01T16:35:31.754837+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.50394"
+    },
+    "https://arxiv.org/abs/2612.51092": {
+      "checkedAt": "2027-01-01T16:35:31.754837+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.51092"
+    },
+    "https://arxiv.org/abs/2612.50216": {
+      "checkedAt": "2027-01-01T16:35:31.754837+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.50216"
+    },
+    "https://arxiv.org/abs/2612.51084": {
+      "checkedAt": "2027-01-01T16:35:31.754837+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.51084"
+    },
+    "https://arxiv.org/abs/2612.50124": {
+      "checkedAt": "2027-01-01T16:35:31.754837+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.50124"
+    },
+    "https://arxiv.org/abs/2612.51079": {
+      "checkedAt": "2027-01-01T16:35:31.754837+00:00",
+      "description": "",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://arxiv.org/html/2612.51079"
     }
   }
 }
