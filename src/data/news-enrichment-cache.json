@@ -7825,7 +7825,13 @@
     "a5da737edbd5cb44418bea56cb6a7f278aeb7e7d318fa300a9a60f969ca65f29": "客户面对切换成本时的算法定价",
     "78cd17882eb9210c3d52fa2b9f4c9ae6f1d09605b1efbf4d1173da84d037ca32": "我们研究当客户面临切换成本时的算法定价,并显示算法串通的两个标准测试失败了.静态纳什出价超过有竞争力(马可夫完美)出价,因此静态基准隐藏了超额收费,而通常作为惩罚读取的下限反应也在竞争下发生.基于客户坚持不懈的简单修正,对竞争性价格的约束度会更低。在美国零售存款市场,静态比值约为被更正的6倍,在全动态模型中接近比值.以Simulati语",
     "534e0b665fc6997d467d08c2f0ec8cda03582003f9531d05904cf71c5fcf55ed": "时间安排什么时候有用?规则、固定期间和德尔塔-CRTT同步电池复制的学习代理",
-    "6730e63339dd91ddd8935ce1ae6ab88038aed59587fb07a1a194fc1f3adc4f43": "在没有可靠网络的情况下共享数据的电话和其他电池动力设备必须决定何时发送以及什么.Delta-state CRDTs减少复制品的交换,但保留时间。我们比较了四种选择方法:即时同步,一个固定的时段计算联系人,一个基于规则的控制器(BW-$\\delta$Sync)读取带宽,连通,电池,待大小和急迫性,以及每个设备上学习自己时段的代理.模拟模型 5 个复制品 5 个复制品 5 个合成场景中各有200个种子"
+    "6730e63339dd91ddd8935ce1ae6ab88038aed59587fb07a1a194fc1f3adc4f43": "在没有可靠网络的情况下共享数据的电话和其他电池动力设备必须决定何时发送以及什么.Delta-state CRDTs减少复制品的交换,但保留时间。我们比较了四种选择方法:即时同步,一个固定的时段计算联系人,一个基于规则的控制器(BW-$\\delta$Sync)读取带宽,连通,电池,待大小和急迫性,以及每个设备上学习自己时段的代理.模拟模型 5 个复制品 5 个复制品 5 个合成场景中各有200个种子",
+    "ea24e258ef9d54ab898459b4f163c98f796f5ba3768a36c6c0f122f08f5e5304": "真实性很好,直到变得不方便",
+    "4902f494d2a00fd9b94acc37a14fd06320807ca576049beed3a833006ca07301": "人造化的实际吸引力和AI生成设计日益被接受.照片来源:Adobe Stock随着新年的到来,我们中许多庆祝圣诞节的人将开始一个熟悉的仪式,和许多人一样,我会收拾一棵人工树。有趣的是,我几年前才开关——我早就不愿意这样做了,因为我多愁善感地执着于拥有一棵真正的树的传统。我童年的美好回忆是 和家人一起出去挑剔有时甚至砍掉圣诞树我的妹妹,我的宝贝",
+    "880f4058e5fdcdf3af7782e7e97e728ab3d1695616dc65f91b84fcf1cc737fb5": "UX Quiz: 2026年回顾",
+    "925d3a4c019972f723fe075156e210cd08ad53e2f07ad09407484962791d96ac": "通过测试测试你的可用性知识所有问答都以去年我们发表的文章为基础.",
+    "e2bc43878b8c354134f23a3fb83e97c5a9203e45dfa78da9453522c17417b893": "新年,新地平线(2027年1月墙纸版).",
+    "31aee1a19446749604d35bfa5523112af61fbf6a3fc6d48b4b04b3f55c8a38d9": "2027年是否已经开始阅读,还是仍在等待大倒计时的开始,我们掩护你。"
   },
   "articles": {
     "https://blog.cloudflare.com/clef-decision-models/": {
@@ -42260,6 +42266,34 @@
       "image": null,
       "kind": null,
       "imageSourceUrl": "https://arxiv.org/html/2612.51079"
+    },
+    "https://www.nngroup.com/articles/ux-quiz/": {
+      "checkedAt": "2027-01-02T02:54:07.772576+00:00",
+      "description": "Test your usability knowledge by taking our quiz. All questions and answers are based on articles that we published last year.",
+      "image": "https://media.nngroup.com/media/articles/opengraph_images/Course_Cards-1_b4s7qAE.png",
+      "kind": "原文封面",
+      "imageSourceUrl": "https://www.nngroup.com/articles/ux-quiz/"
+    },
+    "https://www.eeo.com.cn/2027/0102/1149520.shtml": {
+      "checkedAt": "2027-01-02T02:54:07.772576+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/9EDFE1070732CE1D180CB65E4A0A7C92.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2027/0102/1149520.shtml"
+    },
+    "https://www.ithome.com/1/050/871.htm": {
+      "checkedAt": "2027-01-02T02:54:07.772576+00:00",
+      "description": "英国《卫报》整理了一份术语表，收录了势力日益壮大的 AI 寡头们向公众灌输的“行话”，详细解释了 AI 时代流行的 40 个英语词汇的背后含义。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/050/871.htm"
+    },
+    "https://www.ithome.com/1/050/853.htm": {
+      "checkedAt": "2027-01-02T02:54:07.772576+00:00",
+      "description": "美国纽约州州长凯茜 · 霍楚尔宣布，在纽约州开展业务的前沿 AI 开发商一旦发生重大安全事件，必须在 72 小时内上报州政府主管部门。发布全新模型或对现有模型作出重大改动后推出新版本时，也必须公开透明度报告。",
+      "image": null,
+      "kind": null,
+      "imageSourceUrl": "https://www.ithome.com/1/050/853.htm"
     }
   }
 }
