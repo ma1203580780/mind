@@ -42294,6 +42294,20 @@
       "image": null,
       "kind": null,
       "imageSourceUrl": "https://www.ithome.com/1/050/853.htm"
+    },
+    "https://www.eeo.com.cn/2027/0102/1149834.shtml": {
+      "checkedAt": "2027-01-02T11:21:02.334750+00:00",
+      "description": "",
+      "image": "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/B23EFA60D41E49D25F0F7B5919FB605C.jpg",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.eeo.com.cn/2027/0102/1149834.shtml"
+    },
+    "https://www.ithome.com/1/050/976.htm": {
+      "checkedAt": "2027-01-02T11:21:02.334750+00:00",
+      "description": "维尔库宁指出，大多数权利人都非常愿意分享其内容，但前提是必须获得公平报酬，以确保无人能够在未给予报酬的情况下利用他人作品开展商业活动。",
+      "image": "https://img.ithome.com/images/v2/t.png",
+      "kind": "原文配图",
+      "imageSourceUrl": "https://www.ithome.com/1/050/976.htm"
     }
   }
 }
